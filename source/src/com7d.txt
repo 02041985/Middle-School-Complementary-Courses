@@ -1,0 +1,173 @@
+=== COM7.D1 0
+hook: When photographers and designers apply for jobs, nobody asks for their marks. They ask, "Can I see your portfolio?" A portfolio is a curated collection of your best work, with a few words about each piece, and it's never too early to start one.
+sc: I can select my strongest work for a portfolio | I can write a short artist statement | I can organize a digital portfolio for an audience
+v: portfolio :: A curated collection of a person's best work.
+v: curate :: To choose and arrange the best pieces for a purpose and audience.
+v: artist statement :: A short explanation of what the work is, how it was made and what it means.
+v: thumbnail :: A small preview image that links to a larger version.
+v: layout :: How text and images are arranged on a page or screen.
+v: file naming :: Giving files clear, consistent names so they are easy to find.
+ts: Curate Your Best || Design challenge || How do I show my best work to an audience?
+tx: Portfolio build (written for this lesson): ¶ Step 1, Gather: Collect everything you made this term: composition challenge photos, photo story versions, annotated posters, feedback and reflections. ¶ Step 2, Curate: Choose five pieces. Include at least one "process" piece (sketch, plan or version 1) that shows how you work. ¶ Step 3, Name files: course_project_version, for example com7_photostory_v2. ¶ Step 4, Write: For each piece, an artist statement of 40 to 60 words: what it is, the technique you used, one decision you are proud of. ¶ Example statement: "Gym at lunch. I shot from a low angle so the basketball hoop towers over the players, making lunch club look exciting. I cropped the left edge to remove a cart and placed the hoop on the top third line." ¶ Step 5, Lay out: Put your pieces in a simple slide deck or class site page with a title page and consistent layout.
+src: Original activity written for this lesson.
+st: Gather all your work | Curate five pieces including one process piece | Rename files consistently | Write an artist statement for each | Lay out the portfolio
+org: Piece | Why I chose it | Technique | Statement (40–60 words)
+an: Why include process work, not just final pieces? | What made you leave something out? | Which statement was hardest to write? | Who might look at your portfolio one day?
+pr: Publish a five-piece digital portfolio (shared only with your class and teacher) with a title page and an artist statement for each piece.
+ex: Curating || You have twelve photos. How do you choose five? || Use the rubric and variety || Pick the strongest, showing different techniques || Why show variety?
+ex: File names || Rename "IMG_4471.jpg". || course_project_version || com7_composition_lowangle_v1.jpg || Why is this better?
+ex: Statement || What three things go in an artist statement? || What, how, why || What it is, the technique, a decision you are proud of || Write one for a framing photo.
+ex: Process piece || Is a messy plan worth including? || It shows thinking || Yes, as one process piece || What does it tell a viewer?
+p: B || What is a portfolio? || A curated collection of your best work.
+p: B || What does curate mean? || To choose and arrange the best pieces for a purpose.
+p: B || What is an artist statement? || A short explanation of the work, how it was made and what it means.
+p: B || How many pieces go in this portfolio? || Five.
+p: B || What is a thumbnail? || A small preview image.
+p: I || What is a process piece? || Work showing how you got there, like a plan or version 1.
+p: I || How long is each statement? || 40 to 60 words.
+p: I || Give a good file name for your photo story version 2. || com7_photostory_v2.
+p: I || Why keep a consistent layout? || It looks professional and is easy to follow.
+p: I || Who should your class portfolio be shared with? || Only your class and teacher.
+p: I || Name the three parts of an artist statement. || What it is, the technique and a decision you are proud of.
+p: C || Why do employers ask for portfolios instead of marks? || They show real skills and how someone works.
+p: C || Why is fewer, stronger work better than everything? || Weak pieces lower the overall impression.
+p: C || How should a portfolio change for a different audience? || Choose pieces and statements that fit what that audience cares about.
+p: C || Write an artist statement for one of your pieces. || Answers vary.
+mis: Thinking a portfolio should include everything | Thinking statements should just say "I like it" | Thinking process work is embarrassing
+et: Name one piece you chose and why. | What are the three parts of an artist statement?
+mc: B || A portfolio is || a curated collection of best work | every file you own | a camera | a rubric || A
+mc: B || To curate means to || choose and arrange the best pieces | delete all work | print everything | copy work || A
+mc: B || An artist statement explains || the work and how it was made | the price | the class list | nothing || A
+mc: B || A thumbnail is || a small preview image | a caption | a font | a deadline || A
+mc: B || This portfolio has || five pieces | one piece | fifty pieces | no pieces || A
+mc: B || A process piece shows || how you worked | only the final product | the teacher's work | a photo of your thumb || A
+mc: I || A good file name is || com7_photostory_v2 | IMG_4471 | final_final_REAL | untitled || A
+mc: I || Statements should be about || 40 to 60 words | 2 words | 500 words | one letter || A
+mc: I || Class portfolios should be shared with || your class and teacher | the whole internet | strangers | nobody || A
+mc: I || A consistent layout makes a portfolio || look professional | confusing | slower | darker || A
+mc: C || Including weak pieces || lowers the overall impression | always helps | is required | shows variety only || A
+mc: C || Employers like portfolios because they || show real skills | replace interviews | are shorter | are free || A
+sa: B || Define portfolio. || A curated collection of a person's best work.
+sa: B || Define curate. || To choose and arrange the best pieces for a purpose and audience.
+sa: I || List the five pieces you chose. || Answers vary.
+sa: I || Explain why you included a process piece. || Answers vary; it shows how you work.
+sa: I || Rename a file using the class format. || Answers vary.
+sa: I || Name the three parts of an artist statement. || What it is, the technique and a decision you are proud of.
+sa: C || Write an artist statement of 40 to 60 words. || Answers vary.
+sa: C || Explain how you would change your portfolio for a different audience. || Answers vary.
+
+=== COM7.D1 1
+hook: You've made the work. Now you have two minutes to make people care about it. Presenting is its own communication challenge, with a purpose, an audience and a key message, just like your photos.
+sc: I can plan a short presentation about my work and process | I can speak clearly with eye contact and a visual aid | I can answer audience questions
+v: presentation :: Sharing information with an audience by speaking and showing.
+v: visual aid :: An image, slide or object that helps explain your ideas.
+v: projection :: Speaking loudly enough for the whole room to hear.
+v: eye contact :: Looking at the audience while you speak.
+v: pace :: How fast or slow you speak.
+v: Q&A :: Questions and answers after a presentation.
+ts: Two-Minute Gallery Talk || Design challenge || How do I share my work and process clearly?
+tx: Two-minute gallery talk (written for this lesson): ¶ Structure: ¶ 1. Hook (15 seconds): "What would you want to see if you were in Grade 6 and nervous about a new school?" ¶ 2. The brief (15 seconds): who the photo story was for and what it had to do. ¶ 3. Show (45 seconds): two photos from your portfolio. Name the technique in each and why you chose it. ¶ 4. Process (30 seconds): one piece of feedback you used and how version 2 changed. ¶ 5. Wrap-up (15 seconds): what you learned and one thing you'd try next. ¶ Delivery: stand beside your visual, not in front of it; speak to the back row; pause after each photo; look at three different people. ¶ Audience: for each talk, write one question to ask in Q&A.
+src: Original activity written for this lesson.
+st: Plan your talk with the five-part structure | Choose two photos as visual aids | Rehearse with a partner and time it | Present your gallery talk | Ask and answer Q&A questions
+org: Part | What I will say | Visual | Time
+an: Which part of your talk was strongest? | Did you stay under two minutes? | What question surprised you? | What will you change for your next presentation?
+pr: Deliver your two-minute gallery talk and complete a self-assessment of content, delivery and timing.
+ex: Hook || Write a hook for a photo story about the library. || Question or surprising fact || "Did you know the library lends out board games at lunch?" || Why start with a question?
+ex: Process || How do you explain feedback in 30 seconds? || Feedback, change, result || "A classmate said my captions were long, so I cut them to 15 words and they're quicker to read." || Is that clear?
+ex: Delivery || You are standing in front of the screen. What do you fix? || Let the audience see || Stand to the side of the visual || Name another delivery tip.
+ex: Q&A || You don't know the answer to a question. What do you say? || Be honest || "Good question; I'm not sure, but I'd test it next time." || Why is honesty better than guessing?
+p: B || What is a presentation? || Sharing information with an audience by speaking and showing.
+p: B || What is a visual aid? || An image, slide or object that helps explain ideas.
+p: B || What is projection? || Speaking loudly enough for everyone to hear.
+p: B || What is pace? || How fast or slow you speak.
+p: B || How long is the gallery talk? || Two minutes.
+p: I || Name the five parts of the talk. || Hook, brief, show, process and wrap-up.
+p: I || Where should you stand when showing a visual? || Beside it, not in front.
+p: I || Why pause after showing a photo? || To give the audience time to look.
+p: I || How many people should you make eye contact with? || At least three in different parts of the room.
+p: I || What should you do if you go over time? || Cut details, not the key message.
+p: I || What makes a good audience question? || It is specific and about the work or process.
+p: C || Why include the process, not just the final product? || It shows your thinking and skills.
+p: C || How is a presentation like your photo story? || Both need a purpose, an audience and a key message.
+p: C || How can rehearsing with a partner help? || They can time you and spot unclear parts.
+p: C || Write a wrap-up line for your talk. || Answers vary.
+mis: Thinking presenting means reading notes word for word | Thinking faster is better | Thinking you must know every answer
+et: Name two delivery tips. | Write your hook.
+mc: B || A visual aid || helps explain ideas | replaces the talk | is a caption | is a timer || A
+mc: B || Projection means speaking || loudly enough for everyone | very quietly | quickly | in another language || A
+mc: B || Pace is || how fast you speak | how loud you are | how tall you are | the topic || A
+mc: B || Eye contact means || looking at the audience | looking at the floor | reading notes | closing your eyes || A
+mc: B || The talk is || two minutes | twenty minutes | ten seconds | an hour || A
+mc: B || The talk begins with a || hook | thank-you | Q&A | wrap-up || A
+mc: I || When showing a visual, stand || beside it | in front of it | behind the audience | outside || A
+mc: I || If you are over time, cut || details, not the key message | the key message | the hook only | everything || A
+mc: I || The process section explains || feedback you used and how the work changed | the price | your lunch | the timeline || A
+mc: I || If you don't know an answer, || say so honestly | make something up | ignore it | leave || A
+mc: C || A presentation is like a photo story because both need || a purpose, audience and key message | a camera | captions only | a costume || A
+mc: C || Rehearsing with a partner helps because they || time you and spot unclear parts | do the talk for you | mark it | stop you || A
+sa: B || Define visual aid. || An image, slide or object that helps explain your ideas.
+sa: B || Name the five parts of the gallery talk. || Hook, brief, show, process and wrap-up.
+sa: I || Write a hook for your talk. || Answers vary.
+sa: I || Describe how feedback changed your work. || Answers vary.
+sa: I || Name three delivery tips. || Answers vary, for example projection, eye contact and pausing.
+sa: I || Write one question you asked in Q&A. || Answers vary.
+sa: C || Explain why process belongs in a presentation. || Answers vary; it shows thinking and skills.
+sa: C || Assess your own delivery and name one goal. || Answers vary.
+
+=== COM7.D1 2
+hook: The skills you used this term, planning a message, framing a shot, giving feedback, presenting, are the daily work of hundreds of jobs. Some exist in every town in Alberta; others didn't exist when your parents were in Grade 7. Let's find out where they lead.
+sc: I can describe several communication occupations | I can research a career using reliable sources | I can connect my skills and interests to a career
+v: career :: The path of jobs and learning a person follows over time.
+v: transferable skill :: A skill useful in many jobs.
+v: post-secondary :: Education after high school, such as college, university, technical school or an apprenticeship.
+v: freelancer :: A self-employed person who works for different clients.
+v: alis :: The Government of Alberta's career, learning and employment website.
+v: job shadow :: Spending time watching someone do their job.
+ts: Career Card Challenge || Case study || Where can communication skills take me?
+tx: Career card challenge (written for this lesson): ¶ Choose one occupation from the list: photographer, graphic designer, journalist, video editor, social media manager, animator, broadcaster, web designer, fashion designer, printing technician, sign maker, marketing coordinator. ¶ Research using alis.alberta.ca (OCCinfo) and one other reliable source your teacher approves. Find: ¶ 1. What a typical day looks like. ¶ 2. Three skills the job needs. ¶ 3. Education or training after high school. ¶ 4. Work settings, for example studio, newsroom, office, freelance or remote. ¶ 5. One skill you practised this term that this job uses. ¶ Make a career card on one slide or half a page. Then do a gallery walk and find two classmates whose career shares a skill with yours.
+src: Original activity written for this lesson.
+st: Choose an occupation | Research using alis and one approved source | Complete the five research points | Make a career card | Find two careers that share a skill with yours
+org: Research point | What I found | Source
+an: What surprised you about your occupation? | Which skills appeared on almost every card? | Which occupation would suit you best right now? | What could you try next year to learn more?
+pr: Submit your career card and a short paragraph connecting your skills and interests to the occupation.
+ex: Reliable sources || Is a random video by an anonymous poster reliable for career facts? || Who made it and why? || Not reliable; use alis or a professional association || What makes alis reliable?
+ex: Transferable skills || Which skill do a journalist and a photographer share? || Think of this term || Telling a clear story for an audience || Name another.
+ex: Training || What training might a graphic designer have? || Check post-secondary options || A college diploma in graphic design || Are there other routes?
+ex: Freelancing || What is one advantage and one challenge of freelancing? || Think about freedom and stability || Choosing clients; income can be uneven || Which would you prefer?
+p: B || What is a career? || The path of jobs and learning a person follows over time.
+p: B || What is alis? || The Government of Alberta's career, learning and employment website.
+p: B || What is a freelancer? || A self-employed person who works for different clients.
+p: B || What does post-secondary mean? || Education after high school.
+p: B || Name two communication occupations. || For example, photographer and video editor.
+p: I || What is a job shadow? || Spending time watching someone do their job.
+p: I || Name three skills most communication jobs need. || For example, creativity, clear communication and meeting deadlines.
+p: I || Name two work settings for communication jobs. || For example, a studio and a newsroom.
+p: I || Why use a reliable source for career research? || So the information is accurate and current.
+p: I || Which occupation designs clothing? || A fashion designer.
+p: I || Which occupation plans and posts content for organizations? || A social media manager.
+p: C || Why do new communication jobs keep appearing? || Technology and media keep changing.
+p: C || How could one skill from this term help in a non-communication job? || Clear presenting helps a nurse, engineer or business owner.
+p: C || Why explore careers in Grade 7 if you won't work for years? || It helps you choose courses and try interests early.
+p: C || Explain which occupation fits you and why. || Answers vary.
+mis: Thinking you must choose your career now | Thinking creative jobs can't be steady work | Trusting any website for career facts
+et: Name your occupation and one skill it needs. | Name a skill from this term you could use in that job.
+mc: B || A career is || the path of jobs and learning over time | one day of work | a hobby | a medium || A
+mc: B || alis is || Alberta's career and learning website | a camera brand | a font | a design principle || A
+mc: B || A freelancer || works for different clients | works for one company forever | never works | is a student || A
+mc: B || Post-secondary means || education after high school | Grade 7 | recess | a job title || A
+mc: B || A fashion designer creates || clothing | news reports | bridges | software only || A
+mc: B || A job shadow means || watching someone do their job | a shadow photo | a lighting tool | a costume || A
+mc: I || A reliable career source is || alis.alberta.ca | an anonymous comment | a rumour | a random meme || A
+mc: I || A skill most communication jobs share is || meeting deadlines | welding | surgery | farming || A
+mc: I || A newsroom is a work setting for || journalists | farmers | electricians | dentists || A
+mc: I || A social media manager || plans and posts content | sews costumes | repairs cameras | prints signs only || A
+mc: C || New communication jobs appear because || technology and media change | jobs never change | schools require it | nobody knows || A
+mc: C || Exploring careers early helps you || choose courses and try interests | pick one job forever | skip school | avoid choices || A
+sa: B || Define freelancer. || A self-employed person who works for different clients.
+sa: B || Name two communication occupations. || Answers vary.
+sa: I || Describe a typical day in your chosen occupation. || Answers vary.
+sa: I || List three skills your occupation needs. || Answers vary.
+sa: I || What training does your occupation need? || Answers vary.
+sa: I || Why is alis a reliable source? || It is run by the Government of Alberta and kept current.
+sa: C || Connect a skill from this term to your occupation. || Answers vary.
+sa: C || Explain why exploring careers now is useful. || Answers vary.

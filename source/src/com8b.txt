@@ -1,0 +1,173 @@
+=== COM8.B1 0
+hook: The best logos can be drawn from memory by a child: a simple shape, one or two colours, no tiny details. Simple isn't lazy; it's the hardest thing in design, because every line has to earn its place.
+sc: I can apply the features of a strong logo | I can refine a sketch into a clean digital logo | I can test my logo at different sizes and in black and white
+v: logo :: A symbol, word or combination that identifies an organization.
+v: simplicity :: Using as few shapes and details as possible.
+v: scalable :: Able to be shown large or small without losing quality.
+v: vector graphic :: A digital image made from lines and shapes that stays sharp at any size.
+v: monochrome :: Using one colour, such as black only.
+v: memorable :: Easy to remember and recognize.
+ts: From Sketch to Logo || Design challenge || What makes a logo strong?
+tx: Logo build (written for this lesson): ¶ Five features of a strong logo: simple, memorable, scalable, works in one colour, fits the audience. ¶ Step 1: Choose your strongest shortlisted Sprout idea. Redraw it with fewer lines. Ask of each detail: if I remove it, is anything lost? ¶ Step 2: Build it digitally using basic shapes in a free tool such as Google Drawings, Canva or Inkscape (shapes, not a photo). ¶ Step 3: Size test: copy it at 10 cm, 3 cm and 1 cm. Is it readable at every size? ¶ Step 4: Colour test: make a black-only version and a white-on-dark version. Does it still work? ¶ Step 5: Memory test: show it to a partner for five seconds, hide it and ask them to draw it. ¶ Safety note: take a screen break every 20 minutes and keep a comfortable posture.
+src: Original activity written for this lesson.
+st: Simplify your strongest sketch | Build the logo with digital shapes | Test it at three sizes | Test it in one colour and reversed | Run the five-second memory test
+org: Test | Result | Change I made
+an: Which details did you remove, and why? | Did anything fail the 1 cm test? | What did your partner remember or forget? | Is your logo still fun after simplifying?
+pr: Submit your final Sprout logo in full colour, black only and white on dark, with your test results.
+ex: Simplifying || A logo has a salad bowl with 12 vegetables. Simplify it. || Keep the idea, cut detail || One bowl shape with three leaf shapes || What is lost? What is gained?
+ex: Scalable || Why use shapes instead of a photo? || Think about resizing || Shapes stay sharp at any size; photos blur when enlarged || What is a vector graphic?
+ex: One colour || Your logo relies on green and red side by side. Problem? || Black-only test || It may disappear in black and white and is hard for some colour-blind viewers || How could you fix it?
+ex: Memory test || Your partner draws only the circle, not the leaf. What does that tell you? || What did they remember? || The leaf isn't strong enough; make it bigger or simpler || Test again.
+p: B || What is a logo? || A symbol, word or combination that identifies an organization.
+p: B || Name the five features of a strong logo. || Simple, memorable, scalable, works in one colour, fits the audience.
+p: B || What does scalable mean? || Can be shown large or small without losing quality.
+p: B || What does monochrome mean? || Using one colour.
+p: B || What is a vector graphic? || An image made of lines and shapes that stays sharp at any size.
+p: I || What sizes do you test? || 10 cm, 3 cm and 1 cm.
+p: I || What is the five-second memory test? || Show the logo briefly, hide it and ask someone to draw it.
+p: I || Why test a black-only version? || Logos are often printed in one colour, such as on receipts or stamps.
+p: I || Why is red and green together risky? || Some people with colour blindness can't tell them apart.
+p: I || Name a free tool for building a logo. || Google Drawings, Canva or Inkscape.
+p: I || How often should you take a screen break? || About every 20 minutes.
+p: C || Why is simplicity hard? || Every remaining detail must be essential, so you must decide what to cut.
+p: C || How can simplifying keep a logo fun? || Keep the playful shape or colour that carries the feeling.
+p: C || Why do big companies simplify their logos over time? || Simple logos work better on phones, apps and small screens.
+p: C || Describe one change your tests led to. || Answers vary.
+mis: Thinking more detail makes a better logo | Using photos in logos | Relying on colour alone to make a logo work
+et: Name two features of a strong logo. | Which test did your logo fail first?
+mc: B || A logo identifies || an organization | a camera | a deadline | a palette only || A
+mc: B || Scalable means || works at any size | very colourful | very detailed | printed only || A
+mc: B || Monochrome means || one colour | many colours | no shapes | a photo || A
+mc: B || A vector graphic || stays sharp at any size | blurs when enlarged | is a photo | is a font only || A
+mc: B || The memory test lasts about || five seconds | five minutes | an hour | a day || A
+mc: B || A strong logo is || simple | crowded | tiny only | photographic || A
+mc: I || Logos are built from || shapes, not photos | photos only | screenshots | handwriting only || A
+mc: I || The smallest test size is || 1 cm | 10 cm | 1 m | 3 m || A
+mc: I || A black-only version checks that the logo || works in one colour | is colourful | is large | is new || A
+mc: I || Red and green side by side can be hard for || people with colour blindness | printers only | designers | no one || A
+mc: C || Companies simplify logos over time because || they must work on small screens | simple is cheaper to think of | they lose ideas | it is required || A
+mc: C || If a partner forgets the leaf, you should || make the leaf stronger and retest | add more leaves | ignore it | change the client || A
+sa: B || Define scalable. || Able to be shown large or small without losing quality.
+sa: B || List the five features of a strong logo. || Simple, memorable, scalable, works in one colour, fits the audience.
+sa: I || Describe how you simplified your logo. || Answers vary.
+sa: I || Report your size test results. || Answers vary.
+sa: I || Report your one-colour test results. || Answers vary.
+sa: I || What did your partner draw in the memory test? || Answers vary.
+sa: C || Explain why simplicity is hard. || Answers vary; every detail must be essential.
+sa: C || Explain one change your tests led to and why. || Answers vary.
+
+=== COM8.B1 1
+hook: Write "DANGER" in curly party lettering in pastel pink and nobody takes it seriously. Fonts and colours speak before the words are even read. Designers choose them on purpose.
+sc: I can tell serif, sans serif, script and display fonts apart | I can pair fonts for headings and body text | I can choose colours for meaning and contrast
+v: typography :: The style and arrangement of lettering.
+v: serif :: A font with small strokes at the ends of letters, like Times New Roman.
+v: sans serif :: A font without those small strokes, like Arial.
+v: script :: A font that looks like handwriting.
+v: display font :: A decorative font for large headings only.
+v: colour psychology :: How colours can affect feelings and meaning.
+ts: Type and Colour Lab || Design challenge || How do fonts and colours send a message?
+tx: Type and colour lab (written for this lesson): ¶ Font families: Serif (traditional, trustworthy, good for print body text). Sans serif (clean, modern, good on screens). Script (elegant or personal; hard to read in small sizes or capitals). Display (bold personality; headings only). ¶ Rules: Use no more than two fonts: one for headings, one for body text. Body text at least 12 point on paper. ¶ Colour meanings (common in Canada, but they vary across cultures): green for nature and health; yellow for energy; blue for trust and calm; red for urgency or excitement. ¶ Contrast check: dark text on a light background or light on dark; avoid red on green and yellow on white. ¶ Lab: Type "Sprout Salad Wednesdays $3" in four font families. Pick a heading font and a body font for Sprout. Then make three colour versions of the line (your palette, a "wrong" palette and a low-contrast version) and ask five classmates which feels most like "fun and healthy."
+src: Original activity written for this lesson.
+st: Type the line in four font families | Choose a heading and body font pair | Make three colour versions | Survey five classmates | Record and explain the results
+org: Version | Fonts | Colours | Votes for "fun and healthy" | Readable? (yes/no)
+an: Which font family felt most like Sprout? | Did your "wrong" palette really feel wrong? | What happened to the low-contrast version? | How do colour meanings differ across cultures?
+pr: Create a one-page Sprout style guide: logo, heading font, body font, palette with hex codes and two contrast rules.
+ex: Font family || Is Arial serif or sans serif? || Look for end strokes || Sans serif || Name a serif font.
+ex: Pairing || Choose a pair for Sprout. || Fun heading, readable body || A rounded display font for headings and a simple sans serif for body text || Why not two display fonts?
+ex: Contrast || Is yellow text on white readable? || Light on light || No; there's too little contrast || Suggest a fix.
+ex: Meaning || Which colour suits an urgent warning? || Common meanings || Red, often with black or white || Why might pastel pink fail?
+p: B || What is typography? || The style and arrangement of lettering.
+p: B || What is a serif font? || A font with small strokes at the ends of letters.
+p: B || What is a sans serif font? || A font without small end strokes.
+p: B || What is a script font? || A font that looks like handwriting.
+p: B || What is a display font for? || Large headings only.
+p: I || What is the most fonts to use in one design? || Two.
+p: I || What colour often means nature and health? || Green.
+p: I || Why avoid red text on green? || It is hard to read and hard for colour-blind viewers.
+p: I || What is the minimum body text size on paper? || 12 point.
+p: I || Why avoid script fonts in small sizes? || They become hard to read.
+p: I || What is colour psychology? || How colours can affect feelings and meaning.
+p: C || Why should designers be careful about colour meanings? || Meanings vary across cultures and audiences.
+p: C || How does contrast affect accessibility? || Good contrast lets more people, including those with low vision, read the text.
+p: C || Why survey classmates instead of trusting your own choice? || The audience's reaction matters more than the designer's taste.
+p: C || Justify your Sprout font pair. || Answers vary.
+mis: Thinking any font works for any message | Using many fonts to look creative | Assuming colours mean the same thing everywhere
+et: Name your heading and body fonts. | Write one contrast rule.
+mc: B || Typography is || the style and arrangement of lettering | photo editing | a colour | a logo only || A
+mc: B || A serif font has || small strokes at the ends of letters | no letters | only capitals | handwriting style || A
+mc: B || Arial is || sans serif | serif | script | display only || A
+mc: B || A script font looks like || handwriting | blocks | photos | numbers || A
+mc: B || Display fonts are for || large headings | long paragraphs | tiny labels | legal text || A
+mc: B || Green often means || nature and health | danger | sadness | night || A
+mc: I || Use at most || two fonts | ten fonts | one letter | no fonts || A
+mc: I || Yellow text on white has || low contrast | high contrast | perfect legibility | no colour || A
+mc: I || Body text on paper should be at least || 12 point | 4 point | 72 point | 1 point || A
+mc: I || Red on green is hard for || colour-blind viewers | printers | designers | nobody || A
+mc: C || Colour meanings || vary across cultures | are the same everywhere | never matter | are set by law || A
+mc: C || Good contrast improves || accessibility | file size | price | nothing || A
+sa: B || Define sans serif. || A font without small strokes at the ends of the letters.
+sa: B || Name the four font families. || Serif, sans serif, script and display.
+sa: I || Describe your survey results. || Answers vary.
+sa: I || Explain the two-font rule. || One font for headings and one for body text keeps designs clear.
+sa: I || Give two contrast rules. || Answers vary, for example dark on light and no red on green.
+sa: I || Name your palette with hex codes. || Answers vary.
+sa: C || Explain why colour meanings must be used carefully. || Answers vary; they vary across cultures.
+sa: C || Justify your Sprout font pair. || Answers vary.
+
+=== COM8.B1 2
+hook: You found the perfect carrot photo online. Can you put it on Sprout's poster? Maybe not. Most images online belong to someone. Professional designers know how to lay out a page and how to use images legally, and so will you.
+sc: I can lay out a poster using a grid, hierarchy and white space | I can find images I am allowed to use | I can credit images correctly
+v: layout :: How text and images are arranged on a page.
+v: grid :: Invisible lines that help line up parts of a design.
+v: white space :: Empty space that makes a design easier to read.
+v: copyright :: The legal right of a creator to control how their work is used.
+v: Creative Commons :: Licences that let creators share work with certain permissions, such as with credit.
+v: public domain :: Work that no one owns the copyright to and anyone may use.
+ts: Poster on the Grid || Design challenge || How do I lay out a poster that is clear and legal?
+tx: Poster build (written for this lesson): ¶ Layout steps: 1. Set up a letter-size page with margins and a three-column grid. 2. Place your hierarchy: logo and headline (largest), key details (what, when, where, price), call to action, then small credits. 3. Leave at least a third of the page as white space. 4. Line every item up with the grid. ¶ Images you may use: your own photos and drawings; public domain images; Creative Commons images, following the licence; images the school provides. ¶ Images you may not use without permission: random search results, other brands' artwork, photos of people who haven't given consent. ¶ Credit format: "Photo: [creator], [licence], [source]." Example: "Photo: J. Lee, CC BY 4.0, Wikimedia Commons." ¶ Build the Sprout poster with your logo, style guide fonts and palette, and one legal image.
+src: Original activity written for this lesson.
+st: Set up the page and grid | Place the hierarchy | Leave white space | Add one legal image with a credit | Check against the style guide
+org: Item | Position on grid | Size rank | Source and licence
+an: What does a viewer see first? | Where did white space help most? | How did you find a legal image? | Why credit an image even when it's free?
+pr: Submit your Sprout poster with a credit line and a short note explaining your hierarchy and image choice.
+ex: Hierarchy || Order: "$3", "Sprout Salad Wednesdays", "Room 108", logo. || Most to least important || Logo and headline, then $3 and Room 108 || Where does the call to action go?
+ex: White space || The poster is crowded. What do you cut? || Keep the key message || Remove extra text and decorations; keep logo, headline, details and call to action || Why does space help?
+ex: Copyright || Can you use a cartoon character on the poster? || Who owns it? || No; it is copyrighted || What can you use instead?
+ex: Credit || Write a credit for a CC BY photo by A. Patel on Wikimedia Commons. || Use the format || "Photo: A. Patel, CC BY 4.0, Wikimedia Commons." || What does BY mean?
+p: B || What is layout? || How text and images are arranged on a page.
+p: B || What is a grid? || Invisible lines that help line up parts of a design.
+p: B || What is white space? || Empty space that makes a design easier to read.
+p: B || What is copyright? || The creator's legal right to control how their work is used.
+p: B || What is public domain? || Work anyone may use because no one owns its copyright.
+p: I || What is Creative Commons? || Licences that let creators share work with certain permissions.
+p: I || What does CC BY require? || Giving credit to the creator.
+p: I || How much of the page should be white space? || At least a third.
+p: I || What goes at the top of the hierarchy? || Logo and headline.
+p: I || Name two image sources you may use. || Your own photos and public domain images.
+p: I || Why can't you use a random search image? || It is probably copyrighted.
+p: C || Why does a grid make a design look professional? || Everything lines up, creating order.
+p: C || Why do designers credit free images? || It is often required by the licence and respects the creator.
+p: C || How could breaking copyright hurt Sprout? || It could face a takedown or legal action and lose trust.
+p: C || Explain your poster's hierarchy. || Answers vary.
+mis: Thinking anything online is free to use | Thinking empty space is wasted space | Thinking a credit makes any image legal
+et: Name one image source you may use and one you may not. | What does your poster show first?
+mc: B || A grid helps || line up parts of a design | colour photos | write captions | print faster || A
+mc: B || White space is || empty space that aids reading | a mistake | white paint | a font || A
+mc: B || Copyright protects || a creator's work | the reader | the printer | the paper || A
+mc: B || Public domain work || may be used by anyone | is always illegal | belongs to you | is copyrighted || A
+mc: B || Your own photos are || allowed | never allowed | copyrighted by others | illegal || A
+mc: B || Layout is || how text and images are arranged | the client | a fee | a colour || A
+mc: I || CC BY requires || credit to the creator | payment | no credit | deletion || A
+mc: I || White space should be at least || a third of the page | none of the page | the whole page | one letter || A
+mc: I || A cartoon character from a film is || copyrighted | public domain | free for posters | your own || A
+mc: I || The top of the hierarchy is the || logo and headline | credit line | margin | page number || A
+mc: C || Crediting a copyrighted image without permission || doesn't make it legal | makes it legal | is required only | is enough || A
+mc: C || A grid makes design look || orderly and professional | random | crowded | darker || A
+sa: B || Define copyright. || The legal right of a creator to control how their work is used.
+sa: B || Define white space. || Empty space that makes a design easier to read.
+sa: I || Write a credit for a Creative Commons image. || Answers vary in the format "Photo: creator, licence, source."
+sa: I || Describe your poster's hierarchy. || Answers vary.
+sa: I || Name three legal image sources. || Your own work, public domain and Creative Commons following the licence.
+sa: I || Explain why random search images aren't safe to use. || They are probably copyrighted.
+sa: C || Explain why a credit doesn't make every image legal. || Copyright still needs permission; credit only meets some licences.
+sa: C || Explain how your layout follows the grid and style guide. || Answers vary.

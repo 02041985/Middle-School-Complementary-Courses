@@ -1,0 +1,173 @@
+=== COM9.B1 0
+hook: Watch any TV scene with the sound off and count the cuts. In one minute you'll often see a dozen shots: wide, close, over the shoulder, from above. Each one is chosen to show the audience something, and how you'd feel about it.
+sc: I can film wide, medium and close-up shots | I can use angles and camera movement on purpose | I can film steady, well-lit footage safely
+v: wide shot :: A shot showing the whole scene and where the subject is.
+v: medium shot :: A shot showing a person from about the waist up.
+v: close-up :: A shot showing a face or object in detail.
+v: B-roll :: Extra footage shown over narration or interviews to illustrate what is said.
+v: pan :: Turning the camera left or right from a fixed spot.
+v: tripod :: A three-legged stand that holds a camera steady.
+ts: Shot Sampler || Design challenge || How do shots and angles tell a story?
+tx: Shot sampler (written for this lesson): ¶ With your crew, film each of these at your locations, 5 seconds each, holding the camera steady (tripod or two hands with elbows tucked): ¶ 1. Wide establishing shot. 2. Medium shot of a person (with consent). 3. Close-up of hands or an object. 4. Over-the-shoulder shot of a conversation. 5. Low-angle shot. 6. High-angle shot. 7. A slow pan. 8. Three B-roll shots that could cover narration. ¶ Lighting: put the light source behind the camera, not behind the subject; use window light when you can. ¶ Safety: keep walkways clear of tripods and cables, never film while walking backwards without a spotter, stay out of restricted areas and keep equipment away from water. ¶ Film horizontally unless your platform needs vertical video, and decide before you start.
+src: Original activity written for this lesson.
+st: Film the eight shot types | Keep each shot steady for five seconds | Check lighting before each shot | Follow the set safety rules | Log each clip
+org: Clip | Shot type | Location | Usable? | Notes
+an: Which shot type was hardest to film well? | When did the lighting cause problems? | Which B-roll would best cover your narration? | How did angle change how a person looked?
+pr: Submit your eight-shot sampler with a clip log noting shot type, quality and where each might fit in your production.
+ex: Establishing shot || Why start with a wide shot? || Orient the viewer || It shows where the story takes place || What might come next?
+ex: Backlighting || The subject is in front of a bright window and looks dark. Fix? || Move the light behind the camera || Turn so the window is behind the camera, lighting the face || What if you can't move?
+ex: B-roll || The narration says "She trains every morning." What B-roll could cover it? || Show the words || Shots of running shoes, a stopwatch and a track at sunrise || Why use B-roll?
+ex: Steady shots || No tripod available. How do you stay steady? || Brace yourself || Two hands, elbows tucked, lean on a wall || What else helps?
+p: B || What is a wide shot? || A shot showing the whole scene.
+p: B || What is a medium shot? || A shot of a person from about the waist up.
+p: B || What is a close-up? || A shot showing a face or object in detail.
+p: B || What is B-roll? || Extra footage shown over narration or interviews.
+p: B || What is a pan? || Turning the camera left or right from a fixed spot.
+p: I || How long should each sampler shot be? || About 5 seconds.
+p: I || Where should the light source be? || Behind the camera.
+p: I || What is an over-the-shoulder shot? || A shot from behind one person looking toward another.
+p: I || Name two set safety rules. || Keep walkways clear and stay out of restricted areas.
+p: I || What does a low angle do? || Makes the subject look powerful.
+p: I || Why log each clip? || To find usable clips quickly when editing.
+p: C || Why do editors want more footage than needed? || So they have choices and can fix problems.
+p: C || How does a close-up change how viewers feel? || It brings them closer to a person's emotion or a detail.
+p: C || Why decide on horizontal or vertical before filming? || Switching later crops the image badly.
+p: C || Plan three B-roll shots for your production. || Answers vary.
+mis: Thinking one long shot is enough | Filming subjects in front of bright windows | Forgetting B-roll
+et: Name three shot types. | Where should the light be?
+mc: B || A wide shot shows || the whole scene | only eyes | only hands | nothing || A
+mc: B || A close-up shows || detail | the whole city | the crew | the script || A
+mc: B || B-roll is || extra footage over narration | a type of microphone | a script | a credit || A
+mc: B || A pan turns the camera || left or right | up into space | upside down | off || A
+mc: B || A tripod || holds the camera steady | records sound | adds light | edits video || A
+mc: B || A medium shot shows a person from about || the waist up | the toes only | far away | inside || A
+mc: I || Put the light source || behind the camera | behind the subject | under the subject | nowhere || A
+mc: I || A subject in front of a bright window looks || dark | bright | blue | invisible || A
+mc: I || Keep walkways clear of || tripods and cables | people | light | sound || A
+mc: I || Logging clips helps the || editor find usable shots | audience | client | weather || A
+mc: C || Editors want extra footage because it || gives choices and fixes problems | wastes time | is required | lowers quality || A
+mc: C || A close-up makes viewers feel || closer to emotion or detail | far away | nothing | confused always || A
+sa: B || Define B-roll. || Extra footage shown over narration or interviews to illustrate what is said.
+sa: B || Name three shot types. || Answers vary, for example wide, medium and close-up.
+sa: I || Explain how to fix a backlit subject. || Move so the light source is behind the camera.
+sa: I || List three set safety rules. || Answers vary.
+sa: I || Describe your best clip and why it works. || Answers vary.
+sa: I || How do you keep a handheld shot steady? || Two hands, elbows tucked, brace against something.
+sa: C || Explain why an editor needs B-roll. || Answers vary; to cover narration and cuts.
+sa: C || Plan the shots for one scene in your production. || Answers vary.
+
+=== COM9.B1 1
+hook: Audiences forgive shaky video, but they click away from bad sound in seconds. Echo, wind, a humming fan or a voice that's too quiet all make a production feel amateur. Good audio is invisible: you only notice it when it's missing.
+sc: I can choose and place a microphone well | I can control background noise and room echo | I can record and check audio levels
+v: microphone :: A device that captures sound.
+v: lavalier :: A small clip-on microphone worn on clothing.
+v: ambient noise :: Background sound in a location, like traffic or fans.
+v: echo :: Sound bouncing off hard surfaces.
+v: audio levels :: How loud a recording is, shown on a meter.
+v: room tone :: A recording of a quiet room used to smooth edits.
+ts: Sound Check || Design challenge || How do I record clear sound?
+tx: Sound check (written for this lesson): ¶ Experiment (pairs): Record the same 10-second sentence four ways and compare on headphones: ¶ 1. Phone held at arm's length in the hallway. 2. Phone 20 cm from the mouth in the hallway. 3. Phone 20 cm away in a small room with soft furnishings (or inside a "blanket fort"). 4. Lavalier or headset microphone in the small room. ¶ Rules for clear audio: get the mic close (15 to 30 cm, or a lavalier on the chest); choose quiet, soft rooms; turn off fans and close doors; record 10 seconds of room tone; wear headphones while recording; check levels so speech peaks around three-quarters of the meter, never in the red. ¶ Podcast teams: record each voice on its own mic if possible. ¶ Hearing safety: keep headphone volume moderate.
+src: Original activity written for this lesson.
+st: Record the sentence four ways | Compare the recordings on headphones | Rank them by clarity | Record room tone | Plan the best audio set-up for your production
+org: Recording | Distance | Room | Problems heard | Rank
+an: Which change improved sound the most? | What background noises did you notice only on headphones? | Where will you record your interviews? | Why record room tone?
+pr: Submit your four test recordings, your ranking with reasons and an audio plan for your production (mic, location, distance and noise fixes).
+ex: Distance || Why did arm's length sound worse? || Mic far from the mouth || It picked up more echo and noise than voice || What's the ideal distance?
+ex: Echo || The gym sounds echoey. Fix? || Hard surfaces bounce sound || Record in a smaller room with soft surfaces || Name a soft surface.
+ex: Levels || The meter hits red. What happens? || Too loud || The audio distorts and can't be fixed later || What should you do?
+ex: Room tone || How is room tone used in editing? || Fill gaps || It fills silences between cuts so the background doesn't suddenly drop out || How long should you record it?
+p: B || What is a microphone? || A device that captures sound.
+p: B || What is a lavalier? || A small clip-on microphone.
+p: B || What is ambient noise? || Background sound in a location.
+p: B || What is echo? || Sound bouncing off hard surfaces.
+p: B || What are audio levels? || How loud a recording is, shown on a meter.
+p: I || What is the best mic distance for speech? || 15 to 30 cm.
+p: I || Where should levels peak? || Around three-quarters of the meter, not in the red.
+p: I || Why wear headphones when recording? || To hear problems as they happen.
+p: I || How long should room tone be? || About 10 seconds.
+p: I || Name two ways to cut background noise. || Turn off fans and close doors.
+p: I || What kind of room is best for recording? || A small room with soft surfaces.
+p: C || Why do viewers leave over bad sound faster than bad video? || Unclear speech makes the message impossible to follow.
+p: C || Why can't you fix distorted audio later? || The lost information can't be recovered.
+p: C || Why give each podcast voice its own mic? || So each voice can be adjusted separately.
+p: C || Describe your audio plan. || Answers vary.
+mis: Thinking the camera's built-in mic is always enough | Thinking you can fix any sound in editing | Recording in big echoey rooms
+et: Name two rules for clear audio. | What is room tone?
+mc: B || A lavalier is || a clip-on microphone | a light | a tripod | a lens || A
+mc: B || Echo is caused by || sound bouncing off hard surfaces | soft blankets | headphones | quiet || A
+mc: B || Ambient noise is || background sound | narration | dialogue | music only || A
+mc: B || Audio levels are shown on || a meter | a storyboard | a script | a tripod || A
+mc: B || The best mic distance is about || 15 to 30 cm | 3 metres | 10 metres | touching the lips || A
+mc: B || Room tone is || a recording of a quiet room | a song | a colour | a shot type || A
+mc: I || Levels in the red cause || distortion | better sound | silence | echo removal || A
+mc: I || The best room for recording is || small with soft surfaces | a gym | a stairwell | outdoors in wind || A
+mc: I || Wear headphones to || hear problems as you record | look professional only | block the director | skip checks || A
+mc: I || Before recording, turn off || fans | the microphone | the lights always | your brain || A
+mc: C || Distorted audio || can't be fixed later | is easy to fix | sounds better | is required || A
+mc: C || Viewers leave over bad sound because || they can't follow the message | it's too clear | it's quiet | they like noise || A
+sa: B || Define ambient noise. || Background sound in a location, like traffic or fans.
+sa: B || Define lavalier. || A small clip-on microphone worn on clothing.
+sa: I || Rank your four recordings and explain the best. || Answers vary.
+sa: I || List three rules for clear audio. || Answers vary.
+sa: I || Explain why levels should not reach the red. || The audio distorts and can't be fixed.
+sa: I || Explain the purpose of room tone. || It fills gaps between edits.
+sa: C || Explain why good audio matters more than perfect video. || Answers vary.
+sa: C || Write your production's audio plan. || Answers vary.
+
+=== COM9.B1 2
+hook: Editors are often called the last writers of a production. With the same footage, one editor can make a scene funny and another can make it sad. Editing is where your shots, sound and music finally become a story.
+sc: I can organize and import footage | I can cut a sequence that tells the story clearly | I can add titles, music and sound legally and balance the audio
+v: timeline :: The part of editing software where clips are arranged in order.
+v: cut :: A change from one shot to the next.
+v: transition :: An effect between shots, like a fade.
+v: rough cut :: A first assembled version of the edit.
+v: royalty-free :: Music or sound you can use without paying each time, under its licence terms.
+v: audio mix :: Balancing voices, music and sound so everything is clear.
+ts: Assemble the Story || Design challenge || How does editing turn clips into a story?
+tx: Edit workflow (written for this lesson): ¶ 1. Organize: make folders for video, audio, music and graphics. Rename the best clips (for example, int_okafor_01). ¶ 2. Import into free software such as the school's editor, iMovie, CapCut (if approved) or DaVinci Resolve. ¶ 3. Rough cut: place clips on the timeline in script order. Trim each to its best moment. ¶ 4. Cover: put B-roll over narration and interview jump points. ¶ 5. Polish: use mostly simple cuts; a fade at the start and end is enough. Add a title and credits. ¶ 6. Music: use only royalty-free or Creative Commons music, or your own, and credit it. Popular songs are copyrighted, even short clips. ¶ 7. Mix: voices loudest; music quieter under speech (about a quarter of the voice level); no clipping. ¶ 8. Export in the format your teacher requests. Save the project file too.
+src: Original activity written for this lesson.
+st: Organize and rename your files | Import and build a rough cut | Cover narration with B-roll | Add titles, credits and legal music | Mix the audio and export
+org: Section | Clips used | B-roll | Music or sound | Time
+an: What did you cut that you liked but didn't need? | Where did B-roll help most? | Is the music helping or distracting? | Does the story make sense to someone who hasn't read the script?
+pr: Submit your rough cut and a list of music and footage sources with credits.
+ex: Simple cuts || Why not use a different transition between every shot? || Think about distraction || Fancy transitions pull attention from the story || When is a fade useful?
+ex: Trimming || An interview clip starts with "Um, okay, so…". What do you do? || Trim to the best moment || Cut the start so it begins with the real answer || What covers a jump in the middle?
+ex: Music rights || Can you use 10 seconds of a chart hit? || Who owns it? || No; it is copyrighted, even short clips || Where can you find legal music?
+ex: Mix || Viewers can't hear the narration over the music. Fix? || Balance levels || Lower the music under speech so voices are clearly loudest || Why check on headphones and speakers?
+p: B || What is a timeline? || Where clips are arranged in editing software.
+p: B || What is a cut? || A change from one shot to the next.
+p: B || What is a transition? || An effect between shots, like a fade.
+p: B || What is a rough cut? || A first assembled version of the edit.
+p: B || What does royalty-free mean? || Music you can use without paying each time, under its licence.
+p: I || What is the first step of the edit workflow? || Organize and rename files.
+p: I || Which sound should be loudest in the mix? || Voices.
+p: I || Can you use a short clip of a popular song? || No, it is copyrighted.
+p: I || What covers a jump in an interview? || B-roll.
+p: I || Why save the project file as well as the export? || So you can make changes later.
+p: I || Where do credits go? || At the end.
+p: C || Why are editors called the last writers? || Editing choices shape the story's meaning and feeling.
+p: C || Why cut material you like? || If it doesn't serve the story, it slows it down.
+p: C || How can music change a scene's meaning? || The mood of the music changes how viewers feel about what they see.
+p: C || Explain one editing decision you made. || Answers vary.
+mis: Thinking more effects make a better video | Using popular music because it's short | Exporting without saving the project
+et: Name two steps of the edit workflow. | Where did you find your music?
+mc: B || The timeline is where you || arrange clips | write the script | record audio | draw storyboards || A
+mc: B || A cut is || a change from one shot to the next | a scratch | a fade only | a credit || A
+mc: B || A rough cut is || a first assembled edit | the final export | a storyboard | a script || A
+mc: B || A transition is || an effect between shots | a microphone | a location | a role || A
+mc: B || Royalty-free music || can be used under its licence without paying each time | is always illegal | is any song | is a genre || A
+mc: B || Credits go || at the end | in the middle | nowhere | on the storyboard only || A
+mc: I || The loudest sound in the mix should be || voices | music | sound effects | silence || A
+mc: I || A short clip of a chart hit is || copyrighted | free | public domain | royalty-free || A
+mc: I || B-roll can cover || jumps in an interview | the credits | the script | the timeline || A
+mc: I || Save the project file so you can || make changes later | delete it | share it publicly | skip export || A
+mc: C || Too many fancy transitions || distract from the story | improve every edit | are required | are invisible || A
+mc: C || Editors are "last writers" because they || shape the story's meaning | write credits | type scripts | buy cameras || A
+sa: B || Define rough cut. || A first assembled version of the edit.
+sa: B || Define timeline. || The part of editing software where clips are arranged in order.
+sa: I || List the steps of the edit workflow. || Organize, import, rough cut, cover with B-roll, polish, music, mix, export.
+sa: I || Explain why popular songs can't be used. || They are copyrighted, even short clips.
+sa: I || Describe how you balanced your audio. || Answers vary.
+sa: I || Name your music source and credit. || Answers vary.
+sa: C || Explain how one editing choice changed your story. || Answers vary.
+sa: C || Explain why you cut something you liked. || Answers vary.

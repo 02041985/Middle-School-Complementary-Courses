@@ -1,5 +1,5 @@
 // Course keys look like ART7, FSL8, CHI9 or ETH.
-const elLabel = k => { const m = /^(ART|DR|MU|IM|CTF|EOE|FSL|SPA|CHI)([789])$/.exec(String(k || "")); const N = {ART:"Art",DR:"Drama",MU:"General Music",IM:"Instrumental Music",CTF:"CTF",EOE:"Outdoor Education",FSL:"French",SPA:"Spanish",CHI:"Mandarin"}; return k === "ETH" ? "Ethics" : m ? `${N[m[1]]} ${m[2]}` : String(k || ""); };
+const elLabel = k => { const m = /^(ART|DR|MU|IM|CTF|COM|EOE|FSL|SPA|CHI)([789])$/.exec(String(k || "")); const N = {ART:"Art",DR:"Drama",MU:"General Music",IM:"Instrumental Music",CTF:"CTF",COM:"CTF Communication",EOE:"Outdoor Education",FSL:"French",SPA:"Spanish",CHI:"Mandarin"}; return k === "ETH" ? "Ethics" : m ? `${N[m[1]]} ${m[2]}` : String(k || ""); };
 // Student site: sign in, join a class, see assigned lessons, practise and take tests.
 (function () {
   const cfg = window.PB_CONFIG;

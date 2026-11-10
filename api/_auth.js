@@ -30,7 +30,7 @@ async function roleOf(token) {
 
 const LESSONS = require("./_lessons/all.js");
 // Outcomes look like ART7.A1, FSL8.C1 or ETH.B1: course, a dot, unit letter, outcome number.
-const CODE = "(?:(?:ART|DR|MU|IM|CTF|EOE|FSL|SPA|CHI)[789]|ETH)\\.[A-D][1-4]";
+const CODE = "(?:(?:ART|DR|MU|IM|CTF|COM|EOE|FSL|SPA|CHI)[789]|ETH)\\.[A-D][1-4]";
 function lessonFile(code) {
   if (!new RegExp("^" + CODE + "$").test(code)) return null;
   return Object.prototype.hasOwnProperty.call(LESSONS, code) ? LESSONS[code] : null;

@@ -1,0 +1,173 @@
+=== COM8.C1 0
+hook: In design studios, a "crit" is when the team pins work on the wall and picks it apart. It sounds harsh, but it follows strict rules: describe first, judge against the brief, and always offer a way forward. Done well, a crit is the fastest way to improve.
+sc: I can follow a structured critique protocol | I can judge a design against its brief | I can respond to critique without getting defensive
+v: critique :: A careful, structured discussion of the strengths and weaknesses of a piece of work.
+v: protocol :: A set of steps everyone follows.
+v: describe :: To say what you see without judging.
+v: interpret :: To explain what you think the design communicates.
+v: defensive :: Arguing against feedback instead of listening to it.
+v: next step :: A specific action the designer could take.
+ts: Studio Crit || Case study || How do designers critique each other's work?
+tx: Studio crit protocol (written for this lesson): ¶ Groups of four. Each designer gets eight minutes. ¶ 1. Present (1 minute): The designer reads the brief and shows the logo and poster. No explanations of choices yet. ¶ 2. Describe (2 minutes): The group says only what they see: "I see a green circle with three leaf shapes." ¶ 3. Interpret (2 minutes): The group says what it communicates: "It feels fresh and young." ¶ 4. Judge against the brief (2 minutes): "The brief asks for fun; the colours feel calm rather than fun." ¶ 5. Next steps (1 minute): One or two specific suggestions. ¶ Designer's rule: listen, take notes and say only "thank you" until step 5 ends. Then you may ask one clarifying question.
+src: Original activity written for this lesson.
+st: Present your brief and designs | Listen as the group describes | Listen as the group interprets | Listen as the group judges against the brief | Record next steps and ask one question
+org: Step | What the group said | My notes
+an: Did the group interpret your design the way you intended? | Why does the designer stay quiet? | Which step was hardest to do as a reviewer? | Which next step will you act on first?
+pr: Submit your crit notes with a summary: what worked, what didn't meet the brief and the two next steps you'll take.
+ex: Describe vs judge || Is "The logo is ugly" a description? || Does it judge? || No; it is a judgement without evidence || Describe it instead.
+ex: Against the brief || Judge "the poster is very calm" against a brief asking for fun. || Compare to the requirement || It doesn't fully meet "fun"; try brighter colours or playful shapes || Is calm bad in itself?
+ex: Not defensive || A reviewer says the font is hard to read. Response? || Listen and note || "Thank you," then write it down || Why not explain your choice?
+ex: Next step || Make "make it better" specific. || Action + where || "Increase the date to 36 point and move it under the headline" || Why is that more useful?
+p: B || What is a critique? || A structured discussion of the strengths and weaknesses of work.
+p: B || What is a protocol? || A set of steps everyone follows.
+p: B || What does describe mean in a crit? || Saying what you see without judging.
+p: B || What does interpret mean? || Explaining what you think the design communicates.
+p: B || What does defensive mean? || Arguing against feedback instead of listening.
+p: I || Name the five steps of the crit. || Present, describe, interpret, judge against the brief, next steps.
+p: I || What should the designer say during the crit? || Only "thank you" until next steps end.
+p: I || Why judge against the brief, not personal taste? || The brief defines success.
+p: I || How long does each designer get? || Eight minutes.
+p: I || What is a next step? || A specific action the designer could take.
+p: I || What can the designer do at the end? || Ask one clarifying question.
+p: C || Why describe before judging? || It makes sure everyone sees the same thing before giving opinions.
+p: C || What does it mean if the group's interpretation differs from your intent? || The design isn't communicating what you planned.
+p: C || How can a crit help the reviewers too? || They practise seeing and explaining design choices.
+p: C || Write a judgement against the brief for a classmate's design. || Answers vary.
+mis: Thinking critique means criticism of the person | Explaining or defending during the crit | Giving opinions without linking them to the brief
+et: Name the five crit steps. | Write one next step you received.
+mc: B || A critique is || a structured discussion of work | an insult | a grade | a logo || A
+mc: B || A protocol is || steps everyone follows | a font | a colour | a client || A
+mc: B || Describing means || saying what you see | judging | guessing | praising || A
+mc: B || Interpreting means || explaining what the design communicates | measuring it | printing it | deleting it || A
+mc: B || The first step is || present | judge | next steps | interpret || A
+mc: B || Being defensive means || arguing against feedback | listening | taking notes | saying thanks || A
+mc: I || During the crit, the designer || listens and takes notes | argues every point | leaves the room | rewrites the brief || A
+mc: I || Judgements should be made against || the brief | personal taste | the loudest voice | the weather || A
+mc: I || "Increase the date to 36 point" is a || specific next step | description | interpretation | protocol || A
+mc: I || "The logo is ugly" is || a judgement without evidence | a description | a next step | a brief || A
+mc: C || If interpretations differ from your intent, the design || isn't communicating as planned | is perfect | needs no change | is finished || A
+mc: C || Describing first ensures || everyone sees the same thing | faster grades | no feedback | no judgement ever || A
+sa: B || Define critique. || A careful, structured discussion of the strengths and weaknesses of a piece of work.
+sa: B || List the five crit steps. || Present, describe, interpret, judge against the brief, next steps.
+sa: I || Write a description of a classmate's logo. || Answers vary.
+sa: I || Write an interpretation of a classmate's poster. || Answers vary.
+sa: I || Explain why the designer stays quiet. || To listen fully and see how the work is received.
+sa: I || Turn "fix the colours" into a specific next step. || Answers vary.
+sa: C || Compare the group's interpretation with what you intended. || Answers vary.
+sa: C || Summarize your crit and your two next steps. || Answers vary.
+
+=== COM8.C1 1
+hook: Your classmates know you, know the brief and have seen your sketches. Real Grade 6 students walking past a poster at lunch know none of that. That's why designers test with the actual audience, often for just five seconds.
+sc: I can plan an audience test | I can run a five-second test and a legibility test | I can analyze results to find what to fix
+v: audience testing :: Checking a design with people from the target audience.
+v: five-second test :: Showing a design for five seconds, then asking what people remember.
+v: legibility test :: Checking whether text can be read at a set distance.
+v: tally :: A count of answers using marks.
+v: pattern :: A result that comes up again and again.
+v: sample :: The group of people you test with.
+ts: Real Audience Test || Design challenge || Does my design work for the real audience?
+tx: Audience test plan (written for this lesson): ¶ Sample: eight students from Grades 6 to 9, not in this class, tested at lunch with permission from your teacher. ¶ Test 1, Five-second test: Show the Sprout poster for five seconds, then hide it. Ask: "What is this for? When is it? What would you do?" Tally correct answers. ¶ Test 2, Legibility test: Tape the poster to a wall and ask each person to read the headline and price from 3 metres. Tally yes or no. ¶ Test 3, Feeling: Ask, "Choose one word that describes this poster." Record each word. ¶ Analyze: Calculate the percentage correct for each question. Look for patterns in the words. Any question below 75% is a problem to fix. ¶ Example: 5 of 8 knew it was on Wednesdays, which is 62.5%, below 75%.
+src: Original activity written for this lesson.
+st: Plan the three tests and get permission | Test eight people from the audience | Tally the results | Calculate percentages | Identify problems below 75%
+org: Question | Correct or yes (tally) | Out of 8 | Percent | Problem?
+an: Which question had the lowest score? | Did the feeling words match "fun and healthy"? | What surprised you most? | Why test people outside this class?
+pr: Write a test report: method, results table with percentages, the one-word feelings and the top two problems to fix.
+ex: Percent || 6 of 8 people knew the price. Percent? || 6 ÷ 8 × 100 || 75% || Is that a problem?
+ex: Pattern || Words: "calm," "clean," "nice," "calm," "fresh." Pattern? || Group similar words || Mostly calm and clean, not fun || What could add fun?
+ex: Legibility || 3 of 8 could read the price from 3 m. What do you fix? || Size and contrast || Make the price bigger and darker || How would you retest?
+ex: Fair sample || Why not test only your friends? || Think about bias || Friends may be kind rather than honest, and may not represent the audience || Who else could you ask?
+p: B || What is audience testing? || Checking a design with people from the target audience.
+p: B || What is a five-second test? || Showing a design for five seconds, then asking what people remember.
+p: B || What is a legibility test? || Checking whether text can be read at a set distance.
+p: B || What is a sample? || The group of people you test with.
+p: B || What is a tally? || A count of answers using marks.
+p: I || How many people are in the sample? || Eight.
+p: I || What distance is the legibility test? || 3 metres.
+p: I || 4 of 8 answered correctly. What percent? || 50%.
+p: I || What percent counts as a problem? || Below 75%.
+p: I || Why get permission before testing at lunch? || To follow school rules and respect people's time.
+p: I || What is a pattern in results? || A result that comes up again and again.
+p: C || Why test people outside this class? || They haven't seen the work, like the real audience.
+p: C || How could a sample of eight mislead you? || It's small and may not represent all students.
+p: C || Why use the same questions for everyone? || So the results can be compared fairly.
+p: C || Name your top problem and how you'll fix it. || Answers vary.
+mis: Thinking the designer's opinion is enough | Testing only with friends | Ignoring results you don't like
+et: Give one result as a percentage. | Name the problem you'll fix first.
+mc: B || Audience testing uses || people from the target audience | only the designer | robots | teachers only || A
+mc: B || The five-second test checks || what people remember | font sizes only | colour codes | file names || A
+mc: B || The legibility test distance is || 3 metres | 30 metres | 3 cm | 300 metres || A
+mc: B || A sample is || the group you test with | a font | a colour | a photo || A
+mc: B || A tally is || a count with marks | a logo | a brief | a crit || A
+mc: B || The sample size here is || 8 | 80 | 1 | 800 || A
+mc: I || 6 of 8 is || 75% | 60% | 68% | 86% || A
+mc: I || 5 of 8 is || 62.5% | 58% | 50% | 85% || A
+mc: I || A result below 75% is || a problem to fix | perfect | ignored | impossible || A
+mc: I || Testing only friends may give || kind but biased answers | perfect data | no answers | a bigger sample || A
+mc: C || A small sample may || not represent all students | always be right | be too big | have no data || A
+mc: C || Asking everyone the same questions || allows fair comparison | wastes time | biases results | is not allowed || A
+sa: B || Define audience testing. || Checking a design with people from the target audience.
+sa: B || Describe the five-second test. || Show the design for five seconds, hide it, then ask what people remember.
+sa: I || Calculate 7 of 8 as a percent. || 87.5%.
+sa: I || Report your lowest-scoring question. || Answers vary.
+sa: I || Describe the pattern in your feeling words. || Answers vary.
+sa: I || Explain why you test people outside this class. || They see it fresh, like the real audience.
+sa: C || Explain how sample size affects your conclusions. || Answers vary; small samples may not represent everyone.
+sa: C || Write your top two problems and how you'll fix them. || Answers vary.
+
+=== COM8.C1 2
+hook: Look at the first and latest versions of almost any famous logo and you'll see the same thing: it was redesigned, often several times. Version 1 is a starting point. The evidence you collected tells you exactly what version 2 needs.
+sc: I can plan changes based on evidence | I can redesign and keep a record of versions | I can show that version 2 is better using a retest
+v: iteration :: Repeating the design cycle to improve the work.
+v: redesign :: Changing a design to fix problems.
+v: evidence-based :: Supported by test results, not just opinion.
+v: before-and-after :: Showing the old and new versions side by side.
+v: retest :: Running the same test again on the new version.
+v: change log :: A record of what changed and why.
+ts: Version 2 || Design challenge || How do I prove my redesign is better?
+tx: Redesign plan (written for this lesson): ¶ 1. List your problems from the crit and the audience test, with evidence. Example: "Only 3 of 8 could read the price from 3 m (38%)." ¶ 2. Plan one change per problem. Example: "Increase the price to 72 point and change it from light green to dark green on white." ¶ 3. Save version 1 as sprout_poster_v1, then make version 2 as sprout_poster_v2. ¶ 4. Keep a change log: change, reason, evidence. ¶ 5. Retest version 2 with eight new audience members using the same questions. ¶ 6. Make a before-and-after panel showing both versions with the old and new percentages.
+src: Original activity written for this lesson.
+st: List problems with evidence | Plan one change per problem | Save version 1 and build version 2 | Keep a change log | Retest and compare results
+org: Problem | Evidence | Change | Old result | New result
+an: Which change made the biggest difference? | Did any change make something worse? | Why retest with new people? | Would you go on to version 3? Why?
+pr: Submit a before-and-after panel, your change log and a paragraph using retest numbers to show whether version 2 is better.
+ex: Evidence to change || 50% thought Sprout was a plant shop. What do you change? || What caused the confusion? || Add "Salads, Wednesdays, $3" larger near the logo || How will you check?
+ex: Improvement || Legibility went from 38% to 88%. Improvement? || Subtract || 50 percentage points || Is it above 75%?
+ex: Side effect || The bigger price pushed the logo to the corner. What now? || Check the hierarchy || Rebalance the layout so the logo and headline lead || Why look at the whole design?
+ex: New sample || Why not retest the same eight people? || They've seen it || They'd remember version 1, so results would be biased || Where will you find eight new people?
+p: B || What is iteration? || Repeating the design cycle to improve the work.
+p: B || What is a redesign? || Changing a design to fix problems.
+p: B || What does evidence-based mean? || Supported by test results, not just opinion.
+p: B || What is a change log? || A record of what changed and why.
+p: B || What is a retest? || Running the same test again on the new version.
+p: I || How should version 2 be named? || sprout_poster_v2.
+p: I || How many changes per problem? || One planned change per problem.
+p: I || A score went from 50% to 75%. How many points better? || 25 percentage points.
+p: I || Why use the same questions in the retest? || So the results can be compared.
+p: I || Why use new people in the retest? || People who saw version 1 would be biased.
+p: I || What goes in a before-and-after panel? || Both versions with old and new results.
+p: C || Why can fixing one problem create another? || Changes affect the whole layout and hierarchy.
+p: C || Why do professionals keep change logs? || To track decisions and explain them to clients.
+p: C || When should you stop iterating? || When the design meets the brief's criteria or time runs out.
+p: C || Explain your biggest improvement with numbers. || Answers vary.
+mis: Thinking redesign means starting over | Changing things without evidence | Assuming version 2 is better without retesting
+et: Name one change and its evidence. | Give your before and after result for one question.
+mc: B || Iteration means || repeating the design cycle | giving up | copying | printing || A
+mc: B || A change log records || what changed and why | the price | the client's name only | nothing || A
+mc: B || Evidence-based means || supported by test results | based on guesses | random | the designer's mood || A
+mc: B || A retest uses || the same test on the new version | a new brief | no audience | a different poster || A
+mc: B || Version 2 should be saved as || sprout_poster_v2 | final | untitled | copy || A
+mc: B || A redesign || fixes problems | starts a new client | deletes the brief | is optional always || A
+mc: I || 38% to 88% is an improvement of || 50 points | 38 points | 88 points | 126 points || A
+mc: I || Retest with new people because || earlier testers are biased | it's faster | they're your friends | it's required by law || A
+mc: I || A before-and-after panel shows || both versions and results | only version 2 | the brief | the mood board || A
+mc: I || Each problem should get || one planned change | no change | ten changes | a new client || A
+mc: C || Fixing one problem can create another because || changes affect the whole layout | problems are random | tests are wrong | clients change || A
+mc: C || Stop iterating when || the design meets the criteria or time runs out | you feel tired | after one minute | never || A
+sa: B || Define iteration. || Repeating the design cycle to improve the work.
+sa: B || Define change log. || A record of what changed and why.
+sa: I || List one problem with its evidence and change. || Answers vary.
+sa: I || Calculate the improvement from 25% to 75%. || 50 percentage points.
+sa: I || Explain why you retest with new people. || Earlier testers would remember version 1.
+sa: I || Describe your before-and-after panel. || Answers vary.
+sa: C || Use retest numbers to argue that version 2 is better. || Answers vary.
+sa: C || Explain whether you would make a version 3. || Answers vary.

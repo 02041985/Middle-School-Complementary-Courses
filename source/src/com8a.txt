@@ -1,0 +1,173 @@
+=== COM8.A1 0
+hook: A local bakery asks you for "something cool." That's not a brief; that's a guess waiting to go wrong. Real designers interview the client and write a brief so everyone agrees on the target before a single sketch is drawn.
+sc: I can identify the client, audience and goal in a design brief | I can ask a client useful questions | I can separate requirements from preferences
+v: design brief :: A document describing a design project, its client, audience, goals and requirements.
+v: client :: The person or organization a designer works for.
+v: target audience :: The specific group the design must appeal to.
+v: visual identity :: The look that makes an organization recognizable: logo, colours, fonts and style.
+v: requirement :: Something the design must do or include.
+v: preference :: Something the client would like but that is not essential.
+ts: Client Interview || Case study || What does the client really need?
+tx: Client brief (written for this lesson): ¶ Client: "Sprout," a new student-run vegetable garden and lunchtime salad stand at our school. ¶ What the client says: "We need a logo and a poster to tell students about Sprout. We sell salads on Wednesdays for $3. We want students to think healthy food can be fun, not boring. We like green, but we're not sure. It has to work on a T-shirt and on a small sticker for the salad boxes. Our audience is mostly Grades 6 to 9." ¶ Task: 1. Highlight the client, audience, goal and every requirement. 2. Underline preferences. 3. Write five questions you would ask the client before designing (for example, "What do you want students to feel when they see the logo?"). 4. Role-play the interview with a partner playing the client, and record the answers. 5. Rewrite the brief in one clear page.
+src: Original activity written for this lesson.
+st: Read the client's description | Highlight requirements and underline preferences | Write five interview questions | Role-play the client interview | Rewrite the brief as one clear page
+org: Client | Audience | Goal | Requirements | Preferences | Deadline
+an: Which requirement will shape the logo most? | Why does "works on a small sticker" matter? | Which of your questions gave the most useful answer? | What would happen if you skipped the interview?
+pr: Write a one-page design brief for Sprout: client, audience, goal, key message, requirements, preferences, deliverables and deadline.
+ex: Requirement or preference || Is "We like green" a requirement? || Is it essential? || A preference; the client is unsure || How could you check?
+ex: Size requirement || What does "works on a small sticker" mean for the logo? || Think about detail at small size || It must be simple and readable at about 3 cm || What details would disappear?
+ex: Good question || Improve "Do you like it?" || Open and specific || "What three words should students think of when they see Sprout?" || Why are open questions better?
+ex: Goal || Write Sprout's goal in one sentence. || Audience + change || Get students in Grades 6 to 9 to see healthy lunches as fun and buy Wednesday salads || Is it measurable?
+p: B || What is a design brief? || A document describing a design project, client, audience, goals and requirements.
+p: B || Who is the client in this brief? || Sprout, the student-run garden and salad stand.
+p: B || Who is the target audience? || Students in Grades 6 to 9.
+p: B || What is a requirement? || Something the design must do or include.
+p: B || What is a preference? || Something the client would like but is not essential.
+p: I || Name two requirements in the Sprout brief. || A logo and poster; the logo must work on a T-shirt and a small sticker.
+p: I || What is a visual identity? || The recognizable look of an organization: logo, colours, fonts and style.
+p: I || What feeling does the client want? || That healthy food can be fun.
+p: I || Write one open question for the client. || For example, "What do you want students to feel?"
+p: I || What are the deliverables? || A logo and a poster.
+p: I || Why must the logo be simple? || It must be readable on a small sticker.
+p: C || Why separate requirements from preferences? || So you know what you must deliver and where you have freedom.
+p: C || How could you test whether "fun" comes across? || Show sketches to Grade 6 to 9 students and ask what words come to mind.
+p: C || What risks come from designing without a brief? || Wasted work and a design that doesn't fit the client's needs.
+p: C || Add one requirement the client forgot. || Answers vary, for example the logo must work in black and white.
+mis: Thinking the client always knows exactly what they want | Starting to design before agreeing on a brief | Treating every client wish as a must
+et: Name one requirement and one preference in the Sprout brief. | Write one good client question.
+mc: B || A client is || who the designer works for | the audience | a font | a printer || A
+mc: B || A design brief describes || the project, client, audience and requirements | the final mark | a camera | only colours || A
+mc: B || The target audience is || Grades 6 to 9 students | parents only | teachers only | nobody || A
+mc: B || "Works on a small sticker" is a || requirement | preference | colour | client || A
+mc: B || "We like green, but we're not sure" is a || preference | requirement | deadline | deliverable || A
+mc: B || A visual identity includes || logo, colours and fonts | the price | the staff list | the timeline only || A
+mc: I || A good client question is || open and specific | yes or no only | rude | about your weekend || A
+mc: I || The deliverables are || a logo and a poster | a video | a website | a podcast || A
+mc: I || A logo for a 3 cm sticker must be || simple | very detailed | full of text | photographic || A
+mc: I || Sprout's goal is to show that healthy food is || fun | boring | expensive | secret || A
+mc: C || Separating requirements from preferences shows || what is essential and where you have freedom | nothing | the price | the font || A
+mc: C || Skipping the interview risks || a design that misses the client's needs | a faster perfect result | nothing | more feedback || A
+sa: B || Define client. || The person or organization a designer works for.
+sa: B || Define requirement. || Something the design must do or include.
+sa: I || List all requirements in the Sprout brief. || A logo and poster; logo works on a T-shirt and small sticker; aimed at Grades 6 to 9; shows healthy food is fun.
+sa: I || Write three open questions for the client. || Answers vary.
+sa: I || Explain why "green" is a preference. || The client is unsure, so it is not essential.
+sa: I || Write Sprout's goal in one sentence. || Answers vary.
+sa: C || Explain why designers interview clients. || Answers vary; to understand needs and avoid wasted work.
+sa: C || Add a missing requirement and justify it. || Answers vary.
+
+=== COM8.A1 1
+hook: Before designers draw a logo, they collect. Colours, textures, fonts, photos, other brands: they pin it all to a mood board until the feeling of the project becomes visible. It's how "fun but healthy" turns into something you can actually see.
+sc: I can research what already exists for a similar audience | I can build a mood board that captures a feeling | I can choose a colour palette and font style from my research
+v: mood board :: A collage of images, colours, fonts and textures that shows the feeling of a design.
+v: competitor :: Another organization trying to reach the same audience.
+v: colour palette :: A small set of colours chosen to work together.
+v: inspiration :: Ideas you learn from, not copy.
+v: plagiarism :: Copying someone else's work and presenting it as your own.
+v: adjective :: A describing word, such as fresh, playful or bold.
+ts: Feel It First || Design challenge || How do I turn a feeling into visual choices?
+tx: Mood board build (written for this lesson): ¶ Step 1, Three words: Choose three adjectives for Sprout, for example fresh, playful, homegrown. ¶ Step 2, Competitor scan: Look at three food or drink brands aimed at teens. Note their colours, fonts and shapes. What makes each feel healthy, fun or neither? ¶ Step 3, Collect: Gather 12 to 15 items: colour swatches, textures (wood, leaves, paper), font samples, photos and shapes that match your three words. Use free-to-use images or your own photos, and record where each came from. ¶ Step 4, Arrange: Group them on a board (paper or digital). ¶ Step 5, Extract: From your board, choose a palette of three to five colours (with hex codes if digital) and one font style (rounded, hand-drawn, bold sans serif and so on).
+src: Original activity written for this lesson.
+st: Choose three adjectives | Scan three competitor brands | Collect 12 to 15 items with sources | Arrange the mood board | Choose a palette and font style
+org: Item | Which adjective it shows | Source
+an: Which adjective was hardest to show visually? | What did competitors do that you want to avoid? | How does your palette support your words? | Where is the line between inspiration and copying?
+pr: Present a mood board with your three adjectives, a three-to-five colour palette, a font style and a source list.
+ex: Adjectives to colours || What colours could show "fresh"? || Think of fresh food || Light greens, bright yellows and white || What would "earthy" add?
+ex: Inspiration vs copying || A competitor uses a leaf in a circle. Can you? || Learn the idea, not the design || You can use a plant idea, but not their shape, colours and layout || How do you make it yours?
+ex: Palette || Why limit to three to five colours? || Think about consistency || So the identity stays recognizable and not messy || What is a hex code?
+ex: Font style || Which font style suits "playful"? || Rounded or hand-drawn || A rounded, friendly sans serif || Which would suit a bank?
+p: B || What is a mood board? || A collage that shows the feeling of a design.
+p: B || What is a colour palette? || A small set of colours chosen to work together.
+p: B || What is a competitor? || Another organization trying to reach the same audience.
+p: B || What is plagiarism? || Copying someone's work and presenting it as your own.
+p: B || How many adjectives do you choose? || Three.
+p: I || Why scan competitors? || To learn what works and how to stand out.
+p: I || How many colours should a palette have here? || Three to five.
+p: I || What colours might show "playful"? || Bright, warm colours such as orange and yellow.
+p: I || Why record sources? || To give credit and check you can legally use them.
+p: I || What font style suits a playful brand? || A rounded or hand-drawn font.
+p: I || What is a hex code? || A code like #4CAF50 that names an exact digital colour.
+p: C || How can a mood board save time later? || It sets the direction so sketches stay on target.
+p: C || Why might copying a competitor hurt Sprout? || It would look unoriginal, confuse people and could be illegal.
+p: C || How could two designers make different mood boards from the same brief? || They choose different adjectives and references.
+p: C || Justify your palette using your adjectives. || Answers vary.
+mis: Thinking a mood board is just decoration | Thinking inspiration means copying | Using every colour you like
+et: Name your three adjectives. | Name your palette colours.
+mc: B || A mood board shows || the feeling of a design | the final logo | a timeline | the budget || A
+mc: B || A colour palette is || a small set of colours that work together | every colour | one colour only | a paint brand || A
+mc: B || A competitor is || another organization with the same audience | your client | your teacher | a font || A
+mc: B || Plagiarism is || copying work as your own | giving credit | sketching | researching || A
+mc: B || This lesson uses how many adjectives? || 3 | 1 | 10 | 0 || A
+mc: B || A mood board needs about || 12 to 15 items | 1 item | 100 items | no items || A
+mc: I || Recording sources lets you || give credit and check permission | skip research | copy freely | hide images || A
+mc: I || A palette here has || three to five colours | twenty colours | one colour | no colours || A
+mc: I || "Fresh" suggests colours like || light greens and yellows | black and grey | dark brown only | neon pink only || A
+mc: I || A hex code names || an exact digital colour | a font | a client | a deadline || A
+mc: C || Using the idea of a plant, but your own design, is || inspiration | plagiarism | illegal | copying || A
+mc: C || A mood board saves time because it || sets the design direction | replaces sketching | finishes the logo | removes the brief || A
+sa: B || Define mood board. || A collage of images, colours, fonts and textures that shows the feeling of a design.
+sa: B || Define plagiarism. || Copying someone else's work and presenting it as your own.
+sa: I || List your three adjectives and one item that shows each. || Answers vary.
+sa: I || Describe one competitor brand and what you learned. || Answers vary.
+sa: I || Name your palette and font style. || Answers vary.
+sa: I || Explain why you recorded sources. || To give credit and check you can use the images.
+sa: C || Explain the difference between inspiration and copying. || Answers vary; inspiration learns ideas, copying takes someone's design.
+sa: C || Justify how your palette supports your adjectives. || Answers vary.
+
+=== COM8.A1 2
+hook: The famous Nike swoosh was one idea among many on a student designer's page. Designers don't hunt for one perfect idea; they sketch dozens of small, fast ones, then pick the strongest. Quantity first, quality second.
+sc: I can sketch many thumbnail ideas quickly | I can explore different approaches to a logo | I can choose ideas using the brief's criteria
+v: thumbnail sketch :: A small, quick drawing used to explore an idea.
+v: ideation :: Generating lots of ideas.
+v: wordmark :: A logo made only from the name in a special font.
+v: symbol :: A picture or mark that stands for something.
+v: combination mark :: A logo with both a symbol and the name.
+v: shortlist :: A small group of the best ideas chosen for further work.
+ts: Thirty Thumbnails || Design challenge || How do I find a strong idea?
+tx: Thirty thumbnails (written for this lesson): ¶ Divide two pages into 15 boxes each, about 4 cm wide. ¶ Round 1, Wordmarks (8 minutes): Ten ways to write "Sprout": letters growing, a leaf as the dot of an "i" (there isn't one, so invent!), letters made of vegetables, stacked letters. ¶ Round 2, Symbols (8 minutes): Ten symbols: seedlings, salad bowls, smiling vegetables, a fork that is also a plant. ¶ Round 3, Combinations (8 minutes): Ten combination marks mixing your best wordmarks and symbols. ¶ Rules: pencil only, no erasing, about 45 seconds each, no detail. ¶ Shortlist (10 minutes): Score each idea from 1 to 3 on three brief criteria: works small, looks fun and healthy, fits Grades 6 to 9. Circle your top three. Swap with a partner who picks their favourite of your three and says why.
+src: Original activity written for this lesson.
+st: Draw ten wordmark thumbnails | Draw ten symbol thumbnails | Draw ten combination marks | Score ideas against three criteria | Shortlist three and get partner input
+org: Idea number | Works small (1–3) | Fun and healthy (1–3) | Fits audience (1–3) | Total
+an: Did your best idea come early or late? | Why no erasing? | Which approach (wordmark, symbol or combination) suits Sprout best? | What did your partner see that you didn't?
+pr: Submit your 30 thumbnails with scores and three shortlisted ideas redrawn larger and cleaner, each with a one-sentence explanation.
+ex: Wordmark || What makes a wordmark different from a symbol? || Letters vs image || A wordmark is only the name in a special style || Name a famous wordmark.
+ex: Small-size test || Will a detailed salad drawing work on a 3 cm sticker? || Detail disappears small || Probably not; simpler shapes read better || How could you simplify it?
+ex: Scoring || An idea scores 3, 1 and 2. Total? || Add the scores || 6 out of 9 || Which criterion needs work?
+ex: Quantity first || Why sketch 30 ideas when you need one? || Early ideas are obvious || More ideas means more chance of an original, strong one || Did your best idea come late?
+p: B || What is a thumbnail sketch? || A small, quick drawing used to explore an idea.
+p: B || What is ideation? || Generating lots of ideas.
+p: B || What is a wordmark? || A logo made only from the name in a special font.
+p: B || What is a symbol? || A picture or mark that stands for something.
+p: B || What is a combination mark? || A logo with both a symbol and the name.
+p: I || How long should each thumbnail take? || About 45 seconds.
+p: I || Why use pencil and no erasing? || To keep ideas flowing instead of perfecting.
+p: I || Name the three scoring criteria. || Works small, looks fun and healthy, fits Grades 6 to 9.
+p: I || What is a shortlist? || A small group of the best ideas.
+p: I || How many ideas go on the shortlist? || Three.
+p: I || An idea scores 2, 3 and 3. What is its total? || 8 out of 9.
+p: C || Why are first ideas often the weakest? || They are the most obvious ones everyone thinks of.
+p: C || Why ask a partner to choose from your shortlist? || A fresh viewer sees it like the audience will.
+p: C || When would a wordmark suit a brand better than a symbol? || When the name itself is short and memorable.
+p: C || Explain why your top idea fits the brief. || Answers vary.
+mis: Thinking the first idea is the best | Thinking sketches must look finished | Picking favourites without checking the brief
+et: How many thumbnails did you draw? | Name your top idea and its total score.
+mc: B || A thumbnail sketch is || small and quick | large and detailed | a photo | a font || A
+mc: B || Ideation means || generating lots of ideas | choosing one idea | printing | testing || A
+mc: B || A wordmark is made of || the name in a special font | a picture only | a photo | colours only || A
+mc: B || A combination mark has || a symbol and the name | only a symbol | only colours | no name || A
+mc: B || Each thumbnail takes about || 45 seconds | 45 minutes | 4 hours | 4 days || A
+mc: B || A shortlist is || a small group of best ideas | every idea | the brief | the palette || A
+mc: I || No erasing helps you || keep ideas flowing | make perfect lines | slow down | stop early || A
+mc: I || A detailed drawing on a tiny sticker || loses detail | looks clearer | grows | changes colour || A
+mc: I || Scores of 3, 1 and 2 total || 6 | 5 | 9 | 3 || A
+mc: I || The scoring criteria come from || the brief | your favourite colour | a coin toss | the competitor || A
+mc: C || First ideas are often weakest because they are || the most obvious | the most original | too detailed | always wrong || A
+mc: C || A partner's choice helps because they || see it fresh, like the audience | designed it | know the answer | are the client || A
+sa: B || Define thumbnail sketch. || A small, quick drawing used to explore an idea.
+sa: B || Name the three types of logo you sketched. || Wordmark, symbol and combination mark.
+sa: I || Score one idea on all three criteria. || Answers vary.
+sa: I || Explain why you sketched quickly without erasing. || To generate many ideas instead of perfecting one.
+sa: I || Describe your top three ideas. || Answers vary.
+sa: I || What did your partner choose and why? || Answers vary.
+sa: C || Explain why quantity leads to quality in ideation. || Answers vary; more ideas means more chance of a strong, original one.
+sa: C || Justify your final choice using the brief. || Answers vary.

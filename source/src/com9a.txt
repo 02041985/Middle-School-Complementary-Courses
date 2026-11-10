@@ -1,0 +1,173 @@
+=== COM9.A1 0
+hook: Every film, series and podcast you've watched started as a pitch: a few sentences that made someone say "yes, make that." Producers hear hundreds of ideas. The ones that get made are clear about the story, the audience and why it matters.
+sc: I can generate and choose an idea for a short production | I can write a logline and a treatment | I can pitch my idea to a group
+v: production :: A media project such as a video, podcast or animation.
+v: genre :: A type of production, such as documentary, ad, news story, drama or comedy.
+v: logline :: A one-sentence summary of a production's story and hook.
+v: treatment :: A short written description of a production: story, style, audience and length.
+v: pitch :: A short, persuasive presentation of an idea.
+v: producer :: The person who organizes a production and decides what gets made.
+ts: Greenlight Panel || Design challenge || How do I pitch an idea people want to see?
+tx: Production brief (written for this lesson): ¶ Make a 60-to-90-second video or a 3-minute podcast episode for students at our school. Choose a genre: mini-documentary (for example, the custodian's day), public service announcement (for example, phone-free lunches), how-to (for example, tying a tie), news feature or short fiction. ¶ Logline formula: In [length], [who or what] [does what], so that [audience] [learns or feels what]. Example: "In 90 seconds, a Grade 9 student follows the custodian before sunrise, so students see who keeps the school running." ¶ Treatment (150 to 200 words): story or content, genre and style, target audience, length, locations, people involved (with consent) and why it matters. ¶ Greenlight panel: Teams pitch for one minute. The panel scores originality, audience appeal and whether it can be made in three weeks.
+src: Original activity written for this lesson.
+st: Brainstorm five ideas | Choose one idea and genre | Write a logline | Write a treatment of 150 to 200 words | Pitch to the greenlight panel
+org: Idea | Genre | Audience | Can we make it in 3 weeks?
+an: Which idea got the strongest reaction, and why? | Was your logline clear to someone who knew nothing about it? | What did the panel worry about? | How will you make the idea doable in three weeks?
+pr: Submit your logline, treatment and the panel's scores with one change you'll make in response.
+ex: Logline || Write a logline for a phone-free lunch PSA. || Use the formula || "In 60 seconds, two friends rediscover lunch without phones, so students try one phone-free lunch a week." || Is the audience clear?
+ex: Genre || "The custodian's day" fits which genre? || Real people, real events || Mini-documentary || What would make it fiction?
+ex: Feasibility || A team pitches a car chase. Problem? || Can it be made safely in three weeks? || Not safe or doable; try a smaller idea with the same energy || Suggest an alternative.
+ex: Treatment || What belongs in a treatment that isn't in the logline? || Details || Style, locations, people, length and why it matters || How long is a treatment?
+p: B || What is a production? || A media project such as a video or podcast.
+p: B || What is a genre? || A type of production, such as documentary or comedy.
+p: B || What is a logline? || A one-sentence summary of a production's story and hook.
+p: B || What is a treatment? || A short written description of a production's story, style, audience and length.
+p: B || What is a pitch? || A short, persuasive presentation of an idea.
+p: I || How long is the video in this brief? || 60 to 90 seconds.
+p: I || How long is a treatment here? || 150 to 200 words.
+p: I || Name three genres in the brief. || For example, mini-documentary, PSA and how-to.
+p: I || What does the greenlight panel score? || Originality, audience appeal and whether it can be made in three weeks.
+p: I || What does a producer do? || Organizes a production and decides what gets made.
+p: I || Why must people in the production give consent? || To respect their privacy and rights.
+p: C || Why does a good idea sometimes get rejected? || It may not be doable with the time, people or equipment available.
+p: C || How does knowing the audience shape a pitch? || You can explain why they'd care.
+p: C || Why write a logline before a script? || It keeps the whole production focused on one clear idea.
+p: C || Write a logline for your own idea. || Answers vary.
+mis: Thinking bigger ideas make better productions | Skipping planning to start filming | Thinking a pitch is just describing the idea
+et: Write your logline. | Name your genre and audience.
+mc: B || A logline is || one sentence | a full script | a shot list | a budget || A
+mc: B || A treatment describes || story, style, audience and length | camera prices | the final cut | credits only || A
+mc: B || A pitch is || a short persuasive presentation | a camera angle | a sound effect | a contract || A
+mc: B || A documentary shows || real people and events | only cartoons | made-up worlds only | nothing || A
+mc: B || The video length is || 60 to 90 seconds | 60 minutes | 9 seconds | 9 hours || A
+mc: B || A genre is || a type of production | a camera | a script | a location || A
+mc: I || A PSA is || a public service announcement | a private sales ad | a podcast setting | a picture size || A
+mc: I || The panel checks whether the idea can be made in || three weeks | three years | three hours | one minute || A
+mc: I || A treatment is about || 150 to 200 words | 5 words | 5,000 words | one letter || A
+mc: I || People in a production must give || consent | money | scripts | cameras || A
+mc: C || A car-chase idea is rejected mainly because || it isn't safe or doable | it's boring | it's too short | it has no genre || A
+mc: C || Writing a logline first helps || keep the production focused | waste time | skip the treatment | avoid an audience || A
+sa: B || Define logline. || A one-sentence summary of a production's story and hook.
+sa: B || Define treatment. || A short written description of a production: story, style, audience and length.
+sa: I || Write a logline using the formula. || Answers vary.
+sa: I || Name your genre and explain why it fits your idea. || Answers vary.
+sa: I || List three things in your treatment. || Answers vary.
+sa: I || What did the panel say about your pitch? || Answers vary.
+sa: C || Explain why feasibility matters in choosing an idea. || Answers vary; it must be doable with the time and resources.
+sa: C || Describe one change you made after the pitch. || Answers vary.
+
+=== COM9.A1 1
+hook: Even unscripted shows and podcasts have scripts: questions, narration and an outline of what happens when. A script is the blueprint everyone on the team reads from, so the camera operator, the host and the editor all build the same thing.
+sc: I can write a script in two-column format | I can write narration that sounds natural when spoken | I can time my script to fit the length
+v: script :: The written plan of words and actions in a production.
+v: two-column script :: A script with visuals on the left and audio on the right.
+v: narration :: Words spoken over the visuals, often by an unseen voice.
+v: dialogue :: Words spoken by people on screen.
+v: interview question :: A question planned to get a person to share information or a story.
+v: read-through :: Reading the script aloud to check timing and flow.
+ts: Script It || Design challenge || How do I write words meant to be heard?
+tx: Two-column script (written for this lesson): ¶ VIDEO | AUDIO example for "The custodian's day": ¶ Shot 1: Wide shot, dark school entrance at 6 a.m. | Narration: "At six in the morning, the school is silent. Except for one person." ¶ Shot 2: Close-up, keys unlocking the door. | Sound: keys jingling. ¶ Shot 3: Medium shot, Mr. Okafor pushing a cart. | Interview: "I like being the first one here. It's peaceful." ¶ Writing for the ear: short sentences, everyday words, one idea at a time, read it aloud. ¶ Timing: spoken English is about 2.5 words per second, so 60 seconds is about 150 words of narration and interview. ¶ For a podcast, use the audio column only, adding music and sound cues. For a documentary, write planned interview questions instead of the answers.
+src: Original activity written for this lesson.
+st: Set up a two-column script | Write the opening three shots and their audio | Write narration for the ear | Write interview questions if needed | Time the script with a read-through
+org: Shot | Video (what we see) | Audio (what we hear) | Seconds
+an: Did your narration sound natural when read aloud? | Was your script too long or too short? | What did you cut? | How will the camera operator use your script?
+pr: Submit a complete two-column script (or podcast audio script) timed to fit your length, with a word count.
+ex: Timing || How many words fit in 90 seconds? || 2.5 words per second || About 225 words || What if you have 300?
+ex: Writing for the ear || Rewrite "Custodial staff undertake extensive early-morning preparatory duties." || Short, everyday words || "The custodians get here early to get everything ready." || Read both aloud.
+ex: Interview question || Improve "Do you like your job?" || Open question || "What's your favourite part of the day, and why?" || Why are open questions better?
+ex: Two columns || Where does a sound effect go? || What we hear || In the audio column || Where does a camera angle go?
+p: B || What is a script? || The written plan of words and actions in a production.
+p: B || What goes in the left column of a two-column script? || The video: what we see.
+p: B || What goes in the right column? || The audio: what we hear.
+p: B || What is narration? || Words spoken over the visuals.
+p: B || What is dialogue? || Words spoken by people on screen.
+p: I || About how many words are spoken per second? || 2.5.
+p: I || How many words fit in 60 seconds? || About 150.
+p: I || What is a read-through? || Reading the script aloud to check timing and flow.
+p: I || Name two tips for writing for the ear. || Short sentences and everyday words.
+p: I || What do you write for a documentary interview? || Planned questions, not the answers.
+p: I || What does a podcast script include? || The audio column with words, music and sound cues.
+p: C || Why do unscripted productions still need scripts? || To plan structure, questions and timing.
+p: C || Why read a script aloud before filming? || To hear awkward phrasing and check timing.
+p: C || How does a script help the editor? || It shows the planned order of shots and sounds.
+p: C || Write an open interview question for your production. || Answers vary.
+mis: Thinking documentaries need no script | Writing narration like an essay | Ignoring timing until editing
+et: How many words fit your production's length? | Write one line of narration for the ear.
+mc: B || A two-column script separates || video and audio | heroes and villains | old and new | cost and time || A
+mc: B || Narration is || words spoken over visuals | a camera angle | a costume | a light || A
+mc: B || Dialogue is spoken by || people on screen | the editor only | the audience | nobody || A
+mc: B || The video column shows || what we see | what we hear | the budget | the credits || A
+mc: B || A read-through means || reading the script aloud | filming | editing | publishing || A
+mc: B || A script is a production's || written plan | final video | camera | microphone || A
+mc: I || Spoken English is about || 2.5 words per second | 25 words per second | 1 word per minute | 100 words per second || A
+mc: I || 60 seconds fits about || 150 words | 15 words | 1,500 words | 600 words || A
+mc: I || A sound effect goes in the || audio column | video column | title | credits || A
+mc: I || A good interview question is || open | yes or no | rude | very long || A
+mc: C || Even unscripted shows plan || structure and questions | nothing | only credits | only music || A
+mc: C || Reading aloud catches || awkward phrasing and timing | camera faults | lighting errors | copyright || A
+sa: B || Define narration. || Words spoken over the visuals, often by an unseen voice.
+sa: B || Describe a two-column script. || Visuals on the left and audio on the right.
+sa: I || Calculate the words for a 90-second video. || About 225 words.
+sa: I || Rewrite a formal sentence for the ear. || Answers vary.
+sa: I || Write two open interview questions. || Answers vary.
+sa: I || Report your script's word count and timing. || Answers vary.
+sa: C || Explain why scripts matter even for documentaries. || Answers vary.
+sa: C || Explain what you cut after your read-through and why. || Answers vary.
+
+=== COM9.A1 2
+hook: On a real set, a day of filming costs thousands of dollars, so nobody arrives wondering what to shoot. A storyboard shows every shot, a shot list orders them for the day and a schedule makes sure the whole team, and the batteries, are ready.
+sc: I can draw a storyboard for my production | I can make a shot list grouped by location | I can plan a production schedule with roles
+v: storyboard :: A series of sketches showing each shot in order.
+v: shot list :: A list of every shot needed, often grouped by location.
+v: production schedule :: A plan of what will be filmed or recorded, when and by whom.
+v: crew roles :: Jobs on a production, such as director, camera operator, sound recordist and editor.
+v: location :: A place where filming or recording happens.
+v: contingency plan :: A backup plan if something goes wrong.
+ts: Plan the Shoot || Design challenge || How do I get ready to film efficiently?
+tx: Pre-production pack (written for this lesson): ¶ 1. Storyboard: one frame per shot from your script, with a sketch, shot type (wide, medium, close-up), camera movement and seconds. Stick figures are fine. ¶ 2. Shot list: list every shot, then group by location so you film everything in one place before moving. Shots can be filmed out of order. ¶ 3. Crew roles: assign director, camera operator, sound recordist and editor. Everyone has a backup role. ¶ 4. Schedule: three filming periods. Include set-up and pack-up time, device charging and permission checks for locations and people. ¶ 5. Contingency plan: what if a person is absent, a location is busy or a battery dies?
+src: Original activity written for this lesson.
+st: Draw a storyboard frame for every shot | Make a shot list grouped by location | Assign crew roles | Build a three-period schedule | Write a contingency plan
+org: Shot number | Location | Shot type | People needed | Period
+an: Why film out of order? | Which location has the most shots? | What's your biggest risk, and what's the backup? | How do roles help a team work faster?
+pr: Submit a pre-production pack: storyboard, shot list by location, crew roles, schedule and contingency plan.
+ex: Out of order || Shots 1 and 9 are both at the front entrance. When do you film them? || Group by location || Together, in the same session || Why does this save time?
+ex: Storyboard frame || Draw shot 2 from the custodian example. || Sketch, type, seconds || Close-up of keys in a lock, static, 3 seconds || What angle would you choose?
+ex: Roles || Who listens on headphones during filming? || Think about crew roles || The sound recordist || Why is that important?
+ex: Contingency || The interviewee is away on filming day. Plan B? || Have a backup || Film B-roll and location shots instead, and reschedule the interview || What else could you prepare?
+p: B || What is a storyboard? || A series of sketches showing each shot in order.
+p: B || What is a shot list? || A list of every shot needed.
+p: B || What is a production schedule? || A plan of what will be filmed, when and by whom.
+p: B || Name three crew roles. || For example, director, camera operator and sound recordist.
+p: B || What is a location? || A place where filming happens.
+p: I || What goes in a storyboard frame? || A sketch, shot type, camera movement and seconds.
+p: I || Why group the shot list by location? || To film everything in one place before moving.
+p: I || Can shots be filmed out of order? || Yes.
+p: I || What is a contingency plan? || A backup plan if something goes wrong.
+p: I || Name two things to schedule besides filming. || Set-up time and charging devices.
+p: I || What permissions do you need? || For locations and for people who appear.
+p: C || Why does planning save money on real productions? || Time on set is expensive, so wasted time costs money.
+p: C || Why give everyone a backup role? || So the shoot continues if someone is absent.
+p: C || How does a storyboard help the director? || Everyone sees exactly what each shot should look like.
+p: C || Describe your biggest risk and backup. || Answers vary.
+mis: Thinking storyboards need good drawing skills | Filming shots in script order | Forgetting set-up and charging time
+et: Name your crew role. | Write one contingency plan.
+mc: B || A storyboard is || sketches of each shot in order | a script only | a final video | a budget || A
+mc: B || A shot list lists || every shot needed | crew birthdays | fonts | prices || A
+mc: B || A location is || where filming happens | a camera | a script | a role || A
+mc: B || The sound recordist || records and monitors audio | draws storyboards | writes credits | acts || A
+mc: B || A contingency plan is || a backup plan | the main plan | a shot type | a genre || A
+mc: B || Stick figures in storyboards are || fine | not allowed | required to be perfect | illegal || A
+mc: I || Group shots by || location | colour | alphabet | length || A
+mc: I || Shots can be filmed || out of order | only in order | never | only once || A
+mc: I || A schedule should include || set-up and charging time | only filming time | nothing | lunch menus || A
+mc: I || Before filming people, you need || their permission | their phone | their script | their camera || A
+mc: C || Backup roles help because || the shoot continues if someone is absent | they confuse people | they slow work | they cost money || A
+mc: C || Planning saves money because || time on set is expensive | cameras are free | it adds shots | it removes crew || A
+sa: B || Define storyboard. || A series of sketches showing each shot in order.
+sa: B || List four crew roles. || Director, camera operator, sound recordist and editor.
+sa: I || Explain why you group shots by location. || To film everything in one place and save time.
+sa: I || Describe one storyboard frame. || Answers vary.
+sa: I || List what your schedule includes. || Answers vary.
+sa: I || Name the permissions your production needs. || Answers vary.
+sa: C || Write a contingency plan for two risks. || Answers vary.
+sa: C || Explain how pre-production saves time on filming days. || Answers vary.

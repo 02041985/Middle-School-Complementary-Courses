@@ -1,0 +1,173 @@
+=== COM9.C1 0
+hook: News clips, influencer videos and ads all use the same tools you've just learned: shot choices, music, editing and words. Once you know how they're built, you can see how they're trying to make you think or feel, and decide for yourself.
+sc: I can identify techniques media makers use to shape meaning | I can recognize bias and missing perspectives | I can ask critical questions about any media
+v: media literacy :: The ability to access, analyze, evaluate and create media.
+v: technique :: A choice a media maker uses on purpose, such as music, angle or editing.
+v: bias :: Favouring one side or view, sometimes without saying so.
+v: perspective :: The point of view a message comes from.
+v: target audience :: The group a message is designed to reach.
+v: sponsored content :: Media paid for by a company, sometimes made to look like ordinary content.
+ts: Media Detectives || Case study || How do media makers shape what we think?
+tx: Five key questions (written for this lesson): ¶ 1. Who made this, and why? ¶ 2. Who is the target audience? ¶ 3. What techniques are used to get my attention or shape my feelings? ¶ 4. What views or people are left out? ¶ 5. How might different people understand this differently? ¶ Two clips, described: Clip A: an ad for an energy drink. Fast cuts every second, loud music, low-angle shots of skateboarders, the brand logo every few seconds, no information about ingredients. Clip B: a local news report on a new skate park. Wide shots of the park, interviews with two teens and the mayor, quiet background, no interview with neighbours who objected to the noise. ¶ Task: Apply the five questions to both clips, then to one approved real clip your teacher shows.
+src: Original activity written for this lesson.
+st: Learn the five key questions | Analyze Clip A | Analyze Clip B | Analyze a real clip | Compare the techniques across all three
+org: Question | Clip A | Clip B | Real clip
+an: Which clip was most obviously trying to persuade you? | Which missing perspective in Clip B matters most? | Which techniques did you also use in your production? | Why can bias be hard to notice?
+pr: Write a one-page media analysis of the real clip using all five key questions and naming at least three techniques.
+ex: Technique || What do fast cuts and loud music do in Clip A? || Think about feeling || They create energy and excitement linked to the drink || What do they hide?
+ex: Missing perspective || Who is missing from Clip B? || Who might disagree? || Neighbours who objected to the noise || How does that change the story?
+ex: Sponsored content || An influencer raves about headphones. What should you ask? || Who made this, and why? || Was the influencer paid or given the product? || Where would you look for that?
+ex: Angle || Why film skateboarders from a low angle? || Effect of angles || It makes them look powerful and cool || Where did you use low angles?
+p: B || What is media literacy? || The ability to access, analyze, evaluate and create media.
+p: B || What is a technique? || A choice a media maker uses on purpose.
+p: B || What is bias? || Favouring one side or view.
+p: B || What is perspective? || The point of view a message comes from.
+p: B || What is sponsored content? || Media paid for by a company.
+p: I || Name the five key questions. || Who made it and why; audience; techniques; what's left out; different interpretations.
+p: I || Name two techniques in Clip A. || Fast cuts and loud music.
+p: I || What information is missing from Clip A? || Ingredients and health information.
+p: I || Who is interviewed in Clip B? || Two teens and the mayor.
+p: I || Who is left out of Clip B? || Neighbours who objected.
+p: I || What should you ask about an influencer's review? || Whether they were paid or given the product.
+p: C || Why can bias be hard to notice? || It is often in what is left out or in subtle choices.
+p: C || How could Clip B be made more balanced? || Include the neighbours' concerns.
+p: C || Is all persuasion bad? || No; a PSA persuades for good reasons, but you should still recognize it.
+p: C || Name a technique from your production and its effect. || Answers vary.
+mis: Thinking news is always neutral | Thinking ads only work on other people | Thinking bias always means lying
+et: Name the five key questions. | Name one technique and its effect.
+mc: B || Media literacy includes || analyzing and evaluating media | only watching | only making | ignoring media || A
+mc: B || Bias means || favouring one side | being neutral | a camera | a fade || A
+mc: B || Sponsored content is || paid for by a company | always news | free of persuasion | illegal || A
+mc: B || A technique is || a deliberate choice | an accident | a font only | a rumour || A
+mc: B || Perspective is || a point of view | a lens | a microphone | a cut || A
+mc: B || The first key question is || who made this, and why? | how long is it? | what colour is it? | is it funny? || A
+mc: I || Fast cuts and loud music create || energy | calm | silence | boredom || A
+mc: I || Clip B leaves out || neighbours who objected | the mayor | teens | the park || A
+mc: I || A low angle makes subjects look || powerful | weak | small | sleepy || A
+mc: I || For an influencer review, ask || whether they were paid | their favourite colour | their height | nothing || A
+mc: C || Bias is often hidden in || what is left out | the credits | the file name | the volume only || A
+mc: C || A PSA || persuades for a good reason | is never persuasive | is always biased badly | is an ad for drinks || A
+sa: B || Define media literacy. || The ability to access, analyze, evaluate and create media.
+sa: B || Define sponsored content. || Media paid for by a company, sometimes made to look like ordinary content.
+sa: I || Apply two key questions to Clip A. || Answers vary.
+sa: I || Explain the missing perspective in Clip B. || Neighbours who objected to the noise were not interviewed.
+sa: I || Name three techniques from the real clip. || Answers vary.
+sa: I || How could Clip B be more balanced? || Include the neighbours' views.
+sa: C || Explain why bias is hard to notice. || Answers vary.
+sa: C || Name a technique you used and the effect you wanted. || Answers vary.
+
+=== COM9.C1 1
+hook: Film studios hold test screenings before release, sometimes changing endings because audiences were confused. You know every frame of your production, which is exactly why you can't judge it fresh. A test screening shows what a real viewer experiences.
+sc: I can plan and run a test screening | I can collect useful feedback with a short survey | I can decide what to change from the results
+v: test screening :: Showing an unfinished production to an audience to get feedback.
+v: viewer survey :: A short set of questions viewers answer after watching.
+v: comprehension :: Whether viewers understood the message.
+v: engagement :: Whether viewers stayed interested.
+v: rating scale :: Answers on a scale, such as 1 to 5.
+v: fine cut :: An improved edit after the rough cut, close to final.
+ts: Test Screening || Design challenge || What does a real audience think of my production?
+tx: Test screening plan (written for this lesson): ¶ Audience: six to ten students from your target audience who haven't seen your work, with your teacher's permission. ¶ Before: Tell them only the title. Don't explain. ¶ During: Watch their faces. Note when they laugh, look away or look confused, with the time code. ¶ After, survey (anonymous): 1. In one sentence, what was it about? 2. Rate how interesting it was, 1 to 5. 3. Rate how clear the sound was, 1 to 5. 4. When, if ever, did you lose interest? 5. What one thing would you change? ¶ Analyze: Compare their one-sentence summaries with your logline. Calculate the average rating for questions 2 and 3. Look for any time code noted by two or more people. ¶ Example: ratings of 4, 3, 5, 4, 4 and 4 for interest average 24 ÷ 6 = 4.
+src: Original activity written for this lesson.
+st: Recruit a fresh audience | Screen without explaining | Note reactions with time codes | Collect the survey | Analyze summaries, averages and patterns
+org: Time code | Reaction | How many viewers
+an: Did viewers' summaries match your logline? | Where did interest drop? | Was sound a problem? | Which suggestion will you act on?
+pr: Write a screening report: survey results with averages, comparison with your logline, problem moments and three planned changes for your fine cut.
+ex: Average || Sound ratings: 2, 3, 3, 2, 4. Average? || Add, then divide by 5 || 14 ÷ 5 = 2.8 || Is sound a problem?
+ex: Comprehension || Your logline is about the custodian's early start, but viewers say "it's about cleaning." Problem? || Compare messages || The key idea of who keeps the school running isn't landing || What could fix it?
+ex: Engagement || Three viewers looked away at 0:42. What's there? || Check the timeline || A long static interview shot || How could B-roll help?
+ex: Fair test || Why not explain your video before showing it? || Real viewers get no explanation || Explaining would change what they understand || What do real viewers know?
+p: B || What is a test screening? || Showing an unfinished production to an audience for feedback.
+p: B || What is comprehension? || Whether viewers understood the message.
+p: B || What is engagement? || Whether viewers stayed interested.
+p: B || What is a rating scale? || Answers on a scale, such as 1 to 5.
+p: B || What is a fine cut? || An improved edit close to final.
+p: I || How many viewers should you screen for? || Six to ten.
+p: I || Why keep the survey anonymous? || So viewers answer honestly.
+p: I || Ratings of 5, 4, 4 and 3. Average? || 4.
+p: I || What do you compare viewers' summaries with? || Your logline.
+p: I || What is a time code? || The time in the video when something happens.
+p: I || When is a moment a pattern? || When two or more viewers react at the same time code.
+p: C || Why don't you explain the video before screening? || Real viewers won't get an explanation.
+p: C || Why watch faces during the screening? || Reactions show engagement that surveys might miss.
+p: C || How do you decide which suggestions to use? || Look for patterns and suggestions that help meet the brief.
+p: C || Name one change you'll make and the evidence for it. || Answers vary.
+mis: Thinking your own opinion of your work is enough | Explaining your video to viewers first | Changing everything one person suggests
+et: Give your average interest rating. | Name one problem moment and your fix.
+mc: B || A test screening shows || an unfinished production for feedback | the final film only | the script | a trailer only || A
+mc: B || Comprehension means viewers || understood the message | liked the music | left early | were paid || A
+mc: B || Engagement means viewers || stayed interested | understood grammar | were bored | left || A
+mc: B || A fine cut is || an improved edit close to final | the first edit | a storyboard | a script || A
+mc: B || A rating scale might go from || 1 to 5 | A to Z | red to blue | cats to dogs || A
+mc: B || The screening audience should be || fresh to the work | your crew | your editor | the teacher only || A
+mc: I || 2, 3, 3, 2 and 4 average || 2.8 | 3.2 | 14 | 2 || A
+mc: I || Surveys should be || anonymous | signed | skipped | public || A
+mc: I || A pattern is a reaction from || two or more viewers | one viewer | nobody | the director || A
+mc: I || Summaries are compared with your || logline | budget | microphone | credits || A
+mc: C || Don't explain the video first because || real viewers won't get an explanation | it takes too long | it's rude | it's illegal || A
+mc: C || Use suggestions that || form patterns and meet the brief | come from one person only | are the loudest | are random || A
+sa: B || Define test screening. || Showing an unfinished production to an audience to get feedback.
+sa: B || Define engagement. || Whether viewers stayed interested.
+sa: I || Calculate the average of 3, 4, 5, 4 and 4. || 4.
+sa: I || Compare viewers' summaries with your logline. || Answers vary.
+sa: I || List problem moments with time codes. || Answers vary.
+sa: I || Explain why the survey is anonymous. || So viewers answer honestly.
+sa: C || Explain how you chose which feedback to act on. || Answers vary.
+sa: C || Write three planned changes for your fine cut with evidence. || Answers vary.
+
+=== COM9.C1 2
+hook: The difference between a school project and a professional production is often the last 10%: colour that matches from shot to shot, clean sound, typo-free titles and an ending that lands. That final polish is what this lesson is for.
+sc: I can apply a quality checklist to my production | I can fix technical problems in picture and sound | I can finalize and export a polished production
+v: quality :: How well a product meets professional standards and its purpose.
+v: colour correction :: Adjusting shots so colour and brightness match.
+v: pacing :: How fast or slow a production feels.
+v: continuity :: Keeping details consistent from shot to shot.
+v: final cut :: The finished, approved version of the edit.
+v: export settings :: The format and quality chosen when saving the finished video.
+ts: Final Polish || Design challenge || What makes a production feel professional?
+tx: Quality checklist (written for this lesson): ¶ Picture: shots are steady and in focus; colour and brightness match between shots; no unplanned black frames or flashes. ¶ Sound: voices are clear and loudest; no sudden jumps in volume; music fades out rather than stopping suddenly; room tone fills gaps. ¶ Story: the first five seconds hook the viewer; pacing has no slow spots identified in the screening; the ending is clear. ¶ Text: titles and lower thirds (name captions) are spelled correctly and on screen long enough to read twice; credits list crew, people who appeared and every music and image source. ¶ Rules: everyone on screen gave consent; all music and images are licensed. ¶ Length: within the brief. ¶ Work through the checklist in pairs: one plays, one checks. Fix every "no", then export with the settings your teacher gives (for example, 1080p MP4).
+src: Original activity written for this lesson.
+st: Work through the checklist with a partner | Fix picture problems | Fix sound problems | Check text, credits and permissions | Export the final cut
+org: Checklist item | Yes or no | Fix needed | Fixed?
+an: Which category had the most problems? | Which fix made the biggest difference? | Is your production within the time limit? | What would you do with one more week?
+pr: Submit your final cut, the completed checklist and a paragraph describing your three most important polish fixes.
+ex: Colour matching || One shot is blue and the next is orange. Fix? || Colour correction || Adjust temperature so both look natural and match || Why does it matter?
+ex: Text time || How long should a lower third stay on screen? || Read it twice || Long enough to read twice, often about 3 to 4 seconds || Test it on a friend.
+ex: Pacing || The screening said 0:30 to 0:45 felt slow. Fix? || Trim or cover || Trim pauses and add B-roll to speed it up || Will it still make sense?
+ex: Ending || The music cuts off suddenly at the end. Fix? || Smooth the audio || Add a fade-out on the music and end on a strong final shot || What makes an ending land?
+p: B || What is quality? || How well a product meets professional standards and its purpose.
+p: B || What is colour correction? || Adjusting shots so colour and brightness match.
+p: B || What is pacing? || How fast or slow a production feels.
+p: B || What is continuity? || Keeping details consistent from shot to shot.
+p: B || What is a final cut? || The finished, approved version of the edit.
+p: I || What is a lower third? || A name caption at the bottom of the screen.
+p: I || How long should text stay on screen? || Long enough to read twice.
+p: I || What should credits include? || Crew, people who appeared, and music and image sources.
+p: I || How should music end? || With a fade-out.
+p: I || What must you confirm about people on screen? || That they gave consent.
+p: I || What is a common export format? || 1080p MP4.
+p: C || Why does the first five seconds matter most? || Viewers decide quickly whether to keep watching.
+p: C || Why check with a partner rather than alone? || A fresh viewer notices problems you've stopped seeing.
+p: C || How can poor sound lower quality more than poor picture? || Viewers can't follow a message they can't hear.
+p: C || Describe your most important polish fix. || Answers vary.
+mis: Thinking polish means adding effects | Exporting without checking credits and permissions | Ignoring small spelling errors in titles
+et: Name two checklist items you fixed. | What is your final running time?
+mc: B || Colour correction makes shots || match | louder | shorter | blurry || A
+mc: B || Pacing is || how fast a production feels | the volume | the colour | the font || A
+mc: B || Continuity keeps details || consistent between shots | random | hidden | louder || A
+mc: B || A final cut is || the finished version | the first draft | a storyboard | a logline || A
+mc: B || A lower third is || a name caption | a camera | a microphone | a shot list || A
+mc: B || Music at the end should || fade out | stop suddenly | get louder | repeat forever || A
+mc: I || Text should stay on screen long enough to || read it twice | blink | scroll | ignore || A
+mc: I || Credits list || crew, participants and sources | only the director | nothing | prices || A
+mc: I || A slow section can be fixed by || trimming and adding B-roll | adding silence | making it longer | deleting the ending || A
+mc: I || 1080p MP4 is an || export setting | audio level | shot type | crew role || A
+mc: C || The first five seconds matter because || viewers decide quickly whether to keep watching | credits go there | it's required | nobody watches them || A
+mc: C || A partner check helps because || fresh eyes catch problems | it's faster to skip | partners edit for you | it removes rules || A
+sa: B || Define colour correction. || Adjusting shots so colour and brightness match.
+sa: B || Define pacing. || How fast or slow a production feels.
+sa: I || List three items on the quality checklist. || Answers vary.
+sa: I || Describe how you fixed a sound problem. || Answers vary.
+sa: I || What do your credits include? || Answers vary.
+sa: I || What export settings did you use? || Answers vary.
+sa: C || Explain why the opening seconds matter. || Answers vary.
+sa: C || Describe your three most important polish fixes. || Answers vary.

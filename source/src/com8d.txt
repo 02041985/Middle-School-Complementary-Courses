@@ -1,0 +1,172 @@
+=== COM8.D1 0
+hook: "I just thought it looked nice" won't win a client. "Green signals freshness, the rounded font feels friendly to Grade 6 students, and 88% of testers could read the price from three metres" will. A design rationale turns taste into evidence.
+sc: I can explain each design choice with a reason | I can connect choices to the brief and test evidence | I can write a clear design rationale
+v: design rationale :: An explanation of why each design choice was made.
+v: justify :: To give reasons and evidence for a decision.
+v: decision :: A choice the designer made, such as a font or colour.
+v: evidence :: Facts, like test results, that support a decision.
+v: brief link :: A connection between a choice and a requirement in the brief.
+v: concise :: Short and clear, with no extra words.
+ts: Why This, Not That || Case study || How do I explain my design choices?
+tx: Rationale formula (written for this lesson): ¶ Decision + reason + brief link + evidence. ¶ Example: "I used a rounded sans serif font (decision) because it feels friendly and modern (reason), which fits the brief's goal of making healthy food fun for Grades 6 to 9 (brief link). In testing, 7 of 8 students chose 'fun' or 'friendly' to describe it (evidence)." ¶ Task: Write rationale statements for five decisions: logo shape, colour palette, heading font, layout hierarchy and image choice. Then cut each to 40 words or fewer. ¶ Peer check: a partner reads your rationale and underlines the four parts in different colours. Any missing part means rewrite.
+src: Original activity written for this lesson.
+st: Learn the rationale formula | Write rationale statements for five decisions | Add evidence from your tests | Cut each to 40 words or fewer | Peer-check the four parts
+org: Decision | Reason | Brief link | Evidence
+an: Which decision was hardest to justify? | Which had the strongest evidence? | Did any decision turn out to have no good reason? | How does evidence change how a client listens?
+pr: Write a one-page design rationale for Sprout covering five decisions, each with all four parts, each 40 words or fewer.
+ex: Full formula || Justify a green palette. || Decision, reason, brief link, evidence || "I used greens and yellow because they suggest fresh food and energy, matching Sprout's healthy, fun goal; 6 of 8 testers called it 'fresh.'" || Count the words.
+ex: Missing part || "I used yellow because I like it." What's missing? || Check the four parts || A reason linked to the audience, a brief link and evidence || Rewrite it.
+ex: Concise || Cut "In my opinion, I personally think that the font is really very friendly." || Remove extra words || "The font feels friendly." || What did you remove?
+ex: Evidence || Where can rationale evidence come from? || Think of this unit || Audience tests, critique notes and competitor research || Which is strongest?
+p: B || What is a design rationale? || An explanation of why each design choice was made.
+p: B || What does justify mean? || To give reasons and evidence for a decision.
+p: B || Name the four parts of the rationale formula. || Decision, reason, brief link, evidence.
+p: B || What does concise mean? || Short and clear with no extra words.
+p: B || How many decisions do you justify? || Five.
+p: I || What is a brief link? || A connection between a choice and a requirement in the brief.
+p: I || What is the word limit for each statement? || 40 words.
+p: I || Give an example of evidence from testing. || For example, 7 of 8 testers called the poster fun.
+p: I || Why is "I like it" not a reason? || It's personal taste, not about the audience or brief.
+p: I || Name two sources of evidence. || Audience tests and critique notes.
+p: I || What does the peer check look for? || All four parts in each statement.
+p: C || Why do clients trust evidence more than opinion? || Evidence shows the design works for their audience.
+p: C || What should you do if a decision has no good reason? || Rethink or change that decision.
+p: C || How does a rationale help in future projects? || It records what worked and why.
+p: C || Write a rationale statement for your logo shape. || Answers vary.
+mis: Thinking "it looks nice" is a reason | Writing long explanations | Leaving out evidence
+et: Name the four parts of a rationale statement. | Write one rationale statement.
+mc: B || A design rationale explains || why choices were made | the price | the deadline | the client's address || A
+mc: B || To justify is to || give reasons and evidence | guess | copy | delete || A
+mc: B || The formula starts with the || decision | evidence | price | font || A
+mc: B || Concise means || short and clear | long | vague | decorated || A
+mc: B || Each statement should be || 40 words or fewer | 400 words | 4 words | 4 pages || A
+mc: B || Evidence is || facts that support a decision | an opinion | a colour | a guess || A
+mc: I || "I like yellow" is missing || a reason, brief link and evidence | nothing | the decision | a font || A
+mc: I || A brief link connects a choice to || a requirement in the brief | a competitor | your friend | a printer || A
+mc: I || Strong evidence comes from || audience testing | rumours | your favourite colour | guessing || A
+mc: I || "6 of 8 testers called it fresh" is || evidence | a decision | a reason only | a protocol || A
+mc: C || If a decision has no good reason, you should || rethink it | hide it | keep it anyway | lie || A
+mc: C || Clients trust evidence because it || shows the design works for their audience | is longer | sounds fancy | is required by law || A
+sa: B || Define design rationale. || An explanation of why each design choice was made.
+sa: B || List the four parts of the formula. || Decision, reason, brief link, evidence.
+sa: I || Write a rationale statement for your palette. || Answers vary.
+sa: I || Write a rationale statement for your font. || Answers vary.
+sa: I || Make this concise: "I really, truly believe the layout is very, very clear." || "The layout is clear."
+sa: I || Name two sources of evidence you used. || Answers vary.
+sa: C || Explain why evidence matters to clients. || Answers vary.
+sa: C || Explain what you would do with a decision you can't justify. || Answers vary; rethink or change it.
+=== COM8.D1 1
+hook: Designers often win or lose a job in a ten-minute meeting. They show the work in context, on a T-shirt, on a sticker or on the wall, explain the reasoning and handle tough questions calmly. Today you pitch Sprout's identity to the client.
+sc: I can present a design to a client using mock-ups | I can explain my rationale clearly | I can respond professionally to client questions and requests
+v: client presentation :: A meeting where a designer shows work to a client for approval.
+v: mock-up :: A realistic picture showing a design on a real object, like a T-shirt or sign.
+v: sign-off :: The client's formal approval of a design.
+v: revision request :: A client asking for changes.
+v: professionalism :: Behaving in a respectful, prepared and reliable way at work.
+v: agenda :: A list of what will happen in a meeting.
+ts: Client Pitch || Design challenge || How do I win a client's approval?
+tx: Client pitch (written for this lesson): ¶ Agenda (6 minutes per designer): ¶ 1. Welcome and recap the brief (30 seconds). ¶ 2. Reveal the logo in three mock-ups: T-shirt, salad-box sticker and poster on a wall (90 seconds). ¶ 3. Rationale: three key decisions with evidence (90 seconds). ¶ 4. Client questions (2 minutes). ¶ 5. Next steps: ask for sign-off or agree on revisions (30 seconds). ¶ Client role cards: your teacher hands the "client" a card such as "Ask for a bigger logo," "Ask whether it works in black and white" or "Say you don't like green." ¶ Handling requests: thank the client, ask why, explain the evidence, offer an option, and agree on what happens next. Never argue or sulk.
+src: Original activity written for this lesson.
+st: Prepare three mock-ups | Rehearse the agenda | Present to a classmate playing the client | Handle the client's role-card request | Agree on sign-off or revisions
+org: Agenda item | What I'll say or show | Time
+an: Which mock-up impressed the client most? | How did you handle the role-card request? | Did you get sign-off? Why or why not? | What did you learn about professionalism?
+pr: Deliver your client pitch and write a short meeting summary: decisions, requests and agreed next steps.
+ex: Mock-up || Why show the logo on a T-shirt? || Clients imagine real use || It shows the logo in real context and size || Which mock-up matters most for Sprout?
+ex: Handling "I don't like green" || How do you respond? || Thank, ask why, evidence, option || "Thanks. What feels wrong about it? Testers linked green to fresh food, but I can show an orange-led version too." || Why offer an option?
+ex: Sign-off || How do you ask for approval? || Be clear || "Are you happy to approve this logo, or would you like the revisions we discussed?" || Why get it clearly?
+ex: Unprofessional || What is wrong with "Well, you just don't get design"? || Think about respect || It insults the client and damages the relationship || Rewrite it.
+p: B || What is a client presentation? || A meeting where a designer shows work to a client for approval.
+p: B || What is a mock-up? || A realistic picture of a design on a real object.
+p: B || What is sign-off? || The client's formal approval.
+p: B || What is a revision request? || A client asking for changes.
+p: B || What is an agenda? || A list of what will happen in a meeting.
+p: I || Name the three mock-ups for Sprout. || A T-shirt, a salad-box sticker and a poster on a wall.
+p: I || How long is each pitch? || Six minutes.
+p: I || What are the steps for handling a request? || Thank, ask why, explain evidence, offer an option, agree next steps.
+p: I || What is professionalism? || Behaving respectfully, prepared and reliably at work.
+p: I || Why recap the brief at the start? || To remind the client what success looks like.
+p: I || What should you write after the meeting? || A summary of decisions, requests and next steps.
+p: C || Why ask the client "why" before changing anything? || To understand the real concern behind the request.
+p: C || When should you push back on a client request? || When evidence shows it would hurt the design's goal, and then politely with options.
+p: C || Why do designers write meeting summaries? || To record agreements and avoid misunderstandings.
+p: C || Describe how you handled your role-card request. || Answers vary.
+mis: Thinking the client is always wrong | Thinking the client is always right | Arguing instead of offering options
+et: Name one mock-up you showed. | What did the client ask for and how did you respond?
+mc: B || A mock-up shows || a design on a real object | a sketch only | a brief | a rubric || A
+mc: B || Sign-off means || the client approves | the meeting ends | you quit | the logo is deleted || A
+mc: B || An agenda lists || what happens in a meeting | colours | fonts | prices only || A
+mc: B || A revision request is || a client asking for changes | a new client | a mock-up | an agenda || A
+mc: B || Each pitch lasts || six minutes | sixty minutes | six seconds | six hours || A
+mc: B || The pitch begins with || a welcome and brief recap | client questions | sign-off | revisions || A
+mc: I || When a client dislikes a choice, first || thank them and ask why | argue | change everything | leave || A
+mc: I || Offering an option shows || flexibility and respect | weakness | confusion | laziness || A
+mc: I || "You just don't get design" is || unprofessional | professional | evidence | a mock-up || A
+mc: I || A meeting summary records || decisions and next steps | only jokes | the font list | nothing || A
+mc: C || Push back on a request when || evidence shows it hurts the goal | you feel annoyed | always | never || A
+mc: C || Asking "why" helps you || find the real concern | delay the meeting | avoid work | confuse the client || A
+sa: B || Define mock-up. || A realistic picture showing a design on a real object.
+sa: B || Define sign-off. || The client's formal approval of a design.
+sa: I || List the five agenda steps. || Welcome and recap, reveal mock-ups, rationale, client questions, next steps.
+sa: I || Describe the steps for handling a revision request. || Thank, ask why, explain evidence, offer an option, agree next steps.
+sa: I || Rewrite an unprofessional response professionally. || Answers vary.
+sa: I || Why use mock-ups? || They show the design in real context.
+sa: C || Write your meeting summary. || Answers vary.
+sa: C || Explain when a designer should push back on a client. || Answers vary.
+
+=== COM8.D1 2
+hook: Every app you use, every cereal box and every jersey started on a designer's screen. Design careers range from graphic design to user-experience design, animation, fashion and interior design, and Alberta has studios, agencies and companies hiring for all of them.
+sc: I can describe several design occupations | I can identify the training paths into design careers | I can plan a design portfolio for the future
+v: graphic designer :: Creates visual communication such as logos, posters, packaging and websites.
+v: UX designer :: Designs how apps and websites work so they are easy and pleasant to use.
+v: illustrator :: Creates drawings for books, games, ads and more.
+v: interior designer :: Plans the look and function of indoor spaces.
+v: agency :: A company that does design or marketing work for clients.
+v: in-house :: Working inside one organization rather than for many clients.
+ts: Design Career Fair || Case study || Which design careers fit me?
+tx: Design career fair (written for this lesson): ¶ Stations (5 minutes each), with information cards your teacher provides from alis.alberta.ca: ¶ 1. Graphic designer: logos, packaging, signage. Often a college diploma or university degree. ¶ 2. UX/UI designer: apps and websites; uses research and testing like your audience tests. ¶ 3. Illustrator and animator: books, games, films. ¶ 4. Fashion designer: clothing and costume; Fashion Studies in CTF and CTS. ¶ 5. Interior designer: homes, offices, stores; needs drafting and knowledge of codes. ¶ 6. Sign maker and print technician: large-format printing, vinyl cutting; can be learned on the job or through college. ¶ At each station, record the work, tools, training and one skill you used in this course. Then decide: agency, in-house or freelance, which suits you, and why?
+src: Original activity written for this lesson.
+st: Visit six career stations | Record work, tools, training and a matching skill | Compare agency, in-house and freelance work | Choose a career to research further | Plan three portfolio pieces for it
+org: Occupation | Work | Tools | Training | Skill from this course
+an: Which station surprised you? | Which design skill appeared at every station? | Which work setting suits you? | What could you add to your portfolio this year?
+pr: Write a "future designer plan": your chosen occupation, its training path, the work setting you'd prefer and three portfolio pieces you could make before high school.
+ex: Matching skills || Which job uses audience testing most? || Think about research || A UX designer || Where did you practise this?
+ex: Settings || What is the difference between agency and in-house? || Many clients vs one employer || An agency serves many clients; in-house designers work for one organization || Which offers more variety?
+ex: Training || Name two training routes into graphic design. || Post-secondary options || A college diploma or a university degree || What can you start now?
+ex: Portfolio plan || Suggest a portfolio piece for an aspiring UX designer. || Show process || A redesign of a school web page with test results || Why include test results?
+p: B || What does a graphic designer do? || Creates visual communication such as logos and posters.
+p: B || What does a UX designer do? || Designs how apps and websites work so they are easy to use.
+p: B || What does an illustrator do? || Creates drawings for books, games and ads.
+p: B || What does an interior designer do? || Plans the look and function of indoor spaces.
+p: B || What is an agency? || A company that does design work for clients.
+p: I || What does in-house mean? || Working inside one organization.
+p: I || Which skill from this course does a UX designer use? || Audience testing.
+p: I || Where can you research Alberta careers? || alis.alberta.ca.
+p: I || Name one training route for graphic design. || A college diploma.
+p: I || Which CTF area connects to fashion design? || Fashion Studies.
+p: I || Name a tool a sign maker uses. || A vinyl cutter or large-format printer.
+p: C || Why do design jobs keep changing? || Technology and how people use media keep changing.
+p: C || Compare one advantage each of agency and freelance work. || Agencies offer team support; freelancing offers freedom to choose clients.
+p: C || Why start a portfolio before high school? || It builds skills and shows growth over time.
+p: C || Explain which design career fits you and why. || Answers vary.
+mis: Thinking design is only drawing | Thinking design careers aren't real jobs | Thinking you need to be "naturally talented"
+et: Name two design occupations. | Name one portfolio piece you plan to make.
+mc: B || A graphic designer creates || logos and posters | bridges | medicine | engines || A
+mc: B || A UX designer focuses on || how apps and websites work | sewing | farming | plumbing || A
+mc: B || An illustrator creates || drawings | spreadsheets | buildings | engines || A
+mc: B || An interior designer plans || indoor spaces | websites | menus | engines || A
+mc: B || An agency works for || many clients | one client only | no clients | the government only || A
+mc: B || In-house designers work for || one organization | many clients | nobody | themselves only || A
+mc: I || Audience testing is a key skill for || UX designers | bakers | pilots | miners || A
+mc: I || alis.alberta.ca is useful for || career research | buying fonts | editing photos | printing || A
+mc: I || Fashion design connects to || Fashion Studies | Design Studies only | Natural Resources | Business only || A
+mc: I || A vinyl cutter is used by || sign makers | dentists | farmers | journalists || A
+mc: C || Design jobs keep changing because || technology and media change | they are temporary | designers quit | rules forbid it || A
+mc: C || Starting a portfolio early || shows growth over time | is a waste | is not allowed | replaces school || A
+sa: B || Define UX designer. || Someone who designs how apps and websites work so they are easy and pleasant to use.
+sa: B || Name three design occupations. || Answers vary.
+sa: I || Compare agency and in-house work. || Agencies serve many clients; in-house designers work for one organization.
+sa: I || Describe the training for one design occupation. || Answers vary.
+sa: I || Name a skill from this course that a design career uses. || Answers vary.
+sa: I || Which work setting suits you and why? || Answers vary.
+sa: C || Write your future designer plan. || Answers vary.
+sa: C || Explain why design careers keep changing. || Answers vary.

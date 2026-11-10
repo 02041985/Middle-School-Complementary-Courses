@@ -1,0 +1,173 @@
+=== COM7.B1 0
+hook: Anyone can take a photo; billions are taken every day. A photographer is trusted with expensive equipment and with other people's images. Before we talk about great shots, we'll talk about handling gear safely and asking permission, because that's where every professional starts.
+sc: I can handle a camera or tablet safely | I can ask for and record consent before photographing people | I can explain where photos should not be taken
+v: consent :: Clear permission given by a person before you photograph them or share their image.
+v: privacy :: A person's right to control information and images about themselves.
+v: model release :: A signed form giving permission to use a person's image.
+v: wrist strap :: A strap that keeps a camera or tablet attached to your hand.
+v: lens :: The curved glass on a camera that focuses light.
+v: digital citizenship :: Using technology responsibly, safely and respectfully.
+ts: Gear and Consent Check || Design challenge || How do photographers work safely and respectfully?
+tx: Gear and consent check (written for this lesson): ¶ Handling rules: Use the wrist strap. Hold the device with two hands. Never leave it on the edge of a table. Wipe the lens only with a microfibre cloth. Return it charged. ¶ Photo rules at school: No photos in washrooms, change rooms or the nurse's office. Ask before photographing anyone, and accept "no" without arguing. Some students must never appear in photos for safety or family reasons; your teacher will tell you how to check. Do not post school photos online unless the school approves. ¶ Practice: In pairs, role-play asking for consent three ways (a friend, a teacher, a stranger at a school event). Then sign out a device, take five photos of objects (no people) from the classroom, and return it using the checklist.
+src: Original activity written for this lesson.
+st: Learn the handling rules | Learn the school photo rules | Role-play asking for consent | Take five object photos | Return the device using the checklist
+org: Situation | How I asked | Their answer | What I did
+an: Why should you accept "no" without arguing? | Why are some places off-limits for photos? | Why might a student need to stay out of photos? | What could happen if a photo is posted without consent?
+pr: Write a short "photographer's promise" listing five rules you will follow when using cameras at school, and sign it.
+ex: Consent || How do you ask a classmate for a photo? || Explain what it is for | Ask clearly || "I'm making a photo story for Grade 6 visitors. May I take your photo for it?" || What if they say no?
+ex: Off-limits places || Can you photograph in the change room if nobody is there? || Rules apply to the place || No; change rooms are always off-limits || Why have a rule even when it's empty?
+ex: Handling || A tablet is near the edge of a desk. What do you do? || Prevent the fall || Move it to the centre of the desk and use the strap || Name another handling rule.
+ex: Sharing || Can you post a group photo from class on your own account? || Check consent and school rules || Not without everyone's consent and school approval || Why does the school have a say?
+p: B || What is consent? || Clear permission given before you photograph or share someone's image.
+p: B || What is privacy? || A person's right to control information and images about themselves.
+p: B || Name one place photos are never taken at school. || A washroom or change room.
+p: B || How should you hold a tablet when shooting? || With two hands and the strap on.
+p: B || How do you clean a lens? || Gently, with a microfibre cloth.
+p: I || What is a model release? || A signed form giving permission to use a person's image.
+p: I || What should you do if someone says no? || Accept it and don't take or use their photo.
+p: I || Why might a student need to stay out of photos? || For safety or family reasons.
+p: I || What is digital citizenship? || Using technology responsibly, safely and respectfully.
+p: I || Why return devices charged? || So the next person can use them.
+p: I || Can you post school photos without approval? || No.
+p: C || Why is consent needed even for a photo you think is flattering? || The person decides how their image is used, not the photographer.
+p: C || How can a photo cause harm after it is posted? || It can be copied, shared and kept forever, even if deleted.
+p: C || How do these rules connect to real photography jobs? || Professionals use model releases and follow laws and venue rules.
+p: C || What would you do if a friend took a photo in a banned place? || Ask them to delete it and tell the teacher if needed.
+mis: Thinking photos of friends need no permission | Thinking a deleted post is gone forever | Thinking rules only matter when someone is watching
+et: Name two school photo rules. | How do you ask for consent?
+mc: B || Consent means || clear permission | a filter | a camera setting | a caption || A
+mc: B || Photos are never taken in || change rooms | the gym | the library | the hallway || A
+mc: B || Hold a tablet with || two hands and the strap on | one finger | your elbow | nothing || A
+mc: B || Clean a lens with || a microfibre cloth | your shirt | sand | water from a tap || A
+mc: B || If someone says no to a photo, you || accept it | take it anyway | argue | hide the camera || A
+mc: B || Privacy is || a right to control your images and information | a camera mode | a lens | a deadline || A
+mc: I || A model release is || a signed permission form | a lens cap | a strap | a caption || A
+mc: I || Posting school photos needs || school approval and consent | nothing | a filter | likes || A
+mc: I || Digital citizenship means using technology || responsibly and respectfully | as fast as possible | secretly | only at home || A
+mc: I || Some students stay out of photos for || safety or family reasons | no reason | fun | marks || A
+mc: C || A photo you think looks great still needs consent because || the person decides how their image is used | it looks great | it is digital | it is small || A
+mc: C || Deleting a posted photo || may not remove copies | removes every copy | is impossible | is illegal || A
+sa: B || Define consent. || Clear permission given before you photograph or share someone's image.
+sa: B || Name two handling rules for cameras. || Answers vary, for example use the strap and hold with two hands.
+sa: I || Explain why some places are off-limits. || To protect people's privacy.
+sa: I || Write how you would ask a teacher for a photo. || Answers vary.
+sa: I || What is a model release used for? || To get written permission to use a person's image.
+sa: I || Why must devices be returned charged? || So others can use them.
+sa: C || Explain how a photo can cause harm after posting. || Answers vary; it can be copied, shared and kept forever.
+sa: C || Write your photographer's promise. || Answers vary.
+
+=== COM7.B1 1
+hook: Put your subject dead centre and the photo often feels flat. Move it a little to one side, crouch down low or shoot through a doorway, and suddenly the same scene looks like it belongs in a magazine. Composition is the difference.
+sc: I can use the rule of thirds | I can use framing and leading lines | I can choose a camera angle that fits my message
+v: composition :: How the parts of a photo are arranged in the frame.
+v: rule of thirds :: Dividing the frame into a 3 × 3 grid and placing the subject on the lines or where they cross.
+v: framing :: Using something in the scene, like a doorway or branches, to surround the subject.
+v: leading lines :: Lines in a photo that lead the viewer's eye toward the subject.
+v: camera angle :: The position the camera shoots from: eye level, high angle or low angle.
+v: negative space :: Empty area around the subject that gives it room.
+ts: Composition Scavenger Hunt || Design challenge || How does arranging the frame change the message?
+tx: Composition scavenger hunt (written for this lesson): ¶ Turn on the grid in your camera settings. Follow the photo rules from last lesson. Take one photo for each challenge: ¶ 1. Rule of thirds: a subject on a grid line, not in the centre. ¶ 2. Framing: a subject seen through a doorway, window or gap. ¶ 3. Leading lines: a hallway, railing or row of lockers pointing to the subject. ¶ 4. Low angle: shoot from below to make the subject look powerful. ¶ 5. High angle: shoot from above to make the subject look small. ¶ 6. Negative space: a small subject with lots of empty space. ¶ Then take the same subject twice, once centred and once on the thirds, and compare.
+src: Original activity written for this lesson.
+st: Turn on the camera grid | Shoot the six composition challenges | Shoot one subject centred and on the thirds | Choose your strongest photo | Explain the technique you used
+org: Challenge | What I photographed | Technique | Effect on the viewer
+an: Which challenge was hardest? | How did the angle change the feeling of the photo? | Was the centred or thirds version stronger? | Which technique will you use in your photo story?
+pr: Submit your six challenge photos with a one-line note on each naming the technique and its effect.
+ex: Rule of thirds || Where should a person's eyes go in a portrait? || Use the top grid line || On or near the top third line || Why not dead centre?
+ex: Angle and meaning || How can you make a small trophy look powerful? || Change your position || Shoot from a low angle || What does a high angle do?
+ex: Leading lines || Find leading lines in a hallway. || Look for straight edges || The lines of the floor tiles and lockers lead to the end of the hall || Where should the subject stand?
+ex: Negative space || When is lots of empty space useful? || Think about the message || To show loneliness, calm or scale || Try it with one leaf on a table.
+p: B || What is composition? || How the parts of a photo are arranged in the frame.
+p: B || What is the rule of thirds? || Placing the subject on the lines or crossings of a 3 × 3 grid.
+p: B || What is framing? || Using something in the scene to surround the subject.
+p: B || What are leading lines? || Lines that lead the eye to the subject.
+p: B || Name the three camera angles. || Eye level, high angle and low angle.
+p: I || What does a low angle do to a subject? || Makes it look powerful or large.
+p: I || What does a high angle do to a subject? || Makes it look small or weak.
+p: I || What is negative space? || Empty area around the subject.
+p: I || Give an example of framing at school. || Shooting through a classroom doorway.
+p: I || How do you turn on the camera grid? || In the camera settings.
+p: I || Where do the strongest points of the grid fall? || Where the lines cross.
+p: C || Why does an off-centre subject often feel more interesting? || It creates movement and balance with the space around it.
+p: C || When might centring the subject be the right choice? || For symmetry, such as a building front or a formal portrait.
+p: C || How could you use angle to show a Grade 6 student that the school is welcoming? || Use eye level, friendly faces with consent, and open spaces.
+p: C || Combine two techniques in one photo and describe it. || Answers vary, for example lockers as leading lines to a subject on the thirds.
+mis: Thinking the subject must always be centred | Thinking composition only matters for expensive cameras | Thinking angles don't change meaning
+et: Name two composition techniques. | What does a low angle do?
+mc: B || Composition is || how parts of a photo are arranged | the camera's price | the caption | the file size || A
+mc: B || The rule of thirds uses a || 3 × 3 grid | circle | 2 × 2 grid | ruler || A
+mc: B || Framing means || surrounding the subject with something in the scene | cropping everything | adding a border later | printing || A
+mc: B || Leading lines || guide the eye to the subject | are captions | are filters | are blurry || A
+mc: B || A low angle makes a subject look || powerful | tiny | blurry | silly always || A
+mc: B || A high angle is taken from || above | below | eye level | behind a door || A
+mc: I || Negative space is || empty area around the subject | a dark photo | a mistake | a filter || A
+mc: I || The strongest points on the grid are || where the lines cross | the corners only | the very centre | the edges || A
+mc: I || A hallway of lockers is a good source of || leading lines | negative space only | framing only | colour || A
+mc: I || A doorway can be used for || framing | consent | captions | editing || A
+mc: C || Centring can work well for || symmetrical scenes | every photo | action shots always | never || A
+mc: C || An off-centre subject often feels || more dynamic | broken | out of focus | illegal || A
+sa: B || Define rule of thirds. || Placing the subject on the lines or crossings of a 3 × 3 grid.
+sa: B || Name the three camera angles. || Eye level, high angle and low angle.
+sa: I || Explain the effect of a low angle. || It makes the subject look powerful or large.
+sa: I || Give an example of leading lines. || Answers vary, for example a railing or hallway.
+sa: I || What is negative space and when is it useful? || Empty area around the subject, useful for calm or scale.
+sa: I || Compare your centred and thirds photos. || Answers vary.
+sa: C || Choose your best photo and explain why it works. || Answers vary.
+sa: C || Explain when centring a subject is better. || Answers vary; for symmetry or formal portraits.
+
+=== COM7.B1 2
+hook: Professional photographers rarely publish a photo straight from the camera. They crop, straighten, adjust the light and then write a caption that tells the viewer what they're looking at. Editing is honest when it improves a photo without misleading people.
+sc: I can crop and straighten a photo | I can adjust brightness and contrast | I can write a short, clear caption
+v: crop :: To cut away the edges of a photo to improve the composition.
+v: exposure :: How light or dark a photo is.
+v: contrast :: The difference between the light and dark parts of a photo.
+v: caption :: A short line of text that explains a photo.
+v: sequence :: The order photos are shown in to tell a story.
+v: manipulation :: Changing a photo so that it misleads viewers about what happened.
+ts: Edit and Caption || Design challenge || How do editing and captions finish a photo story?
+tx: Edit and caption (written for this lesson): ¶ Editing steps, in order: 1. Straighten tilted horizons. 2. Crop to strengthen the composition (try the thirds grid). 3. Adjust exposure so details aren't lost in bright or dark areas. 4. Adjust contrast a little. 5. Stop. Avoid heavy filters. ¶ Honest editing: Fixing light and cropping is fine. Removing people, adding objects or changing what happened is manipulation and is not allowed in news or school photo stories. ¶ Caption formula: Where + what is happening, 15 words or fewer, present tense. Example: "The library is open at lunch for reading, homework and quiet games." ¶ Sequence: Put your photo story in order: arrival, classes, lunch, activities, home time.
+src: Original activity written for this lesson.
+st: Straighten and crop each photo | Adjust exposure and contrast | Write a caption for each photo | Put the photos in a story sequence | Check every criterion from your brief
+org: Photo | Edits made | Caption (15 words or fewer) | Order in the story
+an: Which edit improved your photos the most? | Where is the line between editing and manipulation? | How did captions change what viewers understood? | Does your sequence tell a clear story?
+pr: Complete your "A Day at Our School" photo story as a slide show of six to eight edited, captioned photos in sequence.
+ex: Cropping || A photo has a messy desk edge on the right. What do you do? || Crop it out || Crop the right side so the subject sits on the thirds || What else could be cropped?
+ex: Honest editing || Is brightening a dark photo manipulation? || Does it change what happened? || No; it only fixes the light || Give an example that would be manipulation.
+ex: Caption || Write a caption for a photo of the gym. || Where + what, 15 words or fewer || "Students play basketball in the gym during Tuesday lunch club." || Count the words.
+ex: Sequence || Which photo goes first in "A Day at Our School"? || Follow the day || The front entrance in the morning || Which goes last?
+p: B || What does cropping do? || Cuts away the edges of a photo.
+p: B || What is exposure? || How light or dark a photo is.
+p: B || What is contrast? || The difference between light and dark parts.
+p: B || What is a caption? || A short line of text that explains a photo.
+p: B || What is a sequence? || The order photos are shown in.
+p: I || What should you do first when editing? || Straighten the photo.
+p: I || What is manipulation? || Changing a photo so it misleads viewers.
+p: I || Is removing a person from a news photo allowed? || No.
+p: I || What is the caption formula? || Where plus what is happening, 15 words or fewer.
+p: I || Why avoid heavy filters? || They can hide detail and look unprofessional.
+p: I || Why use present tense in captions? || It makes the photo feel immediate.
+p: C || Why is manipulation a bigger problem in news than in art? || News must be true; viewers trust it to show what happened.
+p: C || How does sequence change the story? || The order shapes what viewers understand and feel.
+p: C || How can a caption mislead even if the photo is real? || It can give false information about where, when or what.
+p: C || Evaluate your photo story against the brief. || Answers vary.
+mis: Thinking more filters make better photos | Thinking any editing is cheating | Thinking captions are optional
+et: Name two honest edits. | Write a caption for one of your photos.
+mc: B || Cropping || cuts away the edges | adds people | changes the date | prints the photo || A
+mc: B || Exposure is || how light or dark a photo is | the subject | the caption | the lens || A
+mc: B || A caption || explains a photo | is a filter | is a camera angle | is a frame || A
+mc: B || Contrast is the difference between || light and dark | big and small | old and new | two captions || A
+mc: B || First, you should || straighten the photo | add a heavy filter | delete everything | print it || A
+mc: B || Sequence means || order | colour | brightness | size || A
+mc: I || Removing a person from a news photo is || manipulation | honest editing | cropping | contrast || A
+mc: I || Brightening a dark photo is || honest editing | manipulation | illegal | a caption || A
+mc: I || Captions in this brief should be || 15 words or fewer | 100 words | blank | in a different language || A
+mc: I || A good caption includes || where and what is happening | only emojis | the camera model | nothing || A
+mc: C || A real photo can still mislead if || its caption is false | it is cropped well | it is in focus | it is bright || A
+mc: C || Manipulation matters most in news because || viewers trust news to be true | news is short | news has no photos | it is art || A
+sa: B || Define crop. || To cut away the edges of a photo to improve the composition.
+sa: B || Define caption. || A short line of text that explains a photo.
+sa: I || List the editing steps in order. || Straighten, crop, adjust exposure, adjust contrast, stop.
+sa: I || Explain the difference between editing and manipulation. || Editing improves a photo; manipulation misleads about what happened.
+sa: I || Write a caption using the formula. || Answers vary.
+sa: I || Describe the sequence of your photo story. || Answers vary.
+sa: C || Explain how a caption can mislead. || Answers vary; false details about where, when or what.
+sa: C || Evaluate your photo story against two criteria. || Answers vary.

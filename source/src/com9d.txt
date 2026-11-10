@@ -1,0 +1,173 @@
+=== COM9.D1 0
+hook: Once you post something, you don't fully control it anymore. It can be shared, screenshotted and found years later by a university or an employer. Professionals check every production against a publishing checklist first, and so will you.
+sc: I can check a production for consent, privacy and copyright before publishing | I can choose a safe and suitable platform and settings | I can explain how publishing affects my digital footprint
+v: publish :: To make media available to an audience.
+v: privacy settings :: Controls that decide who can see what you share.
+v: digital footprint :: The record of everything you do and share online.
+v: personal information :: Details that identify someone, like full name, school, address or schedule.
+v: platform :: A service where media is shared, such as a school site or video channel.
+v: takedown :: Removing content because of a complaint or a rights problem.
+ts: Ready to Publish? || Case study || What should I check before I publish?
+tx: Publishing checklist (written for this lesson): ¶ 1. Consent: every identifiable person agreed to appear and to this audience. Students whose families said no photos are not shown. ¶ 2. Personal information: no full names of students, no home addresses, no timetables, no school uniforms with identifiable details unless approved; blur any personal information visible in shots. ¶ 3. Copyright: all music, images and clips are your own, licensed or public domain, and credited. ¶ 4. Accuracy and fairness: facts checked; no one is mocked or misrepresented. ¶ 5. Platform: use the school-approved platform; set privacy to school community or unlisted unless your teacher approves public; comments off or moderated. ¶ Case studies: (a) A video shows a friend's address on a package in the background. (b) A podcast uses 20 seconds of a famous song. (c) A documentary includes a student who later asks to be removed. Decide what to do in each case.
+src: Original activity written for this lesson.
+st: Learn the publishing checklist | Solve the three case studies | Check your own production against the checklist | Fix any problems | Choose the platform and privacy settings
+org: Checklist item | My production passes? | Fix needed
+an: Which case study was hardest? | What did you have to fix in your own production? | Why might someone change their mind about appearing? | Who should be able to see your production?
+pr: Submit a signed publishing checklist for your production with the platform and privacy settings you chose and any fixes made.
+ex: Case A || A friend's address is visible on a package. What do you do? || Personal information || Blur or crop it out before publishing || What else might reveal location?
+ex: Case B || 20 seconds of a famous song. Allowed? || Copyright || No; replace it with licensed or original music || Where can you find legal music?
+ex: Case C || A student asks to be removed after publishing. What do you do? || Respect consent || Remove or edit them out and republish || Why respect a changed mind?
+ex: Privacy settings || What setting suits a class project? || Limit the audience || School community or unlisted, comments off or moderated || When might public be okay?
+p: B || What does publish mean? || To make media available to an audience.
+p: B || What is a digital footprint? || The record of everything you do and share online.
+p: B || What is personal information? || Details that identify someone, like full name or address.
+p: B || What are privacy settings? || Controls that decide who can see what you share.
+p: B || What is a takedown? || Removing content because of a complaint or rights problem.
+p: I || Name the five checklist items. || Consent, personal information, copyright, accuracy and fairness, platform.
+p: I || What should you do with visible personal information? || Blur or crop it out.
+p: I || Which privacy setting suits a class project? || School community or unlisted.
+p: I || What should you do about comments? || Turn them off or moderate them.
+p: I || Can you use a short clip of a famous song? || No.
+p: I || What should you do if someone withdraws consent? || Remove them from the production.
+p: C || Why is a digital footprint hard to erase? || Content can be copied and shared beyond your control.
+p: C || How can a video reveal location without an address? || Through landmarks, signs, uniforms or street names.
+p: C || Why moderate comments on student work? || To prevent bullying and unsafe contact.
+p: C || Explain one fix you made to your production. || Answers vary.
+mis: Thinking deleting a post erases it everywhere | Thinking consent once means consent forever | Thinking short clips of songs are fine
+et: Name three items on the publishing checklist. | What privacy setting did you choose?
+mc: B || A digital footprint is || your online record | a shoe size | a camera | a font || A
+mc: B || Personal information includes || a home address | a favourite colour | a shot type | a genre || A
+mc: B || Privacy settings control || who can see content | sound levels | colour | shot length || A
+mc: B || To publish is to || make media available to an audience | delete it | storyboard it | script it || A
+mc: B || A takedown removes content because of || a complaint or rights problem | good reviews | length | colour || A
+mc: B || A visible address should be || blurred or cropped | left in | enlarged | captioned || A
+mc: I || A class project should usually be || school community or unlisted | public to everyone | sold | printed only || A
+mc: I || Comments should be || off or moderated | open to anyone | required | anonymous only || A
+mc: I || 20 seconds of a famous song is || not allowed without a licence | always fine | public domain | royalty-free || A
+mc: I || If someone withdraws consent, || remove them | ignore it | blur the credits | publish faster || A
+mc: C || A digital footprint is hard to erase because || content can be copied and shared | it's on paper | it's private always | it fades || A
+mc: C || Location can be revealed by || landmarks and signs | music | narration speed | fonts || A
+sa: B || Define digital footprint. || The record of everything you do and share online.
+sa: B || List three kinds of personal information. || Answers vary, for example full name, address and schedule.
+sa: I || Solve case study A. || Blur or crop out the address before publishing.
+sa: I || Solve case study B. || Replace the song with licensed or original music.
+sa: I || Solve case study C. || Remove or edit the student out and republish.
+sa: I || Explain your platform and privacy choice. || Answers vary.
+sa: C || Explain why consent must be respected even after publishing. || Answers vary.
+sa: C || Describe the fixes your production needed. || Answers vary.
+
+=== COM9.D1 1
+hook: A film festival premiere isn't just pressing play. There's an introduction, the screening and then a Q&A where the audience asks the director how and why. It's the moment your whole crew's work meets its audience.
+sc: I can introduce my production to an audience | I can host a Q&A about my process | I can reflect on my team's work and my own role
+v: premiere :: The first public showing of a production.
+v: introduction :: A short talk before a screening that sets up what the audience will see.
+v: Q&A :: Questions and answers with the audience after a screening.
+v: director's statement :: A short explanation of the director's goals and choices.
+v: collaboration :: Working together toward a shared goal.
+v: peer assessment :: Team members assessing each other's contributions.
+ts: Premiere Night || Design challenge || How do I share my production with an audience?
+tx: Premiere plan (written for this lesson): ¶ Each crew gets eight minutes: ¶ 1. Introduction (1 minute): the title, genre, logline and one thing to watch for. No spoilers. ¶ 2. Screening (60 to 90 seconds or the podcast episode). ¶ 3. Q&A (4 minutes): the whole crew answers. Audience members ask about process, for example "What was hardest to film?" or "How did the test screening change your edit?" ¶ 4. Applause and audience cards (2 minutes): each audience member writes one strength and one question on a card for the crew. ¶ After the premiere, each crew member writes a short reflection on their role and completes a peer assessment of teammates using the class criteria: reliability, contribution, communication and problem solving.
+src: Original activity written for this lesson.
+st: Write and rehearse the introduction | Screen your production | Host the Q&A as a crew | Collect audience cards | Write a reflection and peer assessment
+org: Part | Who leads | What we say or do | Time
+an: How did the audience react compared with the test screening? | Which Q&A question was best? | What did your crew do well together? | What would you do differently next time?
+pr: Submit your introduction script, audience cards summary, personal reflection and peer assessment.
+ex: Introduction || Write a 1-minute intro for "The custodian's day". || Title, genre, logline, one thing to watch for || "Our mini-documentary, Before the Bell, follows Mr. Okafor at 6 a.m. Watch for the moment he unlocks the gym." || Is there a spoiler?
+ex: Q&A || Someone asks, "Why black and white for the opening?" || Explain the choice || "We wanted the empty school to feel quiet and still before colour arrives with the students." || Who on the crew should answer?
+ex: Collaboration || One crew member did most of the editing. How do you reflect that? || Be fair and specific || Name their contribution in the peer assessment with examples || Why does fairness matter?
+ex: Reflection || Improve "It went good." || Be specific || "Our sound improved after the test screening, but our ending still felt rushed." || What will you change next time?
+p: B || What is a premiere? || The first public showing of a production.
+p: B || What is a Q&A? || Questions and answers after a screening.
+p: B || What is collaboration? || Working together toward a shared goal.
+p: B || What is peer assessment? || Team members assessing each other's contributions.
+p: B || What is a director's statement? || A short explanation of the director's goals and choices.
+p: I || What goes in the introduction? || Title, genre, logline and one thing to watch for.
+p: I || How long is each crew's premiere slot? || Eight minutes.
+p: I || What are the peer assessment criteria? || Reliability, contribution, communication and problem solving.
+p: I || What does the audience write on cards? || One strength and one question.
+p: I || Who answers Q&A questions? || The whole crew.
+p: I || Why avoid spoilers in the introduction? || So the audience experiences the production as intended.
+p: C || Why compare premiere reactions with the test screening? || To see whether your changes worked.
+p: C || How can a peer assessment be fair? || Use the criteria and specific examples, not friendship.
+p: C || Why do professional productions hold Q&As? || To connect with the audience and explain creative choices.
+p: C || Write one specific reflection sentence. || Answers vary.
+mis: Thinking the premiere is just pressing play | Letting one person answer every question | Peer assessing based on friendship
+et: Write the first line of your introduction. | Name one strength from the audience cards.
+mc: B || A premiere is || the first public showing | the last edit | a storyboard | a microphone || A
+mc: B || Q&A happens || after the screening | before planning | during filming | never || A
+mc: B || Collaboration means || working together | working alone | competing | copying || A
+mc: B || Peer assessment rates || teammates' contributions | the font | the weather | the audience || A
+mc: B || A director's statement explains || goals and choices | the budget only | the snack menu | nothing || A
+mc: B || Each crew slot is || eight minutes | eight hours | eight seconds | eight days || A
+mc: I || The introduction should avoid || spoilers | the title | the genre | the logline || A
+mc: I || Audience cards include || one strength and one question | a mark out of 100 | a script | a camera || A
+mc: I || Q&A questions are answered by || the whole crew | only the teacher | the audience | nobody || A
+mc: I || A peer assessment criterion is || reliability | height | favourite song | handwriting || A
+mc: C || Comparing with the test screening shows || whether your changes worked | the budget | the credits | nothing || A
+mc: C || Fair peer assessment uses || criteria and examples | friendship | rumours | guesses || A
+sa: B || Define premiere. || The first public showing of a production.
+sa: B || Define collaboration. || Working together toward a shared goal.
+sa: I || Write your introduction. || Answers vary.
+sa: I || Describe the best Q&A question and your answer. || Answers vary.
+sa: I || Summarize the audience cards. || Answers vary.
+sa: I || Name the four peer assessment criteria. || Reliability, contribution, communication and problem solving.
+sa: C || Reflect on your role in the crew. || Answers vary.
+sa: C || Explain what you would do differently next time. || Answers vary.
+
+=== COM9.D1 2
+hook: Next year you'll choose high school courses, and Alberta's Career and Technology Studies (CTS) lets you keep building what you started here: photography, film, audio, design, fashion, even printing and broadcasting, and you earn credits toward your diploma for it.
+sc: I can describe high school CTS courses in communication | I can connect my interests and skills to a pathway | I can plan courses and experiences for the next three years
+v: Career and Technology Studies :: Alberta's high school program of hands-on, one-credit courses in many occupational areas.
+v: credit :: A unit earned for completing a high school course, counted toward the diploma.
+v: pathway :: A planned series of courses and experiences leading toward a goal.
+v: Communication Technology :: The CTS area covering photography, video, audio, animation and print.
+v: Design Studies :: The CTS area covering graphic, product and interior design.
+v: Fashion Studies :: The CTS area covering clothing design and construction and textiles.
+ts: Map My Pathway || Case study || Where can my communication skills take me after Grade 9?
+tx: Pathway map (written for this lesson): ¶ In Alberta high schools, CTS courses are usually one credit each and grouped into occupational areas and levels: introductory, intermediate and advanced. In the Media, Design and Communication Arts cluster, areas include Communication Technology, Design Studies and Fashion Studies. Ask your counsellor which ones your future high school offers, as offerings vary. ¶ Other options: dual-credit courses with a college, work experience, the Registered Apprenticeship Program for trades such as printing, school yearbook, broadcast club and summer programs. ¶ Task: 1. Reflect: which unit this year did you enjoy most, and which skills grew most? 2. Choose a pathway: Communication Technology, Design Studies or Fashion Studies. 3. Plan: for Grades 10, 11 and 12, list courses or experiences you'd aim for (for example, an introductory photography course in Grade 10). 4. Name two post-secondary or career destinations this pathway could lead to.
+src: Original activity written for this lesson.
+st: Reflect on this year's units and skills | Choose a CTS pathway | Plan Grades 10 to 12 courses and experiences | Name two destinations | Share your map with a partner
+org: Grade | Courses | Clubs or experiences | Skills I'll build
+an: Which unit this year pointed you toward your pathway? | What surprised you about CTS options? | Who could you talk to about your plan? | How flexible should a Grade 9 plan be?
+pr: Create a one-page pathway map from Grade 9 to after high school, with courses, experiences, skills and two possible destinations.
+ex: Credits || What does a one-credit CTS course count toward? || Diploma requirements || Credits toward the Alberta High School Diploma || How many credits does the diploma need?
+ex: Matching pathways || A student loved the logo unit. Which pathway? || Match the skill || Design Studies || Name a career in it.
+ex: Experiences || Name a school experience that builds Communication Technology skills. || Outside class || Yearbook, broadcast club or the school's media team || What could you do this summer?
+ex: Flexibility || Is it bad if your plan changes in Grade 11? || Plans grow || No; plans should change as you learn more about yourself || Why plan at all then?
+p: B || What does CTS stand for? || Career and Technology Studies.
+p: B || What is a credit? || A unit earned for a course, counted toward the diploma.
+p: B || What is a pathway? || A planned series of courses and experiences toward a goal.
+p: B || What does Communication Technology cover? || Photography, video, audio, animation and print.
+p: B || What does Design Studies cover? || Graphic, product and interior design.
+p: I || What does Fashion Studies cover? || Clothing design and construction and textiles.
+p: I || How many credits is a typical CTS course? || One.
+p: I || Name the three CTS course levels. || Introductory, intermediate and advanced.
+p: I || Who can tell you which CTS courses your high school offers? || A school counsellor.
+p: I || Name two experiences outside class that build communication skills. || Yearbook and broadcast club.
+p: I || What is dual credit? || A course that earns both high school and college credit.
+p: C || Why should a Grade 9 plan be flexible? || Interests and opportunities change as you learn.
+p: C || How does CTF prepare you for CTS? || It gives a first taste of occupational areas and skills.
+p: C || Why include experiences, not just courses, in a pathway? || Experiences build skills, portfolios and connections.
+p: C || Explain your chosen pathway and why. || Answers vary.
+mis: Thinking CTS courses don't count toward the diploma | Thinking you must lock in a career now | Thinking every high school offers the same CTS courses
+et: Name your chosen pathway. | Name one course or experience for Grade 10.
+mc: B || CTS stands for || Career and Technology Studies | Creative Teaching System | Computer Training School | none || A
+mc: B || A typical CTS course is worth || one credit | ten credits | no credits | half a mark || A
+mc: B || A pathway is || a planned series of courses and experiences | a hallway | a camera | a single course || A
+mc: B || Photography and video belong to || Communication Technology | Fashion Studies | Natural Resources | Foods || A
+mc: B || Graphic design belongs to || Design Studies | Fashion Studies | Construction | Agriculture || A
+mc: B || Clothing design belongs to || Fashion Studies | Design Studies only | Communication Technology | Forestry || A
+mc: I || CTS levels are || introductory, intermediate and advanced | small, medium and large | red, blue and green | A, B and C || A
+mc: I || To learn which CTS courses are offered, ask || a school counsellor | a stranger | a website comment | nobody || A
+mc: I || Dual credit earns || high school and college credit | no credit | only a badge | money || A
+mc: I || Yearbook builds skills in || Communication Technology and design | welding | farming | plumbing || A
+mc: C || A Grade 9 plan should be || flexible | permanent | secret | unnecessary || A
+mc: C || CTF prepares you for CTS by || giving a first taste of occupational areas | replacing high school | awarding diplomas | skipping skills || A
+sa: B || Define Career and Technology Studies. || Alberta's high school program of hands-on, one-credit courses in many occupational areas.
+sa: B || Name the three Communication-related CTS areas. || Communication Technology, Design Studies and Fashion Studies.
+sa: I || Describe your pathway plan for Grade 10. || Answers vary.
+sa: I || Name two experiences outside class you could join. || Answers vary.
+sa: I || Name two destinations your pathway could lead to. || Answers vary.
+sa: I || Explain what a credit counts toward. || The Alberta High School Diploma.
+sa: C || Explain which unit this year shaped your pathway and why. || Answers vary.
+sa: C || Explain why your plan should stay flexible. || Answers vary.

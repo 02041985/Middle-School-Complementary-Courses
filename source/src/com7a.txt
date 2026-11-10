@@ -1,0 +1,173 @@
+=== COM7.A1 0
+hook: Count the messages you saw before school today: a cereal box, a phone notification, a sign on the bus, a video someone shared. Every one of them was made by someone whose job is communication. In this course you get to be that person.
+sc: I can describe the Communication cluster in CTF | I can name occupations that use communication skills | I can connect my interests to communication careers
+v: communication :: Sharing information, ideas or feelings so that someone else understands them.
+v: Communication cluster :: The CTF group of occupational areas about media, design and fashion, including Communication Technology, Design Studies and Fashion Studies.
+v: occupational area :: A family of related jobs and skills, such as Design Studies.
+v: medium :: The form a message takes, such as a photo, poster, video, podcast or garment.
+v: occupation :: A specific job, such as photographer or graphic designer.
+v: transferable skill :: A skill useful in many jobs, such as clear writing or teamwork.
+ts: Message Hunt || Case study || Who creates the messages around us?
+tx: Message hunt (written for this lesson): ¶ Part 1 (10 minutes): Walk the school with a partner. Find eight messages: posters, signs, screens, logos, uniforms, the school website or newsletter. For each one, record what it says, the medium and who it is for. ¶ Part 2 (10 minutes): For each message, guess who made it. Use the occupation cards: photographer, graphic designer, journalist, video editor, web designer, fashion designer, sign maker, social media manager, printer, broadcaster. ¶ Part 3 (10 minutes): Sort the occupations into the three Communication occupational areas: Communication Technology (photo, video, audio, print, broadcast), Design Studies (graphic, product and interior design) and Fashion Studies (clothing, textiles, costume). ¶ Part 4 (10 minutes): Circle the two occupations closest to your interests and write why.
+src: Original activity written for this lesson.
+st: Find eight messages around the school | Record the medium and audience of each | Match each message to an occupation | Sort occupations into the three occupational areas | Choose two occupations that fit your interests
+org: Message | Medium | Audience | Likely occupation | Occupational area
+an: Which medium did you see most often? | Which message was hardest to match to an occupation? | Which occupational area fits your interests best? | What skills do all these occupations share?
+pr: Make a one-page "Communication careers" card listing your two chosen occupations, what each person does, and one skill you already have that fits.
+ex: Medium || What is the medium of the cafeteria menu screen? || Look at the form, not the content || A digital display || Name another digital display at school.
+ex: Matching occupations || Who likely made the school logo? || Think about design work || A graphic designer || Which occupational area is that?
+ex: Sorting areas || Which area does a costume designer belong to? || Clothing and textiles || Fashion Studies || Name another Fashion Studies job.
+ex: Transferable skills || Which skill do a journalist and a video editor share? || Telling a clear story | Meeting deadlines || Storytelling and meeting deadlines || Where else is that useful?
+p: B || What is communication? || Sharing information, ideas or feelings so someone else understands them.
+p: B || What is a medium? || The form a message takes, such as a photo or video.
+p: B || Name the three occupational areas in the Communication cluster. || Communication Technology, Design Studies and Fashion Studies.
+p: B || What is an occupation? || A specific job.
+p: B || Give an example of a medium you saw today. || Answers vary, for example a poster or a phone notification.
+p: I || Which occupational area includes photography and video? || Communication Technology.
+p: I || Which occupational area includes logo design? || Design Studies.
+p: I || Which occupational area includes costume design? || Fashion Studies.
+p: I || What does a social media manager do? || Plans and posts content for an organization and responds to its audience.
+p: I || What is a transferable skill? || A skill useful in many jobs.
+p: I || Name two transferable skills used in communication jobs. || For example, clear writing and teamwork.
+p: C || Why does one message often need several occupations to make it? || A video ad, for example, needs a writer, a camera operator, an editor and a designer.
+p: C || How could an interest in drawing lead to more than one occupation? || It could lead to graphic design, illustration, animation or fashion design.
+p: C || Why do communication jobs exist in almost every industry? || Every business and organization needs to share information with people.
+p: C || Explain how technology has changed one communication occupation. || Answers vary, for example photographers now edit digitally and post online instantly.
+mis: Thinking communication jobs are only in TV or film | Thinking you must be good at art to work in communication | Thinking a message is only words
+et: Name the three occupational areas in the Communication cluster. | Name one occupation you might like and its occupational area.
+mc: B || A medium is || the form a message takes | the audience | the person who made it | the price || A
+mc: B || Which is NOT a Communication occupational area? || Agriculture | Design Studies | Fashion Studies | Communication Technology || A
+mc: B || A photographer works mostly in || Communication Technology | Fashion Studies | Natural Resources | Construction || A
+mc: B || An occupation is || a specific job | a hobby | a medium | a cluster || A
+mc: B || A costume designer works in || Fashion Studies | Communication Technology | Business | Trades || A
+mc: B || A logo is usually made by a || graphic designer | chef | electrician | farmer || A
+mc: I || A school newsletter is an example of a || medium | occupation | career cluster | criterion || A
+mc: I || Clear writing is a || transferable skill | medium | cluster | tool || A
+mc: I || A podcast host works in || Communication Technology | Fashion Studies | Design Studies only | Natural Resources || A
+mc: I || A social media manager mainly || plans and posts content for an audience | builds furniture | repairs cameras | sews garments || A
+mc: C || One video ad usually needs || several occupations working together | only one person | no planning | a fashion designer only || A
+mc: C || Communication jobs exist in most industries because || every organization shares information | they are required by law | they pay the most | they need no skills || A
+sa: B || Define communication. || Sharing information, ideas or feelings so someone else understands them.
+sa: B || Name the three Communication occupational areas. || Communication Technology, Design Studies and Fashion Studies.
+sa: I || Name a message you found and its medium. || Answers vary.
+sa: I || Match two occupations to their occupational areas. || Answers vary, for example photographer to Communication Technology and graphic designer to Design Studies.
+sa: I || Name two transferable skills used in communication jobs. || Answers vary, for example teamwork and meeting deadlines.
+sa: I || What does a journalist do? || Researches and reports news and stories for an audience.
+sa: C || Choose an occupation and explain how it connects to your interests. || Answers vary.
+sa: C || Explain why one message can involve several occupations. || Answers vary; for example a poster needs a writer, a photographer and a designer.
+
+=== COM7.A1 1
+hook: A bake-sale poster that says "Bake sale" in tiny letters gets ignored. One that says "Fresh cookies, Friday lunch, $1, Room 12" sells out. Same event, different message. Good communicators start by asking why they're communicating and who they are talking to.
+sc: I can identify the purpose of a message | I can describe a target audience | I can write a clear key message
+v: purpose :: The reason a message is made: to inform, persuade, entertain or instruct.
+v: audience :: The people a message is meant for.
+v: target audience :: The specific group a message is designed to reach.
+v: key message :: The one main idea the audience should remember.
+v: call to action :: A clear instruction telling the audience what to do next.
+v: tone :: The feeling or attitude a message gives, such as friendly, serious or exciting.
+ts: Purpose, Audience, Message || Case study || How do purpose and audience change a message?
+tx: Message lab (written for this lesson): ¶ Part 1: Look at three sample messages. A: a poster reading "Lost cat. Grey, white paws. Call 403-555-0142." B: a video advert for running shoes with fast music and no words. C: a school sign reading "Wet floor. Walk carefully." For each, decide the purpose (inform, persuade, entertain or instruct), the target audience, the key message and the call to action, if any. ¶ Part 2: Same event, two audiences. The school is holding a family games night. Write a key message and choose a medium for (a) Grade 7 students and (b) parents and grandparents. ¶ Part 3: Trade with a partner. Can they tell who each message is for without being told?
+src: Original activity written for this lesson.
+st: Read the three sample messages | Identify purpose, audience, key message and call to action | Write two messages for the games night | Choose a medium for each audience | Test your messages on a partner
+org: Message | Purpose | Target audience | Key message | Call to action | Medium
+an: How did the audience change your words? | How did it change your medium? | Which sample message had the clearest call to action? | Why can't one message suit everyone?
+pr: Write a "message plan" for a real school event: purpose, target audience, key message in one sentence, call to action, tone and medium.
+ex: Purpose || What is the purpose of the wet-floor sign? || It tells people what to do || To instruct || What would a persuasive version look like?
+ex: Audience || Who is the target audience of the running-shoe video? || Fast music, athletes, no words || Teens and young adults who are active || How would an ad for older walkers differ?
+ex: Key message || Write the key message for the lost-cat poster in one sentence. || What must people remember? || A grey cat with white paws is lost; call this number if you see it || Why is the phone number essential?
+ex: Call to action || Add a call to action to "Games night is coming." || Tell the audience exactly what to do || "Sign up at the office by Thursday." || Why are deadlines useful?
+p: B || What is the purpose of a message? || The reason it is made: to inform, persuade, entertain or instruct.
+p: B || What is a target audience? || The specific group a message is designed to reach.
+p: B || What is a key message? || The one main idea the audience should remember.
+p: B || What is a call to action? || A clear instruction telling the audience what to do next.
+p: B || What is tone? || The feeling or attitude a message gives.
+p: I || What is the purpose of a movie trailer? || To persuade people to watch the movie, and to entertain.
+p: I || Who is the target audience for a cartoon cereal box? || Children, and the parents who buy the cereal.
+p: I || Write a call to action for a library book fair. || For example, "Visit the library at lunch this week."
+p: I || Which medium would reach parents best for a school event? || For example, an email or newsletter.
+p: I || Which medium would reach Grade 7 students best? || For example, a short video or a bright hallway poster.
+p: I || What tone suits a safety sign? || Serious and clear.
+p: C || Why should a message have only one key message? || Too many ideas confuse the audience and none are remembered.
+p: C || How can the same purpose need different messages? || Different audiences need different words, tone and media to be persuaded or informed.
+p: C || Why test a message on someone else before publishing? || You know what you meant, but only a reader can show what they understood.
+p: C || A poster informs and persuades at once. Give an example. || A charity run poster gives the date and place and urges people to join.
+mis: Thinking a message works for everyone | Thinking more information always makes a message better | Forgetting to say what the audience should do
+et: Name the four purposes of a message. | Write a key message and call to action for a school event.
+mc: B || The four purposes are inform, persuade, entertain and || instruct | decorate | print | sell only || A
+mc: B || A target audience is || the specific group a message is for | everyone | the designer | the printer || A
+mc: B || A call to action || tells the audience what to do | is a phone call | is a font | is a photo || A
+mc: B || A key message is || the one main idea to remember | every detail | the logo | the price || A
+mc: B || "Wet floor. Walk carefully." is meant to || instruct | entertain | sell | decorate || A
+mc: B || Tone is || the feeling a message gives | its size | its price | its colour only || A
+mc: I || A movie trailer mainly aims to || persuade | instruct | warn | apologize || A
+mc: I || "Sign up at the office by Thursday" is a || call to action | key concept | medium | tone || A
+mc: I || The best medium to reach grandparents is likely || a printed letter or email | a short gaming clip | a meme | a tattoo || A
+mc: I || A serious tone suits || a safety warning | a birthday invitation | a joke | a party flyer || A
+mc: C || A message with five key ideas usually || confuses the audience | is remembered better | needs no testing | has no audience || A
+mc: C || Testing a message on a partner shows || what the audience actually understood | the printing cost | the font size only | nothing useful || A
+sa: B || Name the four purposes of a message. || Inform, persuade, entertain and instruct.
+sa: B || Define call to action. || A clear instruction telling the audience what to do next.
+sa: I || Identify the purpose and audience of a lost-pet poster. || To inform and ask for help; neighbours and people in the area.
+sa: I || Write a key message for the games night aimed at students. || Answers vary.
+sa: I || Write a key message for the games night aimed at families. || Answers vary.
+sa: I || Explain why you chose a different medium for each audience. || Answers vary.
+sa: C || Explain how audience changes a message. || Answers vary; words, tone, medium and details change to suit what that group needs.
+sa: C || Write a full message plan for a school event. || Answers vary.
+
+=== COM7.A1 2
+hook: Film crews don't show up and start shooting. They work from a brief that says what the client wants, a list of criteria for success and a schedule. Before you take a single photo in this course, you'll write the same kind of plan.
+sc: I can read a communication brief | I can set criteria for success | I can make a plan with steps, materials and time
+v: brief :: A short document describing a task, who it is for and what it must do.
+v: criteria :: Standards used to judge whether the work succeeds.
+v: constraint :: A limit on the project, such as time, budget or size.
+v: timeline :: A plan showing what will be done and when.
+v: materials :: The equipment and supplies a project needs.
+v: deliverable :: The finished product that is handed over.
+ts: Plan the Photo Story || Design challenge || How do I turn a brief into a workable plan?
+tx: Communication brief (written for this lesson): ¶ Client: the school's Grade 6 transition team. ¶ Task: Create a photo story of six to eight photos with captions called "A Day at Our School" for Grade 6 students visiting next month. ¶ Must: show at least four different places, include no faces unless the person has given permission, use one caption of 15 words or fewer per photo, and be ready as a slide show. ¶ Constraints: three class periods, school tablets only, no photos in washrooms or change rooms. ¶ Your job today: underline the criteria, circle the constraints, list the materials, then make a timeline that fits the three periods. Add one criterion of your own that would make the story better for nervous Grade 6 students.
+src: Original activity written for this lesson.
+st: Read the brief and underline the criteria | Circle the constraints | List the materials | Build a three-period timeline | Add one criterion of your own
+org: Criteria (must do) | Constraints (limits) | Materials | Period 1 | Period 2 | Period 3
+an: Which criterion will be hardest to meet? | Why is the "no faces without permission" rule there? | What will you do if a period is lost? | How does your extra criterion help the audience?
+pr: Hand in a one-page plan: criteria checklist, constraints, materials, a timeline with tasks for each period, and your added criterion.
+ex: Criteria vs constraints || Is "three class periods" a criterion or a constraint? || It limits the project || A constraint || Name another constraint in the brief.
+ex: Measurable criteria || Improve the criterion "good captions". || Make it something you can check || Each caption is 15 words or fewer and names the place || Why is a checkable criterion better?
+ex: Timeline || Plan Period 1. || Plan, then shoot || Choose places and shot list; get permissions; start shooting || What goes in Period 3?
+ex: Materials || List the materials. || What will you actually use? || School tablet, shot list, permission notes, slide-show software || What if a tablet battery dies?
+p: B || What is a brief? || A short document describing a task, its audience and what it must do.
+p: B || What are criteria? || Standards used to judge whether the work succeeds.
+p: B || What is a constraint? || A limit on the project, such as time or budget.
+p: B || What is a timeline? || A plan showing what will be done and when.
+p: B || What is the deliverable in this brief? || A photo story slide show of six to eight captioned photos.
+p: I || Name two criteria from the brief. || For example, at least four places and captions of 15 words or fewer.
+p: I || Name two constraints from the brief. || Three class periods and school tablets only.
+p: I || Why must faces be avoided unless people give permission? || To respect privacy and get consent.
+p: I || Where are you not allowed to take photos? || Washrooms and change rooms.
+p: I || What should happen in Period 3? || Editing, captions and building the slide show.
+p: I || Write one extra criterion for nervous Grade 6 students. || For example, include a photo of where to go if you are lost.
+p: C || Why should criteria be measurable? || So you and others can check clearly whether they are met.
+p: C || How do constraints help a project? || They keep it realistic and focus your choices.
+p: C || What could you do if you fall behind? || Cut a nice-to-have task, work at lunch with permission or reduce to six photos.
+p: C || Why do professionals agree on a brief before starting? || So the client and creator agree on what success looks like.
+mis: Thinking planning wastes time | Confusing criteria with constraints | Thinking criteria can be vague
+et: Name one criterion and one constraint from the brief. | What will you do in Period 1?
+mc: B || A brief describes || a task, its audience and requirements | the final mark | a camera | a timeline only || A
+mc: B || Criteria are || standards to judge success | limits | materials | dates || A
+mc: B || A constraint is || a limit on the project | a criterion | a photo | a caption || A
+mc: B || A timeline shows || what will be done and when | who the client is | the budget only | the font || A
+mc: B || The deliverable here is || a captioned photo slide show | a poster | a podcast | a T-shirt || A
+mc: B || "Three class periods" is a || constraint | criterion | caption | medium || A
+mc: I || "Captions of 15 words or fewer" is a || criterion | constraint | material | timeline || A
+mc: I || Photos with faces need || the person's permission | a filter | no captions | a timeline || A
+mc: I || Editing belongs in || the last period | the first minute | before planning | nowhere || A
+mc: I || A school tablet is a || material | criterion | client | constraint only || A
+mc: C || Measurable criteria are better because || they can be checked clearly | they sound nicer | they need no planning | they are longer || A
+mc: C || Agreeing on a brief first helps because || client and creator agree on success | it makes work slower | it removes all constraints | it skips testing || A
+sa: B || Define criteria. || Standards used to judge whether the work succeeds.
+sa: B || Define constraint. || A limit on the project, such as time, budget or size.
+sa: I || List the criteria in the brief. || Six to eight photos, at least four places, no faces without permission, captions of 15 words or fewer, a slide show.
+sa: I || List the constraints in the brief. || Three periods, school tablets only, no photos in washrooms or change rooms.
+sa: I || Make a three-period timeline. || Answers vary.
+sa: I || Rewrite "nice photos" as a measurable criterion. || Answers vary, for example every photo is in focus and follows the rule of thirds.
+sa: C || Add a criterion that helps nervous Grade 6 students and explain it. || Answers vary.
+sa: C || Explain why planning matters in communication projects. || Answers vary; it keeps the work on brief, on time and within limits.

@@ -1,0 +1,173 @@
+=== COM7.C1 0
+hook: Why do some posters jump off the wall while others disappear? Designers use a shared toolkit: the elements of design are the ingredients, and the principles are the recipe. Once you can name them, you can explain why a visual message works or fails.
+sc: I can name the elements of design | I can name key principles of design | I can spot elements and principles in real visual messages
+v: element of design :: A basic ingredient of a visual: line, shape, colour, value, texture, space or type.
+v: principle of design :: A way of arranging the elements, such as contrast, emphasis, balance, alignment or repetition.
+v: contrast :: Strong difference between parts, such as dark on light or big beside small.
+v: emphasis :: Making one part stand out as the focal point.
+v: alignment :: Lining things up so the design looks organized.
+v: hierarchy :: Arranging information so the most important part is seen first.
+ts: Design Detectives || Case study || Which design choices make a visual message work?
+tx: Design detectives (written for this lesson): ¶ Elements: line, shape, colour, value (lightness), texture, space and type (lettering). ¶ Principles: contrast, emphasis, balance, alignment, repetition and hierarchy. ¶ Sample poster (described): A dark blue background. In large white capital letters across the top: "TALENT SHOW". Below, a yellow star shape around the date "Friday, March 6, 7 p.m." Smaller white text lists "Gym · Free · Everyone welcome", lined up on the left. Three small musical notes repeat along the bottom. ¶ Task: In small groups, find at least four elements and four principles in the sample poster. Then examine two real posters or ads your teacher provides and do the same. Finally, rank the three by how quickly a viewer gets the key message.
+src: Original activity written for this lesson.
+st: Learn the elements and principles | Analyze the sample poster | Analyze two real visual messages | Rank the three by clarity | Explain your ranking
+org: Visual | Elements I see | Principles I see | What I notice first | Clarity rank
+an: What do you notice first on the talent show poster, and why? | Which principle does the most work? | Which real message was least clear? | What would you change to fix it?
+pr: Annotate one visual message with labels for at least four elements and four principles and a sentence on what makes it clear or unclear.
+ex: Contrast || Where is contrast in the sample poster? || Look at light and dark || White and yellow on dark blue || Why does that help?
+ex: Emphasis || What is the focal point? || Biggest, brightest || "TALENT SHOW" in large white capitals || What comes second?
+ex: Repetition || Find repetition in the poster. || Look for patterns || The three musical notes || What does it add?
+ex: Hierarchy || Order the information by importance. || Size and position || Title, then date, then details || Is that the right order for the audience?
+p: B || Name three elements of design. || For example, line, shape and colour.
+p: B || Name three principles of design. || For example, contrast, emphasis and balance.
+p: B || What is contrast? || Strong difference between parts.
+p: B || What is emphasis? || Making one part the focal point.
+p: B || What is alignment? || Lining things up so they look organized.
+p: I || What is hierarchy? || Arranging information so the most important part is seen first.
+p: I || What is the focal point of the sample poster? || The words "TALENT SHOW".
+p: I || How is alignment used in the sample poster? || The details are lined up on the left.
+p: I || What does the yellow star do? || Adds emphasis to the date.
+p: I || What is value? || How light or dark a colour is.
+p: I || Give an example of type as an element. || The lettering style of a title.
+p: C || Why does low contrast make a poster hard to read? || Text blends into the background.
+p: C || How can too much emphasis hurt a design? || If everything stands out, nothing does.
+p: C || Explain how hierarchy helps a busy viewer. || They get the key message in a glance.
+p: C || Suggest one improvement to a real poster you analyzed. || Answers vary.
+mis: Thinking design is just decoration | Thinking more colours make a poster better | Thinking everything should be big
+et: Name two elements and two principles of design. | What is the focal point of a poster near you?
+mc: B || Colour is a || element of design | principle of design | medium | caption || A
+mc: B || Contrast is a || principle of design | element only | font | camera || A
+mc: B || Emphasis creates a || focal point | blur | caption | border always || A
+mc: B || Alignment makes a design look || organized | messy | darker | louder || A
+mc: B || Value is || how light or dark a colour is | the price | the size | the font || A
+mc: B || Repetition means || using an element again | one use only | a mistake | removal || A
+mc: I || Hierarchy helps viewers || see the most important part first | ignore the title | read everything at once | skip the date || A
+mc: I || White text on dark blue shows || contrast | repetition only | alignment only | texture || A
+mc: I || The star around the date adds || emphasis | negative space | consent | exposure || A
+mc: I || Type refers to || lettering | photos | paper | cameras || A
+mc: C || If everything stands out, || nothing does | the design is perfect | contrast increases | hierarchy is clear || A
+mc: C || Low contrast text is || hard to read | easiest to read | always best | illegal || A
+sa: B || List four elements of design. || Answers vary from line, shape, colour, value, texture, space and type.
+sa: B || List four principles of design. || Answers vary from contrast, emphasis, balance, alignment, repetition and hierarchy.
+sa: I || Identify the focal point of the sample poster and explain why. || "TALENT SHOW", because it is the biggest, brightest text at the top.
+sa: I || Explain how contrast is used in the sample poster. || Light text on a dark background.
+sa: I || Describe the hierarchy of the sample poster. || Title, then date, then details.
+sa: I || Name one principle a real poster used well. || Answers vary.
+sa: C || Explain why too much emphasis is a problem. || Answers vary; nothing stands out if everything does.
+sa: C || Rank three visuals by clarity and justify your ranking. || Answers vary.
+
+=== COM7.C1 1
+hook: "It's good" doesn't help anyone improve. "The title is readable from across the room, but the date is too small" does. Appraising means judging work against clear criteria, so the feedback is fair and useful.
+sc: I can build a rubric from criteria | I can appraise a visual message against criteria | I can support my judgements with evidence
+v: appraise :: To judge the quality of something against criteria.
+v: rubric :: A chart showing criteria and what different levels of quality look like.
+v: evidence :: Specific details in the work that support a judgement.
+v: legibility :: How easily text can be read.
+v: readability distance :: How far away a viewer can stand and still read the key message.
+v: bias :: Judging unfairly because of personal feelings rather than criteria.
+ts: Criteria Court || Case study || How do I judge a visual message fairly?
+tx: Criteria court (written for this lesson): ¶ Class rubric for photo stories and posters, four criteria, each rated Excellent, Proficient, Adequate or Limited: ¶ 1. Message: the key message is clear in five seconds. ¶ 2. Audience: words, images and tone suit the target audience. ¶ 3. Design: uses contrast, emphasis, alignment and hierarchy; text is legible. ¶ 4. Responsibility: consent was respected and editing is honest. ¶ Court: Your teacher shows two anonymous sample photo stories. As a jury of four, rate each criterion and write one piece of evidence for every rating. Compare your ratings with another jury. Where you disagree, use evidence to argue your case. ¶ Then appraise your own photo story with the same rubric.
+src: Original activity written for this lesson.
+st: Read the four rubric criteria | Rate two sample photo stories | Write evidence for each rating | Compare with another jury | Appraise your own work
+org: Criterion | Rating | Evidence from the work | Suggestion
+an: Where did juries disagree most? | How did evidence change anyone's mind? | Which criterion was easiest to judge? | How honest were you with your own work?
+pr: Complete a rubric for your own photo story with a rating and evidence for each criterion and one improvement goal.
+ex: Evidence || Support "the message is clear". || Point to the work || "The title says 'A Day at Our School' and every caption names a place." || Is that enough evidence?
+ex: Legibility || How do you test legibility? || Read it from a distance || Stand 3 metres away and check you can read the key words || What if you can't?
+ex: Avoiding bias || Your best friend made the work. What do you do? || Use criteria, not feelings || Rate only what the rubric describes, with evidence || Why does this matter?
+ex: Rating || Captions are 25 words long. Rate "Design". || Compare to the criterion || Adequate: legible, but too long to read quickly || How could it reach Proficient?
+p: B || What does appraise mean? || To judge quality against criteria.
+p: B || What is a rubric? || A chart of criteria and levels of quality.
+p: B || What is evidence? || Specific details in the work that support a judgement.
+p: B || What is legibility? || How easily text can be read.
+p: B || Name the four rubric criteria. || Message, audience, design and responsibility.
+p: I || What is bias in appraisal? || Judging by feelings instead of criteria.
+p: I || How long should the key message take to understand? || About five seconds.
+p: I || How do you check readability distance? || Step back and see if the key message is still readable.
+p: I || Why give evidence for every rating? || So the judgement is fair and the creator knows what to fix.
+p: I || What should you do when juries disagree? || Compare evidence and discuss.
+p: I || What does "Responsibility" check? || That consent was respected and editing is honest.
+p: C || Why is self-appraisal hard? || We know what we meant, so we see what we intended rather than what is there.
+p: C || How does a rubric make feedback fairer? || Everyone is judged on the same criteria.
+p: C || Why might two people rate the same work differently? || They notice different evidence or read the criteria differently.
+p: C || Write an improvement goal based on your lowest rating. || Answers vary.
+mis: Thinking appraisal means saying what you like | Thinking feedback without evidence is useful | Rating friends higher than others
+et: Name one criterion and one piece of evidence for your work. | What is your improvement goal?
+mc: B || To appraise is to || judge against criteria | copy | print | delete || A
+mc: B || A rubric shows || criteria and levels of quality | photo sizes | the timeline | the client || A
+mc: B || Evidence is || specific details in the work | a guess | a feeling | a rumour || A
+mc: B || Legibility is || how easily text can be read | how bright a photo is | the caption | the medium || A
+mc: B || The key message should be clear in about || five seconds | five minutes | an hour | a day || A
+mc: B || Bias means judging by || feelings, not criteria | evidence | the rubric | the brief || A
+mc: I || "Every caption names a place" is || evidence | a criterion level | bias | a medium || A
+mc: I || The Responsibility criterion checks || consent and honest editing | font colour | file size | speed || A
+mc: I || When juries disagree, they should || compare evidence | vote without talking | give up | pick the loudest || A
+mc: I || Captions of 25 words would likely be rated || Adequate on design | Excellent | Limited on responsibility | not rated || A
+mc: C || Self-appraisal is hard because || we see what we intended | rubrics are secret | it is not allowed | it takes no time || A
+mc: C || A rubric makes feedback fairer because || everyone is judged on the same criteria | it is longer | it has colours | it removes evidence || A
+sa: B || Define rubric. || A chart showing criteria and what different levels of quality look like.
+sa: B || Define evidence. || Specific details in the work that support a judgement.
+sa: I || Rate one sample photo story on Message and give evidence. || Answers vary.
+sa: I || Explain how to test legibility. || View it from a distance and check the key words are readable.
+sa: I || Explain how to avoid bias. || Use only the criteria and give evidence.
+sa: I || Why compare ratings with another jury? || To check fairness and discuss evidence.
+sa: C || Appraise your own photo story on all four criteria. || Answers vary.
+sa: C || Write an improvement goal and explain why you chose it. || Answers vary.
+
+=== COM7.C1 2
+hook: Pixar's films go through years of feedback sessions where the team pulls each story apart. Nobody takes it personally, because the goal is a better film. Good feedback is kind, specific and helpful, and good creators actually use it.
+sc: I can give kind, specific and helpful feedback | I can choose which feedback to use | I can revise my work and explain the changes
+v: feedback :: Information about how well work meets its goals.
+v: kind, specific, helpful :: Three tests for good feedback: respectful, about exact details and useful for improving.
+v: glow and grow :: A feedback format naming one strength (glow) and one next step (grow).
+v: revise :: To make changes that improve a piece of work.
+v: version :: One saved stage of a piece of work, such as version 1 or version 2.
+v: reflection :: Thinking about what you did, what you learned and what you'd do next time.
+ts: Feedback Gallery || Design challenge || How can feedback make my work better?
+tx: Feedback gallery (written for this lesson): ¶ Set-up: Display every photo story on a device or printout around the room, each with a feedback sheet. ¶ Round 1 (15 minutes): Visit four pieces. On each sheet write one glow and one grow. Each must pass the tests: Kind (about the work, not the person), Specific (names an exact photo, caption or choice) and Helpful (suggests a next step). ¶ Example: "Glow: the low-angle gym photo makes the space look exciting. Grow: photo 4's caption is 22 words; try cutting it to 15." ¶ Round 2 (20 minutes): Read your feedback. Sort it into "use", "maybe" and "not this time" and explain why. Make at least three changes and save your work as version 2. ¶ Round 3 (5 minutes): Write a short reflection comparing version 1 and version 2.
+src: Original activity written for this lesson.
+st: Visit four pieces and give glow-and-grow feedback | Check your feedback is kind, specific and helpful | Sort the feedback you received | Make at least three changes | Save version 2 and reflect
+org: Feedback received | Use, maybe or not this time | Why | Change I made
+an: Which feedback was most useful, and why? | Which feedback did you decide not to use? | What was hardest about giving feedback? | Is version 2 better? How do you know?
+pr: Submit version 1, version 2 and a reflection naming three changes and the feedback that led to each.
+ex: Fixing vague feedback || Improve "It's nice." || Make it specific and helpful || "The framed library photo draws me in. Try brightening it so the faces show." || Which test did "It's nice" fail?
+ex: Kind feedback || Improve "Your captions are terrible." || About the work, not the person || "Some captions are long; cutting them to 15 words would make them quicker to read." || Why does wording matter?
+ex: Choosing feedback || Two people say opposite things about a photo. What do you do? || Check the criteria and the audience || Choose the option that better meets the brief || Can you ask a third person?
+ex: Versions || Why save version 1 before revising? || Keep the original || So you can compare or go back if the change doesn't work || How do professionals name versions?
+p: B || What is feedback? || Information about how well work meets its goals.
+p: B || What are the three tests for good feedback? || Kind, specific and helpful.
+p: B || What is a glow? || A strength in the work.
+p: B || What is a grow? || A next step to improve.
+p: B || What does revise mean? || To make changes that improve the work.
+p: I || Rewrite "It's bad" as useful feedback. || Answers vary, for example "Photo 2 is blurry; retake it holding the tablet with two hands."
+p: I || Why should feedback be about the work, not the person? || It keeps it respectful and focused on improving.
+p: I || Do you have to use all feedback? || No; choose feedback that helps meet the brief.
+p: I || What is a version? || A saved stage of the work.
+p: I || How many changes must you make? || At least three.
+p: I || What is reflection? || Thinking about what you did, learned and would do next time.
+p: C || How do you decide between conflicting feedback? || Check which option better meets the criteria and audience.
+p: C || Why do professional teams welcome criticism? || It catches problems early and makes the product better.
+p: C || How can you show that version 2 is better? || Compare both against the rubric with evidence.
+p: C || Write a glow and grow for a classmate's work. || Answers vary.
+mis: Thinking feedback is an attack | Thinking you must use every suggestion | Thinking "good job" is helpful feedback
+et: Write one kind, specific and helpful piece of feedback. | Name one change you made and why.
+mc: B || Good feedback is kind, specific and || helpful | long | secret | funny || A
+mc: B || A glow names || a strength | a mistake | a deadline | a tool || A
+mc: B || A grow names || a next step | a strength | a colour | the client || A
+mc: B || To revise is to || improve the work | throw it away | print it | hide it || A
+mc: B || A version is || a saved stage of the work | a feedback sheet | a rubric | a lens || A
+mc: B || "It's nice" fails the test of being || specific | kind | short | polite || A
+mc: I || Kind feedback is about || the work, not the person | the person's clothes | your friendship | nothing || A
+mc: I || You should use feedback that || helps meet the brief | is the loudest | is the longest | is from friends only || A
+mc: I || Save version 1 so you can || compare or go back | delete it | hide mistakes | skip feedback || A
+mc: I || Reflection asks || what you learned and would do next time | for a new camera | for marks only | nothing || A
+mc: C || With conflicting feedback, choose the option that || better meets the criteria and audience | you heard first | is easiest | is from the teacher's friend || A
+mc: C || Version 2 is better if || it scores higher against the rubric with evidence | it is newer | it is bigger | it has filters || A
+sa: B || Name the three tests for good feedback. || Kind, specific and helpful.
+sa: B || Define revise. || To make changes that improve a piece of work.
+sa: I || Rewrite "Your photos are boring" as kind, specific and helpful feedback. || Answers vary.
+sa: I || Explain why you don't have to use every suggestion. || Some feedback doesn't fit the brief or audience.
+sa: I || Describe one change you made in version 2. || Answers vary.
+sa: I || Why save versions? || To compare and to go back if needed.
+sa: C || Explain how you chose between two conflicting pieces of feedback. || Answers vary.
+sa: C || Write a reflection comparing version 1 and version 2. || Answers vary.

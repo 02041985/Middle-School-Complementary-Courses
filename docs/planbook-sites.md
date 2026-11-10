@@ -21,7 +21,7 @@ https://www.millardmiddleschoolmaths.live/teacher
 - High School Social Studies: Social 10-1, 10-2, 20-1, 20-2, 30-1, 30-2
 - Middle School PE and Wellness: Grade 7, 8, 9
 - High School PE and Wellness: Physical Education 10, 20, 30, CALM
-- Middle School Complementary Courses: Art, Drama, General Music, Instrumental Music, CTF, Outdoor Ed (each Grade 7, 8, 9), Ethics, French, Spanish, Mandarin (each Grade 7, 8, 9)
+- Middle School Complementary Courses: Art, Drama, General Music, Instrumental Music, CTF, CTF Communication, Outdoor Ed (each Grade 7, 8, 9), Ethics, French, Spanish, Mandarin (each Grade 7, 8, 9)
 
 ## Planbooks
 | Planbook | Teacher site | Student site |
