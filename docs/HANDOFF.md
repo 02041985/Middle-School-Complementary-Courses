@@ -18,7 +18,7 @@ Middle School Complementary Courses (Alberta junior high optional courses) was b
 `source/parts/*.js` are concatenated into `source/data.js` (one part per subject group). Lesson sources are in `source/src/`.
 
 ## Still to do by the owner
-- Vercel → middleschool-complementary → Environment Variables: add ANTHROPIC_API_KEY. GRADER_SECRET is already set.
+- Vercel → middleschool-complementary → Environment Variables: ANTHROPIC_API_KEY and GRADER_SECRET are set. If `/api/health` shows `"accepted":false`, the key has been revoked or mistyped: paste a new one and redeploy.
 - Supabase → Authentication → URL Configuration: add https://middlecomplementary.millardmiddleschoolmaths.live/** to Redirect URLs.
 
 ## CTF Communication (added 10 Nov 2026)

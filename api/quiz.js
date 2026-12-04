@@ -11,12 +11,20 @@ const norm = s => String(s == null ? "" : s).toLowerCase().normalize("NFKD")
   .replace(/[آأإٱ]/g, "ا").replace(/ى/g, "ي").replace(/ة/g, "ه")
   .replace(/[̀-ͯ]/g, "").replace(/[^\p{L}\p{N}.\-\/ ]/gu, " ").replace(/\s+/g, " ").trim();
 
+// words that may come before or around a short answer without changing it
+const FILLER = new Set(["the", "a", "an", "it", "its", "s", "is", "was", "are", "answer", "my", "i", "think", "le", "la", "les", "l", "un", "une", "el", "los", "las", "al"]);
+const core = s => s.replace(/\.+$/, "").replace(/\.(\s|$)/g, " ").split(" ").filter(w => w && !FILLER.has(w)).join(" ");
+const plural = s => s.split(" ").map(w => (w.length > 3 ? w.replace(/(es|s)$/, "") : w)).join(" ");
+
 function mark(item, answer) {
   if (item.type === "mc") return answer != null && String(answer) === String(item.answer);
   const given = norm(answer);
   if (Array.isArray(item.accept) && item.accept.length) {
     if (!given) return false;
-    return item.accept.some(a => { const k = norm(a); return k && (given === k || (k.length > 3 && given.includes(k))); });
+    // The answer must be one of the accepted forms. Small words ("the", "it is"), a full stop and a plural "s" are
+    // ignored, but any other extra word fails it, so "not photosynthesis" or a list of guesses is not marked right.
+    const g = core(given);
+    return item.accept.some(a => { const k = core(norm(a)); return k && (g === k || plural(g) === plural(k)); });
   }
   try { return markItem(item, answer); } catch (e) { return null; }
 }

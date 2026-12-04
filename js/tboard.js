@@ -18,7 +18,7 @@
   const STATUS = { none: ["Not started", ""], draft: ["Working on it", "dra"], submitted: ["Handed in", "sub"], returned: ["Returned", "ret"] };
   const fmtDate = d => { if (!d) return ""; const x = new Date(String(d).length <= 10 ? d + "T12:00:00" : d); return x.toLocaleDateString([], { weekday: "short", day: "numeric", month: "short" }); };
   const fmtTime = d => d ? new Date(d).toLocaleString([], { day: "numeric", month: "short", hour: "numeric", minute: "2-digit" }) : "";
-  const BD = { classes: null, loading: false, asgs: [], subs: {}, sizes: {}, filter: "all", view: "list", cur: null, folder: [], busy: "", err: "", form: null, del: null };
+  const BD = { copy: null, classes: null, loading: false, asgs: [], subs: {}, sizes: {}, filter: "all", view: "list", cur: null, folder: [], busy: "", err: "", form: null, del: null };
   window.PB_BOARD = BD;
 
   async function load() {
@@ -75,11 +75,35 @@
     return `<section class="card bd-card"><div class="card-b stack" style="gap:8px">
       <div class="row between" style="gap:8px;align-items:flex-start"><div style="min-width:0"><b style="font-size:1.05rem">${e_(a.title)}</b><div class="small muted">${e_(c?.name || "")}${a.due ? " · due " + e_(fmtDate(a.due)) : ""}</div></div>${a.open ? `<span class="bd-st sub">Open</span>` : `<span class="bd-st">Closed</span>`}</div>
       <div class="meta"><span class="pill">${e_(PAPER[a.paper])}${pagesText(a)}</span>${a.outcome ? `<span class="pill">Tracker: ${e_(a.outcome)} ${a.slot === "I" ? "informal" : "formal"}</span>` : ""}</div>
+      ${BD.copy?.id === a.id ? copyView(a) : ""}
       <div class="small">${s.submitted + s.returned} of ${n} handed in · ${s.returned} returned${toMark ? ` · <b>${toMark} to mark</b>` : ""}</div>
       <div class="row" style="gap:8px;flex-wrap:wrap;margin-top:4px"><button class="btn sm" data-bd="folder" data-id="${a.id}">Open folder</button>
         <button class="btn ghost sm" data-bd="toggle" data-id="${a.id}">${a.open ? "Close to students" : "Open to students"}</button>
+        ${BD.classes.length > 1 ? `<button class="btn ghost sm" data-bd="copy" data-id="${a.id}">Give to another class</button>` : ""}
         ${BD.del === a.id ? `<span class="row" style="gap:6px"><span class="small">Delete it and all student work?</span><button class="btn sm" data-bd="delyes" data-id="${a.id}">Delete</button><button class="btn quiet sm" data-bd="delno">Keep</button></span>` : `<button class="btn quiet sm" data-bd="del" data-id="${a.id}">Delete</button>`}</div>
     </div></section>`;
+  }
+
+  // other classes this assignment could go to: every class except those that already have it
+  const hasIt = (a, cid) => cid === a.class_id || BD.asgs.some(x => x.class_id === cid && x.title === a.title && (x.pdf_path || "") === (a.pdf_path || ""));
+  function copyView(a) {
+    const opts = BD.classes.filter(c => !hasIt(a, c.id));
+    if (!opts.length) return `<p class="small muted" style="margin:0">Every one of your classes already has this assignment.</p>`;
+    return `<div class="stack" style="gap:6px;padding:10px;border:1px solid var(--line);border-radius:10px"><span class="small"><b>Give it to:</b></span>
+      <div class="row" style="gap:10px;flex-wrap:wrap">${opts.map(c => `<label class="row small" style="gap:6px"><input type="checkbox" data-bd-copy="${c.id}" ${BD.copy.to.includes(c.id) ? "checked" : ""}>${e_(c.name)}</label>`).join("")}</div>
+      <div class="row" style="gap:6px"><button class="btn sm" data-bd="copyyes" data-id="${a.id}" ${BD.busy === "copy" ? "disabled" : ""}>${BD.busy === "copy" ? "Giving…" : "Give"}</button><button class="btn quiet sm" data-bd="copyno">Cancel</button></div>
+      <span class="xs muted">Each class gets its own folder for marking. The PDF is shared, so you don't upload it again.</span></div>`;
+  }
+  // the same assignment row for another class (the tracker outcome is kept only for a class in the same course)
+  const rowFor = (src, c) => ({ id: crypto.randomUUID(), app: appKey(), class_id: c.id, course: c.course, title: src.title, instructions: src.instructions || null, paper: src.paper, pages: src.pages,
+    pdf_path: src.pdf_path || null, pdf_name: src.pdf_name || null, outcome: String(c.course) === String(src.course) ? (src.outcome || null) : null, slot: String(c.course) === String(src.course) ? (src.slot || null) : null, due: src.due || null, open: true });
+  async function copyTo(a, ids) {
+    const cs = ids.map(clsOf).filter(Boolean); if (!cs.length) { say("Tick a class first."); return; }
+    BD.busy = "copy"; rerender();
+    const { error } = await SB().from("pb_board_assignments").insert(cs.map(c => rowFor(a, c)));
+    BD.busy = "";
+    if (error) { say("Couldn't give it: " + error.message); rerender(); return; }
+    BD.copy = null; await loadAsgs(); say("Given to " + cs.map(c => c.name).join(", ")); rerender();
   }
 
   function formView() {
@@ -89,6 +113,7 @@
       <div class="bd-form">
         <label class="f wide">Title<input data-bf="title" maxlength="160" value="${e_(f.title)}" placeholder="e.g. Fractions worksheet 2"></label>
         <label class="f">Class<select data-bf="class_id">${BD.classes.map(x => `<option value="${x.id}" ${x.id === c?.id ? "selected" : ""}>${e_(x.name)} · ${e_(courseName(x.course))}</option>`).join("")}</select></label>
+        ${BD.classes.length > 1 ? `<div class="f"><span>Also give to</span><div class="row" style="gap:10px;flex-wrap:wrap">${BD.classes.filter(x => x.id !== c?.id).map(x => `<label class="row small" style="gap:6px"><input type="checkbox" data-bd-also="${x.id}" ${(f.also || []).includes(x.id) ? "checked" : ""}>${e_(x.name)}</label>`).join("")}</div></div>` : ""}
         <label class="f">Due date (optional)<input type="date" data-bf="due" value="${e_(f.due || "")}"></label>
         <div class="f wide"><span>What do students write on?</span><div class="seg" role="radiogroup" style="flex-wrap:wrap">${Object.entries(PAPER).map(([k, v]) => `<button type="button" class="btn ${f.paper === k ? "" : "ghost"} sm" data-bd="paper" data-v="${k}">${v === "PDF" ? "A PDF worksheet" : k === "student" ? "Each student attaches a PDF" : v}</button>`).join("")}</div></div>
         ${f.paper === "pdf" ? `<div class="f wide"><label class="bd-drop" data-bd="drop"><input type="file" accept="application/pdf,.pdf" data-bf="file" hidden>${f.file ? `<b>${e_(f.file.name)}</b> · ${f.pages || "?"} page${f.pages === 1 ? "" : "s"} · ${(f.file.size / 1048576).toFixed(1)} MB<br><span class="small muted">Choose a different PDF</span>` : `<b>Choose a PDF</b> or drop it here<br><span class="small muted">Up to 25 MB and 60 pages. Scanned worksheets work too.</span>`}</label></div>`
@@ -236,9 +261,10 @@
         if (error) throw error;
       }
       const row = { id, app: appKey(), class_id: c.id, course: c.course, title: f.title.trim().slice(0, 160), instructions: (f.instructions || "").trim() || null, paper: f.paper, pages: f.paper === "pdf" ? f.pages : f.paper === "student" ? 1 : Math.max(1, Math.min(20, +f.pages || 1)), pdf_path: path, pdf_name: f.file?.name || null, due: f.due || null, outcome: f.outcome || null, slot: f.outcome ? (f.slot || "F1") : null };
-      const { error } = await SB().from("pb_board_assignments").insert(row);
+      const more = (f.also || []).filter(x => x !== c.id).map(clsOf).filter(Boolean);
+      const { error } = await SB().from("pb_board_assignments").insert([row, ...more.map(x => rowFor(row, x))]);
       if (error) { if (path) await SB().storage.from("pb-board").remove([path]); throw error; }
-      BD.form = null; BD.view = "list"; BD.filter = c.id; await loadAsgs(); say("Given to " + c.name);
+      BD.form = null; BD.view = "list"; BD.filter = more.length ? "all" : c.id; await loadAsgs(); say("Given to " + [c, ...more].map(x => x.name).join(", "));
     } catch (e) { BD.formErr = "Couldn't save: " + (e.message || e); }
     BD.busy = ""; rerender();
   }
@@ -267,9 +293,17 @@
     else if (a === "next") { const r = BD.folder.find(x => x.status === "submitted"); if (r) mark(r.submission); }
     else if (a === "mark") mark(el.dataset.sid);
     else if (a === "toggle") { const x = BD.asgs.find(q => q.id === id); if (!x) return; const { error } = await SB().from("pb_board_assignments").update({ open: !x.open }).eq("id", id); if (error) say(error.message); else { x.open = !x.open; say(x.open ? "Open: students can work on it" : "Closed: students can look but not change it"); rerender(); } }
+    else if (a === "copy") { BD.copy = BD.copy?.id === id ? null : { id, to: [] }; rerender(); }
+    else if (a === "copyno") { BD.copy = null; rerender(); }
+    else if (a === "copyyes") { const x = BD.asgs.find(q => q.id === id); if (x) copyTo(x, BD.copy?.to || []); }
     else if (a === "del") { BD.del = id; rerender(); }
     else if (a === "delno") { BD.del = null; rerender(); }
-    else if (a === "delyes") { const x = BD.asgs.find(q => q.id === id); const { error } = await SB().from("pb_board_assignments").delete().eq("id", id); if (error) say(error.message); else { if (x?.pdf_path) await SB().storage.from("pb-board").remove([x.pdf_path]); BD.del = null; await loadAsgs(); say("Deleted"); } rerender(); }
+    else if (a === "delyes") { const x = BD.asgs.find(q => q.id === id); const { error } = await SB().from("pb_board_assignments").delete().eq("id", id); if (error) say(error.message); else { if (x?.pdf_path) { const { count } = await SB().from("pb_board_assignments").select("id", { count: "exact", head: true }).eq("pdf_path", x.pdf_path); if (!count) await SB().storage.from("pb-board").remove([x.pdf_path]); } BD.del = null; await loadAsgs(); say("Deleted"); } rerender(); }
+  });
+  document.addEventListener("change", e => {
+    const t = e.target;
+    if (t.dataset?.bdCopy && BD.copy) BD.copy.to = t.checked ? [...new Set([...BD.copy.to, t.dataset.bdCopy])] : BD.copy.to.filter(x => x !== t.dataset.bdCopy);
+    if (t.dataset?.bdAlso && BD.form) BD.form.also = t.checked ? [...new Set([...(BD.form.also || []), t.dataset.bdAlso])] : (BD.form.also || []).filter(x => x !== t.dataset.bdAlso);
   });
   const onField = e => {
     const el = e.target.closest("[data-bf], [data-bd='filter']"); if (!el || el.closest(".sb-root")) return;
@@ -277,7 +311,7 @@
     const k = el.dataset.bf;
     if (k === "file") { pickFile(el.files?.[0]); return; }
     BD.form[k] = k === "pages" ? +el.value : el.value;
-    if ((k === "class_id" || k === "outcome") && e.type === "change") { if (k === "class_id") BD.form.outcome = ""; rerender(); }
+    if ((k === "class_id" || k === "outcome") && e.type === "change") { if (k === "class_id") { BD.form.outcome = ""; BD.form.also = (BD.form.also || []).filter(x => x !== el.value); } rerender(); }
   };
   document.addEventListener("input", e => { if (e.target.dataset?.bf && e.target.dataset.bf !== "file" && e.target.tagName !== "SELECT") onField(e); });
   document.addEventListener("change", onField);
